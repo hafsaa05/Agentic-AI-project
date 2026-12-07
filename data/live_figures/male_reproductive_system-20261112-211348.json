@@ -1,0 +1,540 @@
+{
+ "id": "male_reproductive_system-20261112-211348",
+ "topic": "male reproductive system",
+ "source": "studio",
+ "saved_at": "2026-11-12T21:13:48",
+ "caption": "Sperm transport path through the male reproductive system",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 260.0,
+  "height": 291.0,
+  "caption": "Sperm transport path through the male reproductive system",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Testis",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "testis"
+   },
+   {
+    "text": "Epididymis",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "epididymis"
+   },
+   {
+    "text": "Vas Deferens",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "vas_deferens"
+   },
+   {
+    "text": "Prostate Gland",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "prostate_gland"
+   },
+   {
+    "text": "Urethra",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "urethra"
+   },
+   {
+    "text": "Penis",
+    "x": 130.0,
+    "y": 145.5,
+    "part": "penis"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_male_reproductive_system",
+   "width": 260,
+   "height": 291,
+   "anchors": {
+    "testis": [
+     100.0,
+     217.0
+    ],
+    "epididymis": [
+     118.0,
+     207.0
+    ],
+    "vas_deferens": [
+     98.0,
+     102.0
+    ],
+    "seminal_vesicle": [
+     232.0,
+     77.0
+    ],
+    "prostate_gland": [
+     185.0,
+     110.0
+    ],
+    "bladder": [
+     170.0,
+     52.0
+    ],
+    "urethra": [
+     130.0,
+     177.0
+    ],
+    "penis": [
+     65.0,
+     187.0
+    ],
+    "scrotum": [
+     95.0,
+     257.0
+    ]
+   },
+   "defaults": [
+    "testis",
+    "epididymis",
+    "vas_deferens",
+    "prostate_gland",
+    "urethra",
+    "penis"
+   ],
+   "shapes": [
+    {
+     "op": "poly",
+     "points": [
+      [
+       80.0,
+       92.0
+      ],
+      [
+       100.0,
+       92.0
+      ],
+      [
+       95.0,
+       127.0
+      ],
+      [
+       78.0,
+       122.0
+      ]
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       70.0,
+       192.0
+      ],
+      [
+       125.0,
+       187.0
+      ],
+      [
+       135.0,
+       247.0
+      ],
+      [
+       95.0,
+       277.0
+      ],
+      [
+       60.0,
+       232.0
+      ]
+     ],
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       140.0,
+       52.0
+      ],
+      [
+       170.0,
+       22.0
+      ],
+      [
+       200.0,
+       52.0
+      ],
+      [
+       190.0,
+       80.0
+      ],
+      [
+       150.0,
+       80.0
+      ]
+     ],
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "lobe",
+     "at": [
+      230.0,
+      77.0
+     ],
+     "r": [
+      12,
+      16,
+      12,
+      14
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      185.0,
+      110.0
+     ],
+     "r": 22,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       118.0,
+       207.0
+      ],
+      [
+       95.0,
+       142.0
+      ],
+      [
+       98.0,
+       67.0
+      ],
+      [
+       160.0,
+       17.0
+      ],
+      [
+       220.0,
+       47.0
+      ],
+      [
+       228.0,
+       87.0
+      ],
+      [
+       195.0,
+       110.0
+      ]
+     ],
+     "width": 6,
+     "role": "process",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       180.0,
+       80.0
+      ],
+      [
+       185.0,
+       110.0
+      ],
+      [
+       178.0,
+       147.0
+      ],
+      [
+       100.0,
+       180.0
+      ],
+      [
+       35.0,
+       187.0
+      ]
+     ],
+     "width": 8,
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       150.0,
+       157.0
+      ],
+      [
+       100.0,
+       164.0
+      ],
+      [
+       35.0,
+       176.0
+      ],
+      [
+       35.0,
+       198.0
+      ],
+      [
+       100.0,
+       196.0
+      ],
+      [
+       150.0,
+       180.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "lobe",
+     "at": [
+      28.0,
+      187.0
+     ],
+     "r": [
+      12,
+      10,
+      12,
+      14
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      100.0,
+      217.0
+     ],
+     "r": [
+      20,
+      15
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       90.0,
+       197.0
+      ],
+      [
+       118.0,
+       197.0
+      ],
+      [
+       122.0,
+       217.0
+      ],
+      [
+       112.0,
+       227.0
+      ],
+      [
+       108.0,
+       207.0
+      ]
+     ],
+     "role": "highlight",
+     "fill": true
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       98.0,
+       67.0
+      ],
+      [
+       160.0,
+       17.0
+      ],
+      [
+       220.0,
+       47.0
+      ]
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "fluid_flow"
+    },
+    {
+     "op": "circle",
+     "at": [
+      100.0,
+      217.0
+     ],
+     "r": 4,
+     "role": "highlight",
+     "fill": true,
+     "part": "sperm_1"
+    },
+    {
+     "op": "circle",
+     "at": [
+      100.0,
+      217.0
+     ],
+     "r": 4,
+     "role": "highlight",
+     "fill": true,
+     "part": "sperm_2"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "sperm_1",
+      "type": "travel",
+      "path": [
+       [
+        100.0,
+        217.0
+       ],
+       [
+        118.0,
+        207.0
+       ],
+       [
+        95.0,
+        142.0
+       ],
+       [
+        98.0,
+        67.0
+       ],
+       [
+        160.0,
+        17.0
+       ],
+       [
+        220.0,
+        47.0
+       ],
+       [
+        228.0,
+        87.0
+       ],
+       [
+        195.0,
+        110.0
+       ],
+       [
+        178.0,
+        147.0
+       ],
+       [
+        100.0,
+        180.0
+       ],
+       [
+        35.0,
+        187.0
+       ]
+      ]
+     },
+     {
+      "part": "sperm_2",
+      "type": "travel",
+      "offset": 0.5,
+      "path": [
+       [
+        100.0,
+        217.0
+       ],
+       [
+        118.0,
+        207.0
+       ],
+       [
+        95.0,
+        142.0
+       ],
+       [
+        98.0,
+        67.0
+       ],
+       [
+        160.0,
+        17.0
+       ],
+       [
+        220.0,
+        47.0
+       ],
+       [
+        228.0,
+        87.0
+       ],
+       [
+        195.0,
+        110.0
+       ],
+       [
+        178.0,
+        147.0
+       ],
+       [
+        100.0,
+        180.0
+       ],
+       [
+        35.0,
+        187.0
+       ]
+      ]
+     },
+     {
+      "part": "fluid_flow",
+      "type": "flow",
+      "speed": 3.0
+     }
+    ],
+    "period": 4.0
+   }
+  },
+  "glyph_wanted": "male_reproductive_system",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

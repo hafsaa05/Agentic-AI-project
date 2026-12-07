@@ -1,0 +1,37 @@
+{
+  "name": "recombinant_dna",
+  "width": 480,
+  "height": 300,
+  "aliases": ["gene cloning", "plasmid", "genetic engineering", "restriction enzyme"],
+  "defaults": ["plasmid", "restriction_enzyme", "restriction_site", "vector", "sticky_end", "gene_of_interest", "dna_ligase", "recombinant_plasmid", "host_bacterium"],
+  "anchors": {
+    "plasmid": [110, 96],
+    "restriction_site": [110, 34],
+    "restriction_enzyme": [110, 18],
+    "vector": [300, 150],
+    "sticky_end": [326, 33],
+    "gene_of_interest": [300, 233],
+    "dna_ligase": [430, 110],
+    "recombinant_plasmid": [420, 232],
+    "host_bacterium": [455, 232]
+  },
+  "shapes": [
+    {"op": "circle", "at": [110, 96], "r": 62, "role": "process", "w": 3},
+    {"op": "line", "from": [102, 40], "to": [118, 28], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [102, 152], "to": [118, 164], "role": "heat", "w": 2.4},
+    {"op": "lobe", "at": [110, 26], "r": [14, 20, 14, 20], "role": "highlight", "fill": true, "w": 2.2},
+    {"op": "arc", "at": [300, 96], "r": 62, "deg": [20, 340], "role": "process", "w": 3},
+    {"op": "line", "from": [321, 38], "to": [332, 28], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [279, 38], "to": [268, 28], "role": "heat", "w": 2.4},
+    {"op": "rect", "at": [238, 218], "size": [124, 30], "rx": 8, "role": "plant", "fill": true, "w": 2.4},
+    {"op": "line", "from": [238, 218], "to": [226, 208], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [362, 218], "to": [374, 208], "role": "heat", "w": 2.4},
+    {"op": "arrow", "from": [300, 214], "to": [300, 166], "role": "ink", "w": 2.2},
+    {"op": "circle", "at": [430, 110], "r": 22, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [408, 104], "to": [370, 84], "role": "energy", "w": 1.8},
+    {"op": "arrow", "from": [420, 150], "to": [420, 194], "role": "ink", "w": 2.2},
+    {"op": "curve", "points": [[368, 240], [344, 254], [328, 272]], "role": "muted", "w": 2},
+    {"op": "lobe", "at": [420, 232], "r": [34, 52, 34, 52], "role": "muted", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [420, 232], "r": 22, "role": "process", "w": 2.2}
+  ]
+}

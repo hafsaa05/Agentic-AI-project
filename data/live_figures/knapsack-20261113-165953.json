@@ -1,0 +1,908 @@
+{
+ "id": "knapsack-20261113-165953",
+ "topic": "0/1 knapsack",
+ "source": "studio",
+ "saved_at": "2026-11-13T16:59:53",
+ "caption": "0/1 knapsack, capacity 7: items (w1, v1), (w3, v4), (w4, v5), (w5, v7)",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 600.0,
+  "height": 408.0,
+  "caption": "0/1 knapsack, capacity 7: items (w1, v1), (w3, v4), (w4, v5), (w5, v7)",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_knapsack",
+   "cols": 10,
+   "rows": 6,
+   "items": [
+    {
+     "id": "corner",
+     "text": "cap →",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h0",
+     "text": "0",
+     "at": [
+      1.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h1",
+     "text": "1",
+     "at": [
+      2.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h2",
+     "text": "2",
+     "at": [
+      3.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h3",
+     "text": "3",
+     "at": [
+      4.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h4",
+     "text": "4",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h5",
+     "text": "5",
+     "at": [
+      6.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h6",
+     "text": "6",
+     "at": [
+      7.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "h7",
+     "text": "7",
+     "at": [
+      8.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "r0",
+     "text": "none",
+     "at": [
+      0.0,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "r1",
+     "text": "w1 v1",
+     "at": [
+      0.0,
+      2.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "r2",
+     "text": "w3 v4",
+     "at": [
+      0.0,
+      3.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "r3",
+     "text": "w4 v5",
+     "at": [
+      0.0,
+      4.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "r4",
+     "text": "w5 v7",
+     "at": [
+      0.0,
+      5.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "t0_0",
+     "text": "0",
+     "at": [
+      1.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_1",
+     "text": "0",
+     "at": [
+      2.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_2",
+     "text": "0",
+     "at": [
+      3.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_3",
+     "text": "0",
+     "at": [
+      4.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_4",
+     "text": "0",
+     "at": [
+      5.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_5",
+     "text": "0",
+     "at": [
+      6.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_6",
+     "text": "0",
+     "at": [
+      7.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t0_7",
+     "text": "0",
+     "at": [
+      8.5,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t1_0",
+     "text": "0",
+     "at": [
+      1.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_1",
+     "text": "1",
+     "at": [
+      2.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_2",
+     "text": "1",
+     "at": [
+      3.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_3",
+     "text": "1",
+     "at": [
+      4.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_4",
+     "text": "1",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_5",
+     "text": "1",
+     "at": [
+      6.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_6",
+     "text": "1",
+     "at": [
+      7.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t1_7",
+     "text": "1",
+     "at": [
+      8.5,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_0",
+     "text": "0",
+     "at": [
+      1.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_1",
+     "text": "1",
+     "at": [
+      2.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_2",
+     "text": "1",
+     "at": [
+      3.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_3",
+     "text": "4",
+     "at": [
+      4.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_4",
+     "text": "5",
+     "at": [
+      5.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_5",
+     "text": "5",
+     "at": [
+      6.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_6",
+     "text": "5",
+     "at": [
+      7.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t2_7",
+     "text": "5",
+     "at": [
+      8.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_0",
+     "text": "0",
+     "at": [
+      1.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_1",
+     "text": "1",
+     "at": [
+      2.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_2",
+     "text": "1",
+     "at": [
+      3.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_3",
+     "text": "4",
+     "at": [
+      4.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_4",
+     "text": "5",
+     "at": [
+      5.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_5",
+     "text": "6",
+     "at": [
+      6.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_6",
+     "text": "6",
+     "at": [
+      7.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t3_7",
+     "text": "9",
+     "at": [
+      8.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_0",
+     "text": "0",
+     "at": [
+      1.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_1",
+     "text": "1",
+     "at": [
+      2.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_2",
+     "text": "1",
+     "at": [
+      3.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_3",
+     "text": "4",
+     "at": [
+      4.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_4",
+     "text": "5",
+     "at": [
+      5.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_5",
+     "text": "7",
+     "at": [
+      6.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_6",
+     "text": "8",
+     "at": [
+      7.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t4_7",
+     "text": "9",
+     "at": [
+      8.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "dp[i][c] = best value using the first i items with capacity c. With no items it is 0 for every c.",
+     "mark": {
+      "t0_0": "active",
+      "t0_1": "active",
+      "t0_2": "active",
+      "t0_3": "active",
+      "t0_4": "active",
+      "t0_5": "active",
+      "t0_6": "active",
+      "t0_7": "active",
+      "r0": "active"
+     }
+    },
+    {
+     "say": "Capacity 0: this item weighs 1, too heavy, so keep 0 from above.",
+     "mark": {
+      "t0_0": "compare",
+      "t0_1": "plain",
+      "t0_2": "plain",
+      "t0_3": "plain",
+      "t0_4": "plain",
+      "t0_5": "plain",
+      "t0_6": "plain",
+      "t0_7": "plain",
+      "r0": "plain",
+      "t1_0": "active",
+      "r1": "active"
+     },
+     "show": [
+      "t1_0"
+     ]
+    },
+    {
+     "say": "Capacity 1: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_0": "compare",
+      "t1_0": "plain",
+      "r1": "active",
+      "t0_1": "compare",
+      "t1_1": "active"
+     },
+     "show": [
+      "t1_1"
+     ]
+    },
+    {
+     "say": "Capacity 2: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_1": "compare",
+      "t0_0": "plain",
+      "t1_1": "plain",
+      "r1": "active",
+      "t0_2": "compare",
+      "t1_2": "active"
+     },
+     "show": [
+      "t1_2"
+     ]
+    },
+    {
+     "say": "Capacity 3: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_2": "compare",
+      "t0_1": "plain",
+      "t1_2": "plain",
+      "r1": "active",
+      "t0_3": "compare",
+      "t1_3": "active"
+     },
+     "show": [
+      "t1_3"
+     ]
+    },
+    {
+     "say": "Capacity 4: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_3": "compare",
+      "t0_2": "plain",
+      "t1_3": "plain",
+      "r1": "active",
+      "t0_4": "compare",
+      "t1_4": "active"
+     },
+     "show": [
+      "t1_4"
+     ]
+    },
+    {
+     "say": "Capacity 5: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_4": "compare",
+      "t0_3": "plain",
+      "t1_4": "plain",
+      "r1": "active",
+      "t0_5": "compare",
+      "t1_5": "active"
+     },
+     "show": [
+      "t1_5"
+     ]
+    },
+    {
+     "say": "Capacity 6: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_5": "compare",
+      "t0_4": "plain",
+      "t1_5": "plain",
+      "r1": "active",
+      "t0_6": "compare",
+      "t1_6": "active"
+     },
+     "show": [
+      "t1_6"
+     ]
+    },
+    {
+     "say": "Capacity 7: leave it = 0, or take it = 1 + 0 = 1. Best 1.",
+     "mark": {
+      "t0_6": "compare",
+      "t0_5": "plain",
+      "t1_6": "plain",
+      "r1": "active",
+      "t0_7": "compare",
+      "t1_7": "active"
+     },
+     "show": [
+      "t1_7"
+     ]
+    },
+    {
+     "say": "Capacity 0: this item weighs 3, too heavy, so keep 0 from above.",
+     "mark": {
+      "t0_7": "plain",
+      "t0_6": "plain",
+      "t1_7": "plain",
+      "r1": "plain",
+      "t1_0": "compare",
+      "t2_0": "active",
+      "r2": "active"
+     },
+     "show": [
+      "t2_0"
+     ]
+    },
+    {
+     "say": "Capacity 1: this item weighs 3, too heavy, so keep 1 from above.",
+     "mark": {
+      "t1_0": "plain",
+      "t2_0": "plain",
+      "r2": "active",
+      "t1_1": "compare",
+      "t2_1": "active"
+     },
+     "show": [
+      "t2_1"
+     ]
+    },
+    {
+     "say": "Capacity 2: this item weighs 3, too heavy, so keep 1 from above.",
+     "mark": {
+      "t1_1": "plain",
+      "t2_1": "plain",
+      "r2": "active",
+      "t1_2": "compare",
+      "t2_2": "active"
+     },
+     "show": [
+      "t2_2"
+     ]
+    },
+    {
+     "say": "Capacity 3: leave it = 1, or take it = 4 + 0 = 4. Best 4.",
+     "mark": {
+      "t1_2": "plain",
+      "t2_2": "plain",
+      "r2": "active",
+      "t1_3": "compare",
+      "t1_0": "compare",
+      "t2_3": "active"
+     },
+     "show": [
+      "t2_3"
+     ]
+    },
+    {
+     "say": "Capacity 4: leave it = 1, or take it = 4 + 1 = 5. Best 5.",
+     "mark": {
+      "t1_3": "plain",
+      "t1_0": "plain",
+      "t2_3": "plain",
+      "r2": "active",
+      "t1_4": "compare",
+      "t1_1": "compare",
+      "t2_4": "active"
+     },
+     "show": [
+      "t2_4"
+     ]
+    },
+    {
+     "say": "Capacity 5: leave it = 1, or take it = 4 + 1 = 5. Best 5.",
+     "mark": {
+      "t1_4": "plain",
+      "t1_1": "plain",
+      "t2_4": "plain",
+      "r2": "active",
+      "t1_5": "compare",
+      "t1_2": "compare",
+      "t2_5": "active"
+     },
+     "show": [
+      "t2_5"
+     ]
+    },
+    {
+     "say": "Capacity 6: leave it = 1, or take it = 4 + 1 = 5. Best 5.",
+     "mark": {
+      "t1_5": "plain",
+      "t1_2": "plain",
+      "t2_5": "plain",
+      "r2": "active",
+      "t1_6": "compare",
+      "t1_3": "compare",
+      "t2_6": "active"
+     },
+     "show": [
+      "t2_6"
+     ]
+    },
+    {
+     "say": "Capacity 7: leave it = 1, or take it = 4 + 1 = 5. Best 5.",
+     "mark": {
+      "t1_6": "plain",
+      "t1_3": "plain",
+      "t2_6": "plain",
+      "r2": "active",
+      "t1_7": "compare",
+      "t1_4": "compare",
+      "t2_7": "active"
+     },
+     "show": [
+      "t2_7"
+     ]
+    },
+    {
+     "say": "Row 3 (w4, v5) the same way: 0, 1, 1, 4, 5, 6, 6, 9.",
+     "mark": {
+      "t1_7": "plain",
+      "t1_4": "plain",
+      "t2_7": "plain",
+      "r2": "plain",
+      "t3_0": "active",
+      "t3_1": "active",
+      "t3_2": "active",
+      "t3_3": "active",
+      "t3_4": "active",
+      "t3_5": "active",
+      "t3_6": "active",
+      "t3_7": "active",
+      "r3": "active"
+     },
+     "show": [
+      "t3_0",
+      "t3_1",
+      "t3_2",
+      "t3_3",
+      "t3_4",
+      "t3_5",
+      "t3_6",
+      "t3_7"
+     ]
+    },
+    {
+     "say": "Row 4 (w5, v7) the same way: 0, 1, 1, 4, 5, 7, 8, 9.",
+     "mark": {
+      "t3_0": "plain",
+      "t3_1": "plain",
+      "t3_2": "plain",
+      "t3_3": "plain",
+      "t3_4": "plain",
+      "t3_5": "plain",
+      "t3_6": "plain",
+      "t3_7": "plain",
+      "r3": "plain",
+      "t4_0": "active",
+      "t4_1": "active",
+      "t4_2": "active",
+      "t4_3": "active",
+      "t4_4": "active",
+      "t4_5": "active",
+      "t4_6": "active",
+      "t4_7": "active",
+      "r4": "active"
+     },
+     "show": [
+      "t4_0",
+      "t4_1",
+      "t4_2",
+      "t4_3",
+      "t4_4",
+      "t4_5",
+      "t4_6",
+      "t4_7"
+     ]
+    },
+    {
+     "say": "Trace back from the corner: a value that differs from the one above means that item was taken.",
+     "mark": {
+      "t4_0": "plain",
+      "t4_1": "plain",
+      "t4_2": "plain",
+      "t4_3": "plain",
+      "t4_4": "plain",
+      "t4_5": "plain",
+      "t4_6": "plain",
+      "t4_7": "compare",
+      "r4": "plain",
+      "t3_7": "compare",
+      "t2_3": "compare",
+      "t1_0": "compare"
+     }
+    },
+    {
+     "say": "Best value 9: take item 2 (w3, v4) and item 3 (w4, v5).",
+     "mark": {
+      "t4_7": "done",
+      "t3_7": "plain",
+      "t2_3": "plain",
+      "t1_0": "plain",
+      "r2": "done",
+      "r3": "done"
+     }
+    }
+   ],
+   "caption": "0/1 knapsack, capacity 7: items (w1, v1), (w3, v4), (w4, v5), (w5, v7)"
+  },
+  "glyph_wanted": "knapsack",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

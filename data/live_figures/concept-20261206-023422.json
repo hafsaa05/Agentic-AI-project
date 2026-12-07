@@ -1,0 +1,254 @@
+{
+ "id": "concept-20261206-023422",
+ "topic": "why do we see lightning before thunder",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T02:34:22",
+ "caption": "Lightning and thunder timing",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 524.0,
+  "caption": "Lightning and thunder timing",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 8,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Lightning and thunder timing",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Observer",
+     "at": [
+      5.5,
+      1.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Lightning",
+     "at": [
+      8.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Sound wave",
+     "at": [
+      2.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n5",
+     "text": "flash of light",
+     "at": [
+      9.25,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "thunder sound",
+     "at": [
+      1.75,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c3",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c4",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "We see lightning before hearing thunder because light travels much faster than sound.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Three sides make this work: Observer, Lightning and Sound wave.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Light reaches the observer almost instantly.",
+     "move": {
+      "n5": [
+       8.2,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "c2": "active",
+      "n5": "active"
+     },
+     "show": [
+      "n5"
+     ],
+     "link": [
+      [
+       "c3",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c3",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Sound travels slower and arrives later.",
+     "move": {
+      "n6": [
+       2.8,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "plain",
+      "c2": "active",
+      "c4": "done",
+      "n6": "active",
+      "n5": "dim"
+     },
+     "show": [
+      "n6"
+     ],
+     "link": [
+      [
+       "c4",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c4",
+       "c2",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Lightning and thunder timing"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

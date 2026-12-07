@@ -1,0 +1,39 @@
+{
+  "name": "butterfly_life_cycle",
+  "width": 420,
+  "height": 260,
+  "aliases": ["metamorphosis", "complete metamorphosis", "life cycle of a butterfly", "insect life cycle"],
+  "defaults": ["egg", "leaf", "larva", "pupa", "adult_butterfly", "wing", "metamorphosis"],
+  "anchors": {
+    "egg": [90, 70],
+    "leaf": [90, 99],
+    "larva": [330, 70],
+    "pupa": [330, 190],
+    "adult_butterfly": [90, 190],
+    "wing": [64, 176],
+    "antenna": [80, 158],
+    "metamorphosis": [205, 70]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[50, 92], [130, 92], [110, 106], [62, 106]], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [90, 70], "r": [16, 20], "role": "energy", "fill": true, "w": 2},
+    {"op": "circle", "at": [300, 74], "r": 14, "role": "plant", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [318, 70], "r": 15, "role": "plant", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [338, 68], "r": 15, "role": "plant", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [356, 72], "r": 13, "role": "plant", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [368, 74], "r": 9, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "line", "from": [316, 154], "to": [344, 154], "role": "structure", "w": 2.2},
+    {"op": "lobe", "at": [330, 190], "r": [32, 18, 34, 18], "role": "structure", "fill": true, "w": 2},
+    {"op": "lobe", "at": [64, 176], "r": [22, 26, 10, 26], "role": "highlight", "fill": true, "w": 1.9},
+    {"op": "lobe", "at": [116, 176], "r": [22, 26, 10, 26], "role": "highlight", "fill": true, "w": 1.9},
+    {"op": "lobe", "at": [70, 204], "r": [8, 20, 22, 20], "role": "highlight", "fill": true, "w": 1.9},
+    {"op": "lobe", "at": [110, 204], "r": [8, 20, 22, 20], "role": "highlight", "fill": true, "w": 1.9},
+    {"op": "ellipse", "at": [90, 190], "r": [7, 28], "role": "ink", "fill": true, "w": 1.8},
+    {"op": "line", "from": [86, 166], "to": [74, 150], "role": "ink", "w": 1.6},
+    {"op": "line", "from": [94, 166], "to": [106, 150], "role": "ink", "w": 1.6},
+    {"op": "arrow", "from": [140, 70], "to": [270, 70], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [356, 104], "to": [344, 150], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [280, 200], "to": [150, 200], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [52, 158], "to": [66, 104], "role": "muted", "w": 1.8}
+  ]
+}

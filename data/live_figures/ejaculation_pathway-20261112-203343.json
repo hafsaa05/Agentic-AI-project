@@ -1,0 +1,376 @@
+{
+ "id": "ejaculation_pathway-20261112-203343",
+ "topic": "what is ejaculation?",
+ "source": "studio",
+ "saved_at": "2026-11-12T20:33:43",
+ "caption": "Sperm travels from testes through urethra during ejaculation",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 360.0,
+  "height": 260.0,
+  "caption": "Sperm travels from testes through urethra during ejaculation",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Testis",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "testis"
+   },
+   {
+    "text": "Vas Deferens",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "vas_deferens"
+   },
+   {
+    "text": "Prostate Gland",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "prostate"
+   },
+   {
+    "text": "Urethra",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "urethra"
+   },
+   {
+    "text": "Semen / Sperm",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "semen"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_ejaculation_pathway",
+   "width": 360,
+   "height": 260,
+   "anchors": {
+    "testis": [
+     75.0,
+     205.0
+    ],
+    "vas_deferens": [
+     115.0,
+     90.0
+    ],
+    "prostate": [
+     195.0,
+     115.0
+    ],
+    "urethra": [
+     235.0,
+     165.0
+    ],
+    "semen": [
+     310.0,
+     175.0
+    ]
+   },
+   "defaults": [
+    "testis",
+    "vas_deferens",
+    "prostate",
+    "urethra",
+    "semen"
+   ],
+   "shapes": [
+    {
+     "op": "blob",
+     "points": [
+      [
+       170,
+       130
+      ],
+      [
+       215,
+       145
+      ],
+      [
+       310,
+       190
+      ],
+      [
+       315,
+       175
+      ],
+      [
+       300,
+       160
+      ],
+      [
+       205,
+       115
+      ],
+      [
+       160,
+       100
+      ]
+     ],
+     "role": "muted",
+     "fill": true,
+     "w": 1.5
+    },
+    {
+     "op": "circle",
+     "at": [
+      75,
+      205
+     ],
+     "r": 22,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "lobe",
+     "at": [
+      75,
+      195
+     ],
+     "r": [
+      8,
+      14,
+      18,
+      10
+     ],
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       75,
+       190
+      ],
+      [
+       85,
+       120
+      ],
+      [
+       130,
+       75
+      ],
+      [
+       175,
+       90
+      ],
+      [
+       195,
+       115
+      ]
+     ],
+     "width": 10,
+     "role": "biology",
+     "fill": false
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       195,
+       115
+      ],
+      [
+       240,
+       160
+      ],
+      [
+       315,
+       175
+      ]
+     ],
+     "width": 10,
+     "role": "biology",
+     "fill": false
+    },
+    {
+     "op": "lobe",
+     "at": [
+      195,
+      115
+     ],
+     "r": [
+      18,
+      22,
+      18,
+      16
+     ],
+     "role": "structure",
+     "fill": true,
+     "part": "prostate_gland"
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       75,
+       190
+      ],
+      [
+       85,
+       120
+      ],
+      [
+       130,
+       75
+      ],
+      [
+       175,
+       90
+      ],
+      [
+       195,
+       115
+      ],
+      [
+       240,
+       160
+      ],
+      [
+       315,
+       175
+      ]
+     ],
+     "width": 4,
+     "role": "process",
+     "fill": false
+    },
+    {
+     "op": "dot",
+     "at": [
+      75,
+      190
+     ],
+     "r": 6,
+     "role": "highlight",
+     "part": "semen_packet"
+    },
+    {
+     "op": "dot",
+     "at": [
+      75,
+      190
+     ],
+     "r": 4,
+     "role": "energy",
+     "part": "semen_packet_2"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "semen_packet",
+      "type": "travel",
+      "path": [
+       [
+        75.0,
+        190.0
+       ],
+       [
+        85.0,
+        120.0
+       ],
+       [
+        130.0,
+        75.0
+       ],
+       [
+        175.0,
+        90.0
+       ],
+       [
+        195.0,
+        115.0
+       ],
+       [
+        240.0,
+        160.0
+       ],
+       [
+        315.0,
+        175.0
+       ]
+      ]
+     },
+     {
+      "part": "semen_packet_2",
+      "type": "travel",
+      "offset": 0.25,
+      "path": [
+       [
+        75.0,
+        190.0
+       ],
+       [
+        85.0,
+        120.0
+       ],
+       [
+        130.0,
+        75.0
+       ],
+       [
+        175.0,
+        90.0
+       ],
+       [
+        195.0,
+        115.0
+       ],
+       [
+        240.0,
+        160.0
+       ],
+       [
+        315.0,
+        175.0
+       ]
+      ]
+     },
+     {
+      "part": "prostate_gland",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       195.0,
+       115.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "sperm_transport_during_ejaculation",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

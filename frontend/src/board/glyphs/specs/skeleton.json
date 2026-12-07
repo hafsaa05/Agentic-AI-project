@@ -1,0 +1,40 @@
+{
+  "name": "skeleton",
+  "width": 220,
+  "height": 340,
+  "aliases": ["human skeleton", "skeletal system", "bones of the body", "the skeleton"],
+  "defaults": ["skull", "mandible", "ribs", "spine", "pelvis", "femur", "tibia", "humerus"],
+  "anchors": {
+    "skull": [110, 44],
+    "mandible": [110, 70],
+    "clavicle": [110, 80],
+    "humerus": [73, 114],
+    "ribs": [140, 116],
+    "spine": [110, 150],
+    "radius_ulna": [64, 161],
+    "pelvis": [110, 214],
+    "femur": [88, 258],
+    "tibia": [85, 304]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[110, 70], [110, 190]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "arc", "at": [110, 96], "r": 36, "deg": [50, 130], "role": "structure", "w": 2.2},
+    {"op": "arc", "at": [110, 116], "r": 36, "deg": [50, 130], "role": "structure", "w": 2.2},
+    {"op": "arc", "at": [110, 136], "r": 36, "deg": [50, 130], "role": "structure", "w": 2.2},
+    {"op": "arc", "at": [110, 96], "r": 36, "deg": [230, 310], "role": "structure", "w": 2.2},
+    {"op": "arc", "at": [110, 116], "r": 36, "deg": [230, 310], "role": "structure", "w": 2.2},
+    {"op": "arc", "at": [110, 136], "r": 36, "deg": [230, 310], "role": "structure", "w": 2.2},
+    {"op": "line", "from": [82, 80], "to": [138, 80], "role": "structure", "w": 2.4},
+    {"op": "circle", "at": [110, 44], "r": 26, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [110, 66], "r": [6, 16, 12, 16], "role": "structure", "fill": true, "w": 1.9},
+    {"op": "poly", "points": [[78, 196], [142, 196], [150, 216], [132, 232], [110, 222], [88, 232], [70, 216]], "role": "structure", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[92, 228], [86, 286]], "width": 12, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[128, 228], [134, 286]], "width": 12, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[86, 286], [84, 322]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[134, 286], [136, 322]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[80, 88], [66, 140]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[140, 88], [154, 140]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[66, 140], [62, 182]], "width": 9, "role": "structure", "fill": true, "w": 2},
+    {"op": "tube", "points": [[154, 140], [158, 182]], "width": 9, "role": "structure", "fill": true, "w": 2}
+  ]
+}

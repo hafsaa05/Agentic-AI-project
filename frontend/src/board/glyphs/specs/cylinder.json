@@ -1,0 +1,25 @@
+{
+  "name": "cylinder",
+  "width": 260,
+  "height": 280,
+  "aliases": ["circular cylinder", "volume of a cylinder", "cylindrical solid"],
+  "defaults": ["top_face", "base", "radius", "height", "curved_surface", "axis", "diameter"],
+  "anchors": {
+    "top_face": [130, 52],
+    "base": [130, 228],
+    "radius": [170, 70],
+    "height": [216, 140],
+    "curved_surface": [130, 140],
+    "axis": [130, 180],
+    "diameter": [90, 70]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [130, 210], "r": [74, 24], "role": "structure", "fill": true, "w": 2},
+    {"op": "rect", "at": [56, 70], "size": [148, 140], "rx": 0, "role": "structure", "fill": true, "w": 2},
+    {"op": "ellipse", "at": [130, 70], "r": [74, 24], "role": "structure", "fill": true, "w": 2},
+    {"op": "line", "from": [130, 70], "to": [130, 210], "role": "muted", "w": 1.5, "dash": true},
+    {"op": "line", "from": [56, 70], "to": [204, 70], "role": "muted", "w": 1.5, "dash": true},
+    {"op": "arrow", "from": [130, 70], "to": [204, 70], "role": "highlight", "w": 2},
+    {"op": "arrow", "from": [216, 70], "to": [216, 210], "role": "highlight", "w": 2}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "atmosphere_layers",
+  "width": 340,
+  "height": 300,
+  "aliases": ["layers of the atmosphere", "troposphere", "atmosphere", "earth atmosphere"],
+  "defaults": ["ground", "troposphere", "ozone_layer", "stratosphere", "mesosphere", "thermosphere", "exosphere", "satellite"],
+  "anchors": {
+    "exosphere": [170, 82],
+    "thermosphere": [170, 126],
+    "mesosphere": [170, 170],
+    "stratosphere": [170, 218],
+    "ozone_layer": [110, 206],
+    "troposphere": [170, 258],
+    "ground": [170, 285],
+    "satellite": [261, 122],
+    "meteor": [232, 164]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 60], "size": [280, 44], "rx": 6, "role": "abstract", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [30, 104], "size": [280, 44], "rx": 6, "role": "heat", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [30, 148], "size": [280, 44], "rx": 6, "role": "process", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [30, 192], "size": [280, 44], "rx": 6, "role": "plant", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [30, 236], "size": [280, 44], "rx": 6, "role": "water", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [30, 280], "size": [280, 12], "rx": 4, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "line", "from": [40, 206], "to": [300, 206], "role": "energy", "w": 3, "dash": true},
+    {"op": "rect", "at": [250, 116], "size": [22, 12], "rx": 3, "role": "muted", "fill": true, "w": 1.5},
+    {"op": "line", "from": [220, 150], "to": [244, 178], "role": "heat", "w": 2.4},
+    {"op": "poly", "points": [[70, 252], [96, 252], [104, 258], [70, 262]], "role": "muted", "fill": true, "w": 1.5}
+  ]
+}

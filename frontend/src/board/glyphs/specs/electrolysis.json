@@ -1,0 +1,35 @@
+{
+  "name": "electrolysis",
+  "width": 340,
+  "height": 280,
+  "aliases": ["electrolytic cell", "electrolysing", "electrolysis of solution"],
+  "defaults": ["beaker", "electrolyte", "anode", "cathode", "battery", "bubbles", "cation", "anion"],
+  "anchors": {
+    "beaker": [60, 90],
+    "electrolyte": [170, 230],
+    "anode": [120, 100],
+    "cathode": [220, 100],
+    "battery": [161, 26],
+    "bubbles": [124, 140],
+    "cation": [196, 196],
+    "anion": [144, 214]
+  },
+  "shapes": [
+    {"op": "rect", "at": [50, 80], "size": [240, 170], "rx": 8, "role": "muted", "w": 2.2},
+    {"op": "rect", "at": [56, 120], "size": [228, 124], "rx": 6, "role": "water", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [110, 60], "size": [20, 150], "rx": 3, "role": "structure", "fill": true, "w": 2},
+    {"op": "rect", "at": [210, 60], "size": [20, 150], "rx": 3, "role": "structure", "fill": true, "w": 2},
+    {"op": "line", "from": [120, 60], "to": [120, 26], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [120, 26], "to": [156, 26], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [156, 14], "to": [156, 38], "role": "ink", "w": 3},
+    {"op": "line", "from": [166, 20], "to": [166, 32], "role": "ink", "w": 2},
+    {"op": "line", "from": [166, 26], "to": [220, 26], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [220, 26], "to": [220, 60], "role": "ink", "w": 1.8},
+    {"op": "dot", "at": [124, 140], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [126, 168], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [206, 140], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [204, 168], "r": 5, "role": "energy"},
+    {"op": "arrow", "from": [176, 196], "to": [206, 196], "role": "heat", "w": 1.8},
+    {"op": "arrow", "from": [164, 214], "to": [134, 214], "role": "water", "w": 1.8}
+  ]
+}

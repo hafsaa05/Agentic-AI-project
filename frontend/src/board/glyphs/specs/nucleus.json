@@ -1,0 +1,31 @@
+{
+  "name": "nucleus",
+  "width": 300,
+  "height": 240,
+  "aliases": ["cell nucleus", "nuclear envelope", "nucleolus", "control centre of the cell"],
+  "defaults": ["nuclear_envelope", "double_membrane", "nuclear_pore", "nucleolus", "chromatin", "nucleoplasm", "dna"],
+  "anchors": {
+    "nuclear_envelope": [150, 26],
+    "double_membrane": [150, 206],
+    "perinuclear_space": [64, 120],
+    "nuclear_pore": [229, 75],
+    "nucleolus": [178, 102],
+    "chromatin": [128, 160],
+    "dna": [128, 86],
+    "nucleoplasm": [116, 180]
+  },
+  "shapes": [
+    {"op": "circle", "at": [150, 120], "r": 96, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [150, 120], "r": 86, "role": "biology", "fill": true, "w": 2},
+    {"op": "dot", "at": [150, 29], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [229, 75], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [229, 165], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [150, 211], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [71, 165], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [71, 75], "r": 5, "role": "muted"},
+    {"op": "circle", "at": [178, 102], "r": 26, "role": "abstract", "fill": true, "w": 2},
+    {"op": "tube", "points": [[100, 150], [126, 166], [152, 152], [176, 168]], "width": 7, "role": "heat", "fill": true, "w": 1.6},
+    {"op": "tube", "points": [[104, 90], [128, 78], [150, 92]], "width": 7, "role": "heat", "fill": true, "w": 1.6},
+    {"op": "tube", "points": [[186, 148], [210, 138], [214, 158]], "width": 7, "role": "heat", "fill": true, "w": 1.6}
+  ]
+}

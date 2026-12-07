@@ -1,0 +1,410 @@
+{
+ "id": "recursion_factorial-20261115-001617",
+ "topic": "how recursion works",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-15T00:16:17",
+ "caption": "f(4), where f(n) = n × f(n − 1), and f(1) = 1",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 466.0,
+  "caption": "f(4), where f(n) = n × f(n − 1), and f(1) = 1",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_recursion_factorial",
+   "cols": 3,
+   "rows": 7,
+   "items": [
+    {
+     "id": "c0",
+     "text": "f(4)",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "c1",
+     "text": "f(3)",
+     "at": [
+      0.0,
+      1.7
+     ],
+     "kind": "node",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "f(2)",
+     "at": [
+      0.0,
+      3.4
+     ],
+     "kind": "node",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "f(1)",
+     "at": [
+      0.0,
+      5.1
+     ],
+     "kind": "node",
+     "hidden": true
+    },
+    {
+     "id": "vc1",
+     "text": "6",
+     "at": [
+      0.0,
+      1.7
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "vc2",
+     "text": "2",
+     "at": [
+      0.0,
+      3.4
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "vc3",
+     "text": "1",
+     "at": [
+      0.0,
+      5.1
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "ans",
+     "text": "= 24",
+     "at": [
+      1.1,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "st",
+     "text": "call stack",
+     "at": [
+      2.2,
+      6.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "kc0",
+     "text": "f(4)",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "kc1",
+     "text": "f(3)",
+     "at": [
+      0.0,
+      1.7
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "kc2",
+     "text": "f(2)",
+     "at": [
+      0.0,
+      3.4
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "kc3",
+     "text": "f(1)",
+     "at": [
+      0.0,
+      5.1
+     ],
+     "kind": "cell",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c0",
+     "to": "c1",
+     "hidden": true
+    },
+    {
+     "from": "c1",
+     "to": "c2",
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c3",
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "Call f(4), where f(n) = n × f(n − 1), and f(1) = 1. It needs f(3) first.",
+     "move": {
+      "kc0": [
+       2.2,
+       5.1
+      ]
+     },
+     "mark": {
+      "c0": "active",
+      "kc0": "active"
+     },
+     "show": [
+      "kc0"
+     ]
+    },
+    {
+     "say": "f(4) waits. f(3) needs f(2) first.",
+     "move": {
+      "kc1": [
+       2.2,
+       4.1
+      ]
+     },
+     "mark": {
+      "c0": "compare",
+      "kc0": "plain",
+      "c1": "active",
+      "kc1": "active"
+     },
+     "show": [
+      "c1",
+      "kc1"
+     ],
+     "link": [
+      [
+       "c0",
+       "c1"
+      ]
+     ]
+    },
+    {
+     "say": "f(3) waits. f(2) needs f(1) first.",
+     "move": {
+      "kc2": [
+       2.2,
+       3.1
+      ]
+     },
+     "mark": {
+      "c1": "compare",
+      "kc1": "plain",
+      "c2": "active",
+      "kc2": "active"
+     },
+     "show": [
+      "c2",
+      "kc2"
+     ],
+     "link": [
+      [
+       "c1",
+       "c2"
+      ]
+     ]
+    },
+    {
+     "say": "f(1) = 1: the base case, no more calls.",
+     "move": {
+      "kc3": [
+       2.2,
+       2.1
+      ]
+     },
+     "mark": {
+      "c2": "compare",
+      "kc2": "plain",
+      "c3": "active",
+      "kc3": "active"
+     },
+     "show": [
+      "c3",
+      "kc3"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ]
+    },
+    {
+     "say": "f(1) = 1, returned to f(2).",
+     "move": {
+      "vc3": [
+       0.45,
+       4.25
+      ],
+      "kc3": [
+       0.0,
+       5.1
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "kc3": "plain",
+      "vc3": "done",
+      "c2": "active",
+      "kc2": "active"
+     },
+     "show": [
+      "vc3"
+     ],
+     "hide": [
+      "kc3"
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "f(2) = 2 × 1 = 2, returned to f(3).",
+     "move": {
+      "vc2": [
+       0.45,
+       2.55
+      ],
+      "kc2": [
+       0.0,
+       3.4
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "kc2": "plain",
+      "vc2": "done",
+      "c1": "active",
+      "kc1": "active"
+     },
+     "show": [
+      "vc2"
+     ],
+     "hide": [
+      "kc2"
+     ],
+     "tint": [
+      [
+       "c1",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "f(3) = 3 × 2 = 6, returned to f(4).",
+     "move": {
+      "vc1": [
+       0.45,
+       0.85
+      ],
+      "kc1": [
+       0.0,
+       1.7
+      ]
+     },
+     "mark": {
+      "c1": "done",
+      "kc1": "plain",
+      "vc1": "done",
+      "c0": "active",
+      "kc0": "active"
+     },
+     "show": [
+      "vc1"
+     ],
+     "hide": [
+      "kc1"
+     ],
+     "tint": [
+      [
+       "c0",
+       "c1",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "f(4) = 4 × 6 = 24. All calls have returned; the stack is empty.",
+     "move": {
+      "kc0": [
+       0.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c0": "done",
+      "kc0": "plain",
+      "ans": "done"
+     },
+     "show": [
+      "ans"
+     ],
+     "hide": [
+      "kc0"
+     ]
+    }
+   ],
+   "caption": "f(4), where f(n) = n × f(n − 1), and f(1) = 1"
+  },
+  "glyph_wanted": "recursion_factorial",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

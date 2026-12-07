@@ -1,0 +1,32 @@
+{
+  "name": "logic_gate",
+  "width": 420,
+  "height": 240,
+  "aliases": ["logic gates", "and or not gate", "digital logic symbols"],
+  "defaults": ["and_gate", "or_gate", "not_gate", "input", "output", "inverting_bubble", "signal", "gate_symbol"],
+  "anchors": {
+    "and_gate": [86, 100],
+    "or_gate": [200, 100],
+    "not_gate": [324, 100],
+    "input": [26, 76],
+    "output": [140, 100],
+    "signal": [156, 124],
+    "gate_symbol": [206, 64],
+    "inverting_bubble": [364, 100]
+  },
+  "shapes": [
+    {"op": "rect", "at": [46, 60], "size": [40, 80], "rx": 0, "role": "process", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [86, 100], "r": 40, "deg": [0, 180], "role": "process", "fill": true, "w": 2.2},
+    {"op": "line", "from": [16, 76], "to": [46, 76], "role": "ink", "w": 2},
+    {"op": "line", "from": [16, 124], "to": [46, 124], "role": "ink", "w": 2},
+    {"op": "line", "from": [126, 100], "to": [152, 100], "role": "ink", "w": 2},
+    {"op": "poly", "points": [[170, 60], [206, 60], [240, 100], [206, 140], [170, 140], [186, 100]], "role": "water", "fill": true, "w": 2.2},
+    {"op": "line", "from": [146, 76], "to": [178, 76], "role": "ink", "w": 2},
+    {"op": "line", "from": [146, 124], "to": [178, 124], "role": "ink", "w": 2},
+    {"op": "line", "from": [240, 100], "to": [266, 100], "role": "ink", "w": 2},
+    {"op": "poly", "points": [[300, 66], [356, 100], [300, 134]], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [364, 100], "r": 8, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "line", "from": [274, 100], "to": [300, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [372, 100], "to": [400, 100], "role": "ink", "w": 2}
+  ]
+}

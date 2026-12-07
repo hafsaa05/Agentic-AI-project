@@ -1,0 +1,277 @@
+{
+ "id": "bubble_sort-20261113-132103",
+ "topic": "how would you put 9, 4, 7 and 1 in order by swapping neighbours",
+ "source": "studio",
+ "saved_at": "2026-11-13T13:21:03",
+ "caption": "Bubble sort on 9, 4, 7, 1",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 176.0,
+  "caption": "Bubble sort on 9, 4, 7, 1",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_bubble_sort",
+   "cols": 4,
+   "rows": 2,
+   "items": [
+    {
+     "id": "v0",
+     "text": "9",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v1",
+     "text": "4",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v2",
+     "text": "7",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v3",
+     "text": "1",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "j",
+     "text": "j",
+     "at": [
+      0.0,
+      1.0
+     ],
+     "kind": "pointer"
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Pass 1: compare 9 and 4.",
+     "move": {
+      "j": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v0": "compare",
+      "v1": "compare"
+     }
+    },
+    {
+     "say": "9 > 4, so they swap.",
+     "move": {
+      "v0": [
+       1.0,
+       0.0
+      ],
+      "v1": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "say": "Pass 1: compare 9 and 7.",
+     "move": {
+      "j": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v1": "plain",
+      "v0": "compare",
+      "v2": "compare"
+     }
+    },
+    {
+     "say": "9 > 7, so they swap.",
+     "move": {
+      "v0": [
+       2.0,
+       0.0
+      ],
+      "v2": [
+       1.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "say": "Pass 1: compare 9 and 1.",
+     "move": {
+      "j": [
+       2.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v2": "plain",
+      "v0": "compare",
+      "v3": "compare"
+     }
+    },
+    {
+     "say": "9 > 1, so they swap.",
+     "move": {
+      "v0": [
+       3.0,
+       0.0
+      ],
+      "v3": [
+       2.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "say": "Pass 1 done: 9 has bubbled to its final place.",
+     "mark": {
+      "v3": "plain",
+      "v0": "done"
+     }
+    },
+    {
+     "say": "Pass 2: compare 4 and 7. In order, no swap.",
+     "move": {
+      "j": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v1": "compare",
+      "v2": "compare"
+     }
+    },
+    {
+     "say": "Pass 2: compare 7 and 1.",
+     "move": {
+      "j": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v1": "plain",
+      "v2": "compare",
+      "v3": "compare"
+     }
+    },
+    {
+     "say": "7 > 1, so they swap.",
+     "move": {
+      "v2": [
+       2.0,
+       0.0
+      ],
+      "v3": [
+       1.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "say": "Pass 2 done: 7 has bubbled to its final place.",
+     "mark": {
+      "v3": "plain",
+      "v2": "done"
+     }
+    },
+    {
+     "say": "Pass 3: compare 4 and 1.",
+     "move": {
+      "j": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v1": "compare",
+      "v3": "compare"
+     }
+    },
+    {
+     "say": "4 > 1, so they swap.",
+     "move": {
+      "v1": [
+       1.0,
+       0.0
+      ],
+      "v3": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "say": "Pass 3 done: 4 has bubbled to its final place.",
+     "mark": {
+      "v3": "plain",
+      "v1": "done"
+     }
+    },
+    {
+     "say": "Only 1 is left, so it is in place. Sorted: 1, 4, 7, 9.",
+     "mark": {
+      "v3": "done"
+     },
+     "hide": [
+      "j"
+     ]
+    }
+   ],
+   "caption": "Bubble sort on 9, 4, 7, 1"
+  },
+  "glyph_wanted": "bubble_sort",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

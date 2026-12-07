@@ -1,0 +1,37 @@
+{
+  "name": "female_reproductive_system",
+  "width": 400,
+  "height": 300,
+  "aliases": ["female reproductive organs", "uterus and ovaries", "female genital tract"],
+  "defaults": ["fimbria", "fallopian_tube", "ovary", "follicle", "uterus", "endometrium", "cervix", "vagina"],
+  "anchors": {
+    "fimbria": [70, 96],
+    "fallopian_tube": [122, 100],
+    "ovary": [328, 144],
+    "follicle": [64, 140],
+    "uterus": [200, 140],
+    "endometrium": [200, 160],
+    "cervix": [200, 206],
+    "vagina": [200, 258]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[160, 120], [122, 100], [92, 110]], "width": 14, "role": "process", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[240, 120], [278, 100], [308, 110]], "width": 14, "role": "process", "fill": true, "w": 2.1},
+    {"op": "line", "from": [86, 102], "to": [66, 90], "role": "process", "w": 2},
+    {"op": "line", "from": [84, 110], "to": [62, 108], "role": "process", "w": 2},
+    {"op": "line", "from": [86, 118], "to": [66, 126], "role": "process", "w": 2},
+    {"op": "line", "from": [314, 102], "to": [334, 90], "role": "process", "w": 2},
+    {"op": "line", "from": [316, 110], "to": [338, 108], "role": "process", "w": 2},
+    {"op": "line", "from": [314, 118], "to": [334, 126], "role": "process", "w": 2},
+    {"op": "line", "from": [72, 128], "to": [80, 116], "role": "muted", "w": 1.8},
+    {"op": "line", "from": [328, 128], "to": [320, 116], "role": "muted", "w": 1.8},
+    {"op": "lobe", "at": [72, 144], "r": [16, 22, 16, 22], "role": "biology", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [328, 144], "r": [16, 22, 16, 22], "role": "biology", "fill": true, "w": 2.2},
+    {"op": "dot", "at": [64, 140], "r": 4, "role": "energy"},
+    {"op": "dot", "at": [80, 150], "r": 4, "role": "energy"},
+    {"op": "tube", "points": [[200, 216], [200, 272]], "width": 30, "role": "muted", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[158, 112], [242, 112], [232, 168], [214, 196], [186, 196], [168, 168]], "role": "biology", "fill": true, "w": 2.4},
+    {"op": "poly", "points": [[176, 124], [224, 124], [200, 178]], "role": "heat", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [186, 194], "size": [28, 26], "rx": 6, "role": "structure", "fill": true, "w": 2.2}
+  ]
+}

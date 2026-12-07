@@ -1,0 +1,31 @@
+{
+  "name": "male_reproductive_system",
+  "width": 400,
+  "height": 320,
+  "aliases": ["male reproductive organs", "testis and vas deferens", "male genital tract"],
+  "defaults": ["bladder", "seminal_vesicle", "prostate_gland", "vas_deferens", "urethra", "penis", "epididymis", "testis", "scrotum"],
+  "anchors": {
+    "bladder": [168, 70],
+    "seminal_vesicle": [240, 112],
+    "prostate_gland": [172, 146],
+    "vas_deferens": [100, 190],
+    "urethra": [260, 242],
+    "penis": [300, 250],
+    "glans": [366, 252],
+    "epididymis": [72, 262],
+    "testis": [104, 258],
+    "scrotum": [104, 300]
+  },
+  "shapes": [
+    {"op": "blob", "points": [[104, 212], [144, 244], [138, 292], [104, 306], [68, 292], [62, 244]], "role": "muted", "w": 2.2},
+    {"op": "lobe", "at": [104, 258], "r": [26, 30, 26, 30], "role": "biology", "fill": true, "w": 2.3},
+    {"op": "curve", "points": [[80, 236], [70, 260], [86, 282], [114, 288]], "role": "heat", "w": 3},
+    {"op": "tube", "points": [[108, 236], [94, 182], [126, 138], [162, 130]], "width": 10, "role": "structure", "fill": true, "w": 2},
+    {"op": "lobe", "at": [168, 70], "r": [34, 42, 34, 42], "role": "water", "fill": true, "w": 2.4},
+    {"op": "lobe", "at": [240, 112], "r": [20, 30, 20, 30], "role": "plant", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [172, 146], "r": 26, "role": "process", "fill": true, "w": 2.3},
+    {"op": "tube", "points": [[214, 244], [300, 250], [352, 252]], "width": 46, "role": "muted", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [366, 252], "r": [24, 20, 24, 20], "role": "structure", "fill": true, "w": 2.3},
+    {"op": "tube", "points": [[172, 164], [178, 208], [232, 240], [330, 248]], "width": 14, "role": "energy", "fill": true, "w": 2}
+  ]
+}

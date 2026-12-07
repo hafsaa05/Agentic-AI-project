@@ -1,0 +1,363 @@
+{
+ "id": "uv_absorption_ozone_layer-20261112-183133",
+ "topic": "ozone layers",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:31:33",
+ "caption": "Ozone layer absorbs harmful high-energy UV radiation",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 420.0,
+  "height": 300.0,
+  "caption": "Ozone layer absorbs harmful high-energy UV radiation",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sun",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "sun"
+   },
+   {
+    "text": "UV-B Rays",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "uv_b"
+   },
+   {
+    "text": "UV-A Rays",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "uv_a"
+   },
+   {
+    "text": "Ozone Layer",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "ozone_layer"
+   },
+   {
+    "text": "Ozone (O₃)",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "ozone_molecule"
+   },
+   {
+    "text": "Earth Surface",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "earth"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_uv_absorption_ozone_layer",
+   "width": 420,
+   "height": 300,
+   "anchors": {
+    "sun": [
+     60.0,
+     45.0
+    ],
+    "uv_b": [
+     115.0,
+     85.0
+    ],
+    "uv_a": [
+     215.0,
+     160.0
+    ],
+    "ozone_layer": [
+     290.0,
+     140.0
+    ],
+    "ozone_molecule": [
+     150.0,
+     145.0
+    ],
+    "earth": [
+     210.0,
+     275.0
+    ]
+   },
+   "defaults": [
+    "sun",
+    "uv_b",
+    "uv_a",
+    "ozone_layer",
+    "ozone_molecule",
+    "earth"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      12,
+      250
+     ],
+     "size": [
+      396,
+      40
+     ],
+     "rx": 8,
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      12,
+      110
+     ],
+     "size": [
+      396,
+      75
+     ],
+     "rx": 10,
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      55,
+      45
+     ],
+     "r": 28,
+     "role": "energy",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      140,
+      145
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_1"
+    },
+    {
+     "op": "circle",
+     "at": [
+      155,
+      140
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_1"
+    },
+    {
+     "op": "circle",
+     "at": [
+      155,
+      155
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_1"
+    },
+    {
+     "op": "circle",
+     "at": [
+      235,
+      135
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_2"
+    },
+    {
+     "op": "circle",
+     "at": [
+      250,
+      130
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_2"
+    },
+    {
+     "op": "circle",
+     "at": [
+      250,
+      145
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_2"
+    },
+    {
+     "op": "circle",
+     "at": [
+      325,
+      150
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_3"
+    },
+    {
+     "op": "circle",
+     "at": [
+      340,
+      145
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_3"
+    },
+    {
+     "op": "circle",
+     "at": [
+      340,
+      160
+     ],
+     "r": 9,
+     "role": "highlight",
+     "fill": true,
+     "part": "ozone_3"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      80,
+      60
+     ],
+     "to": [
+      140,
+      130
+     ],
+     "role": "heat",
+     "w": 3,
+     "part": "uv_b_ray_1"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      85,
+      45
+     ],
+     "to": [
+      230,
+      120
+     ],
+     "role": "heat",
+     "w": 3,
+     "part": "uv_b_ray_2"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      85,
+      30
+     ],
+     "to": [
+      345,
+      250
+     ],
+     "role": "abstract",
+     "w": 2.5,
+     "part": "uv_a_ray"
+    },
+    {
+     "op": "dot",
+     "at": [
+      140,
+      130
+     ],
+     "r": 12,
+     "role": "energy",
+     "part": "absorption_flash"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "uv_b_ray_1",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "uv_b_ray_2",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "uv_a_ray",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "ozone_1",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       150.0,
+       145.0
+      ]
+     },
+     {
+      "part": "ozone_2",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       245.0,
+       135.0
+      ]
+     },
+     {
+      "part": "ozone_3",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       335.0,
+       150.0
+      ]
+     },
+     {
+      "part": "absorption_flash",
+      "type": "flash"
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "uv_absorption_by_ozone_layer",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

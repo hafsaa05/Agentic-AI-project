@@ -1,0 +1,342 @@
+{
+ "id": "penile_erection_mechanism-20261112-203318",
+ "topic": "how does penis works? in detail please",
+ "source": "studio",
+ "saved_at": "2026-11-12T20:33:18",
+ "caption": "Arterial blood fills cavernosal spaces, compressing venous outflow",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 360.0,
+  "height": 260.0,
+  "caption": "Arterial blood fills cavernosal spaces, compressing venous outflow",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Corpus Cavernosum",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "corpus_cavernosum"
+   },
+   {
+    "text": "Cavernosal Artery",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "cavernosal_artery"
+   },
+   {
+    "text": "Dorsal Vein",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "dorsal_vein"
+   },
+   {
+    "text": "Urethra",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "urethra"
+   },
+   {
+    "text": "Tunica Albuginea",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "tunica_albuginea"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_penile_erection_mechanism",
+   "width": 360,
+   "height": 260,
+   "anchors": {
+    "cavernosal_artery": [
+     145.0,
+     115.0
+    ],
+    "corpus_cavernosum": [
+     130.0,
+     95.0
+    ],
+    "corpus_spongiosum": [
+     180.0,
+     175.0
+    ],
+    "urethra": [
+     180.0,
+     180.0
+    ],
+    "tunica_albuginea": [
+     258.0,
+     120.0
+    ],
+    "dorsal_vein": [
+     180.0,
+     48.0
+    ],
+    "blood_inflow": [
+     75.0,
+     115.0
+    ]
+   },
+   "defaults": [
+    "corpus_cavernosum",
+    "cavernosal_artery",
+    "dorsal_vein",
+    "urethra",
+    "tunica_albuginea"
+   ],
+   "shapes": [
+    {
+     "op": "blob",
+     "points": [
+      [
+       180,
+       32
+      ],
+      [
+       262,
+       85
+      ],
+      [
+       262,
+       175
+      ],
+      [
+       180,
+       222
+      ],
+      [
+       98,
+       175
+      ],
+      [
+       98,
+       85
+      ]
+     ],
+     "role": "structure",
+     "fill": true,
+     "w": 3
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      180,
+      48
+     ],
+     "r": [
+      22,
+      10
+     ],
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      142,
+      115
+     ],
+     "r": [
+      42,
+      35
+     ],
+     "role": "biology",
+     "fill": true,
+     "part": "cavernosum_tissue"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      218,
+      115
+     ],
+     "r": [
+      42,
+      35
+     ],
+     "role": "biology",
+     "fill": true,
+     "part": "cavernosum_tissue"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      180,
+      175
+     ],
+     "r": [
+      32,
+      22
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      180,
+      180
+     ],
+     "r": [
+      12,
+      6
+     ],
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       35,
+       115
+      ],
+      [
+       145,
+       115
+      ]
+     ],
+     "width": 6,
+     "role": "heat",
+     "part": "artery_flow"
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       325,
+       115
+      ],
+      [
+       215,
+       115
+      ]
+     ],
+     "width": 6,
+     "role": "heat",
+     "part": "artery_flow"
+    },
+    {
+     "op": "dot",
+     "at": [
+      35,
+      115
+     ],
+     "r": 5,
+     "role": "highlight",
+     "part": "blood_cell_1"
+    },
+    {
+     "op": "dot",
+     "at": [
+      325,
+      115
+     ],
+     "r": 5,
+     "role": "highlight",
+     "part": "blood_cell_2"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "cavernosum_tissue",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       180.0,
+       115.0
+      ]
+     },
+     {
+      "part": "artery_flow",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "blood_cell_1",
+      "type": "travel",
+      "path": [
+       [
+        35.0,
+        115.0
+       ],
+       [
+        90.0,
+        115.0
+       ],
+       [
+        145.0,
+        115.0
+       ],
+       [
+        130.0,
+        130.0
+       ],
+       [
+        150.0,
+        100.0
+       ]
+      ]
+     },
+     {
+      "part": "blood_cell_2",
+      "type": "travel",
+      "path": [
+       [
+        325.0,
+        115.0
+       ],
+       [
+        270.0,
+        115.0
+       ],
+       [
+        215.0,
+        115.0
+       ],
+       [
+        230.0,
+        130.0
+       ],
+       [
+        210.0,
+        100.0
+       ]
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "penile_erection_blood_flow_dynamics",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

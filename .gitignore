@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build output
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment: never commit real values, copy .env.example instead
+.env
+.env.*
+!.env.example
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Playwright MCP test artifacts
+.playwright-mcp/
+
+# GCP Workload Identity Federation credentials
+gha-creds-*.json
+.vercel
+
+# Generated diagram contact sheet (npm run gallery)
+frontend/diagram-gallery.html
+# Generated glyph authoring sheet (npm run glyphs)
+frontend/glyph-sheet.html
+frontend/kit3-sheet.html
+frontend/kit3-compare.html
+frontend/heart-gate.html
+# Generated lesson board sheet (npm run lesson)
+frontend/lesson-sheet.html
+
+# Backend log file (LOG_FILE)
+logs/
+scripts/mcp_eval/runs/
+
+# Local logs
+*.log

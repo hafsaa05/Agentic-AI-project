@@ -1,0 +1,31 @@
+{
+  "name": "root_system",
+  "width": 320,
+  "height": 300,
+  "aliases": ["plant roots", "tap root system", "root structure", "roots of a plant"],
+  "defaults": ["stem", "soil", "tap_root", "lateral_root", "secondary_root", "root_hair", "root_tip"],
+  "anchors": {
+    "stem": [158, 50],
+    "soil": [50, 120],
+    "tap_root": [158, 150],
+    "lateral_root": [120, 148],
+    "secondary_root": [214, 192],
+    "root_hair": [66, 180],
+    "root_tip": [158, 250],
+    "root_cap": [158, 264]
+  },
+  "shapes": [
+    {"op": "rect", "at": [20, 90], "size": [280, 190], "rx": 4, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [150, 30], "size": [16, 60], "rx": 3, "role": "plant", "fill": true, "w": 2},
+    {"op": "tube", "points": [[158, 90], [158, 150], [152, 210], [158, 258]], "width": 22, "role": "plant", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[158, 130], [110, 150], [76, 180]], "width": 10, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "tube", "points": [[158, 170], [206, 186], [240, 214]], "width": 10, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "tube", "points": [[156, 206], [112, 224], [84, 250]], "width": 9, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "tube", "points": [[156, 226], [200, 244], [228, 268]], "width": 9, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "line", "from": [76, 180], "to": [60, 172], "role": "plant", "w": 1.6},
+    {"op": "line", "from": [76, 180], "to": [62, 190], "role": "plant", "w": 1.6},
+    {"op": "line", "from": [240, 214], "to": [256, 206], "role": "plant", "w": 1.6},
+    {"op": "line", "from": [240, 214], "to": [254, 224], "role": "plant", "w": 1.6},
+    {"op": "lobe", "at": [158, 264], "r": [8, 14, 12, 14], "role": "muted", "fill": true, "w": 1.8}
+  ]
+}

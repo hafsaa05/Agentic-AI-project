@@ -1,0 +1,409 @@
+{
+ "id": "concept-20261114-192243",
+ "topic": "how does a central bank work",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:22:43",
+ "caption": "Central bank",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 466.0,
+  "caption": "Central bank",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 7,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Central bank",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Central bank",
+     "at": [
+      2.6,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Commercial banks",
+     "at": [
+      8.4,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n4",
+     "text": "policy interest rate",
+     "at": [
+      3.45,
+      4.8
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n5",
+     "text": "open market operations",
+     "at": [
+      3.45,
+      3.7
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "reserve requirements",
+     "at": [
+      3.45,
+      5.55
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c7",
+     "text": "Set policy rate",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c8",
+     "text": "Conduct OMO",
+     "at": [
+      8.7,
+      6.25
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c9",
+     "text": "Change reserves",
+     "at": [
+      2.3,
+      6.3
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c2",
+     "to": "c3",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c7",
+     "to": "c8",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c8",
+     "to": "c9",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c9",
+     "to": "c7",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "A central bank is the nation's bank of banks that controls money supply and ensures financial stability.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: Central bank and Commercial banks.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Sets the cost of borrowing reserves.",
+     "move": {
+      "n4": [
+       5.5,
+       4.8
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n4": "active"
+     },
+     "show": [
+      "n4"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Buys or sells securities to add or drain reserves.",
+     "move": {
+      "n5": [
+       5.5,
+       3.7
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n5": "active",
+      "n4": "dim"
+     },
+     "show": [
+      "n5"
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Mandates a fraction of deposits to hold as reserves.",
+     "move": {
+      "n6": [
+       5.5,
+       5.55
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n6": "active",
+      "n5": "dim"
+     },
+     "show": [
+      "n6"
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "First, Set policy rate: adjust interest to influence borrowing costs.",
+     "mark": {
+      "c7": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c7"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "n4",
+      "n5",
+      "n6"
+     ],
+     "unlink": [
+      [
+       "c2",
+       "c3"
+      ]
+     ]
+    },
+    {
+     "say": "Then Conduct OMO: buy/sell securities to change bank liquidity.",
+     "mark": {
+      "c8": "active",
+      "c7": "done"
+     },
+     "show": [
+      "c8"
+     ],
+     "link": [
+      [
+       "c7",
+       "c8"
+      ]
+     ],
+     "tint": [
+      [
+       "c7",
+       "c8",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Change reserves: alter reserve ratio to affect loan capacity.",
+     "mark": {
+      "c9": "active",
+      "c8": "done"
+     },
+     "show": [
+      "c9"
+     ],
+     "link": [
+      [
+       "c8",
+       "c9"
+      ]
+     ],
+     "tint": [
+      [
+       "c8",
+       "c9",
+       "active"
+      ],
+      [
+       "c7",
+       "c8",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then back to Set policy rate: the loop runs again, a little better each time round.",
+     "mark": {
+      "c9": "done",
+      "c7": "active"
+     },
+     "link": [
+      [
+       "c9",
+       "c7"
+      ]
+     ],
+     "tint": [
+      [
+       "c9",
+       "c7",
+       "active"
+      ],
+      [
+       "c8",
+       "c9",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Central bank"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "ionic_bond",
+  "width": 380,
+  "height": 220,
+  "aliases": ["ionic bonding", "electron transfer", "ion formation", "sodium chloride bonding"],
+  "defaults": ["sodium_atom", "valence_electron", "electron_transfer", "chlorine_atom", "outer_shell", "positive_ion", "negative_ion", "ionic_bond"],
+  "anchors": {
+    "sodium_atom": [96, 110],
+    "valence_electron": [96, 48],
+    "outer_shell": [40, 110],
+    "electron_transfer": [170, 54],
+    "ionic_bond": [190, 110],
+    "chlorine_atom": [284, 110],
+    "positive_ion": [78, 180],
+    "negative_ion": [310, 180]
+  },
+  "shapes": [
+    {"op": "circle", "at": [96, 110], "r": 62, "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [284, 110], "r": 62, "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [96, 110], "r": 20, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [284, 110], "r": 22, "role": "water", "fill": true, "w": 2},
+    {"op": "dot", "at": [96, 48], "r": 6, "role": "abstract"},
+    {"op": "dot", "at": [284, 48], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [332, 71], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [344, 124], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [311, 166], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [257, 166], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [224, 124], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [236, 71], "r": 5, "role": "abstract"},
+    {"op": "arrow", "from": [110, 48], "to": [228, 60], "role": "highlight", "w": 1.8},
+    {"op": "line", "from": [158, 110], "to": [222, 110], "role": "ink", "w": 1.6, "dash": true},
+    {"op": "line", "from": [68, 180], "to": [88, 180], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [78, 170], "to": [78, 190], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [300, 180], "to": [320, 180], "role": "water", "w": 2.4}
+  ]
+}

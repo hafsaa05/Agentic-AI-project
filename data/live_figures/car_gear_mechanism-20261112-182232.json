@@ -1,0 +1,401 @@
+{
+ "id": "car_gear_mechanism-20261112-182232",
+ "topic": "How a Car Gear works?",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:22:32",
+ "caption": "Interlocking gear teeth transfer rotational force and torque",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 260.0,
+  "caption": "Interlocking gear teeth transfer rotational force and torque",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Driver Gear (Small)",
+    "x": 170.0,
+    "y": 130.0,
+    "part": "driver_gear"
+   },
+   {
+    "text": "Driven Gear (Large)",
+    "x": 170.0,
+    "y": 130.0,
+    "part": "driven_gear"
+   },
+   {
+    "text": "Meshing Teeth",
+    "x": 170.0,
+    "y": 130.0,
+    "part": "gear_teeth"
+   },
+   {
+    "text": "Input Shaft",
+    "x": 170.0,
+    "y": 130.0,
+    "part": "driver_shaft"
+   },
+   {
+    "text": "Output Shaft",
+    "x": 170.0,
+    "y": 130.0,
+    "part": "driven_shaft"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_car_gear_mechanism",
+   "width": 340,
+   "height": 260,
+   "anchors": {
+    "driver_shaft": [
+     110.0,
+     130.0
+    ],
+    "driver_gear": [
+     110.0,
+     78.0
+    ],
+    "gear_teeth": [
+     155.0,
+     130.0
+    ],
+    "driven_gear": [
+     220.0,
+     65.0
+    ],
+    "driven_shaft": [
+     220.0,
+     130.0
+    ],
+    "casing": [
+     165.0,
+     215.0
+    ]
+   },
+   "defaults": [
+    "driver_gear",
+    "driven_gear",
+    "gear_teeth",
+    "driver_shaft",
+    "driven_shaft"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      40,
+      205
+     ],
+     "size": [
+      250,
+      20
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       90,
+       205
+      ],
+      [
+       110,
+       150
+      ],
+      [
+       130,
+       205
+      ]
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       200,
+       205
+      ],
+      [
+       220,
+       150
+      ],
+      [
+       240,
+       205
+      ]
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      110,
+      130
+     ],
+     "r": 48,
+     "role": "process",
+     "fill": true,
+     "part": "driver_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      110,
+      130
+     ],
+     "r": 40,
+     "role": "muted",
+     "fill": true,
+     "part": "driver_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      110,
+      82
+     ],
+     "to": [
+      110,
+      178
+     ],
+     "role": "ink",
+     "w": 3,
+     "part": "driver_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      62,
+      130
+     ],
+     "to": [
+      158,
+      130
+     ],
+     "role": "ink",
+     "w": 3,
+     "part": "driver_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      110,
+      130
+     ],
+     "r": 14,
+     "role": "highlight",
+     "fill": true,
+     "part": "driver_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      220,
+      130
+     ],
+     "r": 62,
+     "role": "process",
+     "fill": true,
+     "part": "driven_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      220,
+      130
+     ],
+     "r": 52,
+     "role": "muted",
+     "fill": true,
+     "part": "driven_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      220,
+      68
+     ],
+     "to": [
+      220,
+      192
+     ],
+     "role": "ink",
+     "w": 3,
+     "part": "driven_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      158,
+      130
+     ],
+     "to": [
+      282,
+      130
+     ],
+     "role": "ink",
+     "w": 3,
+     "part": "driven_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      176,
+      86
+     ],
+     "to": [
+      264,
+      174
+     ],
+     "role": "ink",
+     "w": 2,
+     "part": "driven_gear"
+    },
+    {
+     "op": "line",
+     "from": [
+      176,
+      174
+     ],
+     "to": [
+      264,
+      86
+     ],
+     "role": "ink",
+     "w": 2,
+     "part": "driven_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      220,
+      130
+     ],
+     "r": 16,
+     "role": "highlight",
+     "fill": true,
+     "part": "driven_gear"
+    },
+    {
+     "op": "circle",
+     "at": [
+      110,
+      130
+     ],
+     "r": 6,
+     "role": "ink",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      220,
+      130
+     ],
+     "r": 6,
+     "role": "ink",
+     "fill": true
+    },
+    {
+     "op": "arc",
+     "at": [
+      110,
+      130
+     ],
+     "r": 30,
+     "deg": [
+      45,
+      220
+     ],
+     "role": "energy",
+     "w": 3,
+     "part": "driver_flow"
+    },
+    {
+     "op": "arc",
+     "at": [
+      220,
+      130
+     ],
+     "r": 40,
+     "deg": [
+      220,
+      45
+     ],
+     "role": "energy",
+     "w": 3,
+     "part": "driven_flow"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "driver_gear",
+      "type": "rotate",
+      "turns": 1.0,
+      "pivot": [
+       110.0,
+       130.0
+      ]
+     },
+     {
+      "part": "driven_gear",
+      "type": "rotate",
+      "turns": -0.75,
+      "pivot": [
+       220.0,
+       130.0
+      ]
+     },
+     {
+      "part": "driver_flow",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "driven_flow",
+      "type": "flow",
+      "speed": 3.0
+     }
+    ],
+    "period": 4.0
+   }
+  },
+  "glyph_wanted": "meshing_spur_gears",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "tides",
+  "width": 400,
+  "height": 300,
+  "aliases": ["ocean tides", "high and low tide", "tidal bulge", "spring and neap tides"],
+  "defaults": ["earth", "ocean", "tidal_bulge", "low_tide", "moon", "gravitational_pull"],
+  "anchors": {
+    "earth": [200, 150],
+    "ocean": [200, 216],
+    "tidal_bulge": [104, 150],
+    "high_tide": [96, 150],
+    "low_tide": [200, 76],
+    "moon": [354, 150],
+    "gravitational_pull": [300, 150],
+    "spring_tide": [304, 150]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [200, 150], "r": [104, 74], "role": "water", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [200, 150], "r": 66, "role": "structure", "fill": true, "w": 2.3},
+    {"op": "circle", "at": [354, 150], "r": 22, "role": "muted", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [276, 150], "to": [326, 150], "role": "abstract", "w": 1.8},
+    {"op": "dot", "at": [96, 150], "r": 6, "role": "heat"},
+    {"op": "dot", "at": [304, 150], "r": 6, "role": "heat"},
+    {"op": "dot", "at": [200, 76], "r": 6, "role": "process"},
+    {"op": "dot", "at": [200, 224], "r": 6, "role": "process"}
+  ]
+}

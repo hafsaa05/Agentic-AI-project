@@ -1,0 +1,35 @@
+{
+  "name": "generator",
+  "width": 360,
+  "height": 260,
+  "aliases": ["ac generator", "dynamo", "electromagnetic induction", "alternator"],
+  "defaults": ["north_pole", "south_pole", "coil", "magnetic_field", "axle", "slip_ring", "brush", "galvanometer"],
+  "anchors": {
+    "north_pole": [60, 135],
+    "south_pole": [300, 135],
+    "coil": [180, 135],
+    "magnetic_field": [180, 100],
+    "axle": [180, 190],
+    "slip_ring": [168, 220],
+    "brush": [149, 220],
+    "galvanometer": [180, 240]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 80], "size": [60, 110], "rx": 4, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "rect", "at": [270, 80], "size": [60, 110], "rx": 4, "role": "water", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [92, 100], "to": [268, 100], "role": "abstract", "w": 1.4},
+    {"op": "arrow", "from": [92, 135], "to": [268, 135], "role": "abstract", "w": 1.4},
+    {"op": "arrow", "from": [92, 170], "to": [268, 170], "role": "abstract", "w": 1.4},
+    {"op": "rect", "at": [130, 105], "size": [100, 60], "rx": 3, "role": "structure", "w": 2.6},
+    {"op": "line", "from": [180, 165], "to": [180, 208], "role": "structure", "w": 2.2},
+    {"op": "circle", "at": [168, 220], "r": 10, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [192, 220], "r": 10, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [140, 214], "size": [16, 12], "rx": 2, "role": "ink", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [204, 214], "size": [16, 12], "rx": 2, "role": "ink", "fill": true, "w": 1.6},
+    {"op": "line", "from": [140, 220], "to": [116, 240], "role": "ink", "w": 1.7},
+    {"op": "line", "from": [220, 220], "to": [244, 240], "role": "ink", "w": 1.7},
+    {"op": "line", "from": [116, 240], "to": [164, 240], "role": "ink", "w": 1.7},
+    {"op": "line", "from": [196, 240], "to": [244, 240], "role": "ink", "w": 1.7},
+    {"op": "circle", "at": [180, 240], "r": 16, "role": "process", "fill": true, "w": 2}
+  ]
+}

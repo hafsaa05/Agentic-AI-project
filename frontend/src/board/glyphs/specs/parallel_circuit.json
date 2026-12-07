@@ -1,0 +1,40 @@
+{
+  "name": "parallel_circuit",
+  "width": 400,
+  "height": 240,
+  "aliases": ["parallel circuits", "lamps in parallel", "branching circuit", "parallel connection"],
+  "defaults": ["battery", "wire", "switch", "branch", "lamp", "second_lamp", "junction", "ammeter"],
+  "anchors": {
+    "battery": [66, 110],
+    "wire": [240, 60],
+    "switch": [122, 54],
+    "branch": [170, 80],
+    "lamp": [170, 120],
+    "second_lamp": [270, 120],
+    "junction": [170, 180],
+    "ammeter": [340, 120]
+  },
+  "shapes": [
+    {"op": "line", "from": [66, 60], "to": [340, 60], "role": "ink", "w": 2},
+    {"op": "line", "from": [340, 60], "to": [340, 180], "role": "ink", "w": 2},
+    {"op": "line", "from": [340, 180], "to": [66, 180], "role": "ink", "w": 2},
+    {"op": "line", "from": [66, 60], "to": [66, 110], "role": "ink", "w": 2},
+    {"op": "line", "from": [66, 124], "to": [66, 180], "role": "ink", "w": 2},
+    {"op": "line", "from": [52, 110], "to": [80, 110], "role": "ink", "w": 3.2},
+    {"op": "line", "from": [58, 124], "to": [74, 124], "role": "ink", "w": 2},
+    {"op": "dot", "at": [110, 60], "r": 4, "role": "ink"},
+    {"op": "dot", "at": [134, 60], "r": 4, "role": "ink"},
+    {"op": "line", "from": [110, 60], "to": [136, 46], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [170, 60], "to": [170, 100], "role": "ink", "w": 2},
+    {"op": "circle", "at": [170, 120], "r": 20, "role": "energy", "fill": true, "w": 2.1},
+    {"op": "line", "from": [156, 106], "to": [184, 134], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [184, 106], "to": [156, 134], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [170, 140], "to": [170, 180], "role": "ink", "w": 2},
+    {"op": "line", "from": [270, 60], "to": [270, 100], "role": "ink", "w": 2},
+    {"op": "circle", "at": [270, 120], "r": 20, "role": "energy", "fill": true, "w": 2.1},
+    {"op": "line", "from": [256, 106], "to": [284, 134], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [284, 106], "to": [256, 134], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [270, 140], "to": [270, 180], "role": "ink", "w": 2},
+    {"op": "circle", "at": [340, 120], "r": 16, "role": "process", "fill": true, "w": 2}
+  ]
+}

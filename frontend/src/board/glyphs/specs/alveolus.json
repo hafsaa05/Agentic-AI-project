@@ -1,0 +1,29 @@
+{
+  "name": "alveolus",
+  "width": 320,
+  "height": 220,
+  "aliases": ["alveoli", "gas exchange", "air sac", "alveolus and capillary"],
+  "defaults": ["alveolus", "alveolar_wall", "bronchiole", "capillary", "red_blood_cell", "oxygen", "carbon_dioxide"],
+  "anchors": {
+    "bronchiole": [52, 52],
+    "alveolus": [110, 110],
+    "alveolar_wall": [110, 54],
+    "air_sac": [196, 38],
+    "capillary": [214, 88],
+    "red_blood_cell": [210, 104],
+    "oxygen": [170, 82],
+    "carbon_dioxide": [170, 126]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[34, 34], [76, 76]], "width": 24, "role": "process", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [110, 110], "r": 62, "role": "water", "fill": true, "w": 2.1},
+    {"op": "circle", "at": [110, 110], "r": 53, "role": "muted", "w": 1.2},
+    {"op": "circle", "at": [196, 64], "r": 34, "role": "water", "fill": true, "w": 2},
+    {"op": "tube", "points": [[172, 44], [214, 82], [206, 132], [236, 168]], "width": 18, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "dot", "at": [186, 58], "r": 6, "role": "heat"},
+    {"op": "dot", "at": [210, 104], "r": 6, "role": "heat"},
+    {"op": "dot", "at": [224, 148], "r": 6, "role": "heat"},
+    {"op": "arrow", "from": [150, 90], "to": [190, 74], "role": "plant", "w": 1.8},
+    {"op": "arrow", "from": [190, 126], "to": [150, 134], "role": "muted", "w": 1.8}
+  ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "ice_floating_buoyancy-20261206-024245",
+ "topic": "why does ice float on water",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T02:42:45",
+ "caption": "Ice floats due to upward buoyant force",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 324.0,
+  "height": 213.0,
+  "caption": "Ice floats due to upward buoyant force",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Ice block",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "ice_block"
+   },
+   {
+    "text": "Liquid water",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "liquid_water"
+   },
+   {
+    "text": "Upward buoyant force",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "buoyant_force"
+   },
+   {
+    "text": "Downward weight",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "gravity_force"
+   },
+   {
+    "text": "Submerged portion",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "submerged_ice"
+   },
+   {
+    "text": "Exposed tip",
+    "x": 162.0,
+    "y": 106.5,
+    "part": "exposed_ice"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_ice_floating_buoyancy",
+   "width": 324,
+   "height": 213,
+   "anchors": {
+    "container": [
+     22.0,
+     109.0
+    ],
+    "liquid_water": [
+     67.0,
+     129.0
+    ],
+    "water_surface": [
+     67.0,
+     79.0
+    ],
+    "ice_block": [
+     177.0,
+     49.0
+    ],
+    "submerged_ice": [
+     132.0,
+     109.0
+    ],
+    "exposed_ice": [
+     152.0,
+     34.0
+    ],
+    "buoyant_force": [
+     162.0,
+     169.0
+    ],
+    "gravity_force": [
+     162.0,
+     94.0
+    ]
+   },
+   "defaults": [
+    "ice_block",
+    "liquid_water",
+    "buoyant_force",
+    "gravity_force",
+    "submerged_ice",
+    "exposed_ice"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      24.0,
+      79.0
+     ],
+     "size": [
+      276,
+      118
+     ],
+     "rx": 2,
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      32.0,
+      109.0
+     ],
+     "to": [
+      92.0,
+      109.0
+     ],
+     "role": "water",
+     "w": 1
+    },
+    {
+     "op": "line",
+     "from": [
+      232.0,
+      129.0
+     ],
+     "to": [
+      292.0,
+      129.0
+     ],
+     "role": "water",
+     "w": 1
+    },
+    {
+     "op": "line",
+     "from": [
+      42.0,
+      159.0
+     ],
+     "to": [
+      112.0,
+      159.0
+     ],
+     "role": "water",
+     "w": 1
+    },
+    {
+     "op": "line",
+     "from": [
+      212.0,
+      169.0
+     ],
+     "to": [
+      282.0,
+      169.0
+     ],
+     "role": "water",
+     "w": 1
+    },
+    {
+     "op": "line",
+     "from": [
+      20.0,
+      199.0
+     ],
+     "to": [
+      304.0,
+      199.0
+     ],
+     "role": "structure",
+     "w": 3
+    },
+    {
+     "op": "line",
+     "from": [
+      22.0,
+      14.0
+     ],
+     "to": [
+      22.0,
+      199.0
+     ],
+     "role": "structure",
+     "w": 2.5
+    },
+    {
+     "op": "line",
+     "from": [
+      302.0,
+      14.0
+     ],
+     "to": [
+      302.0,
+      199.0
+     ],
+     "role": "structure",
+     "w": 2.5
+    },
+    {
+     "op": "line",
+     "from": [
+      14.0,
+      14.0
+     ],
+     "to": [
+      22.0,
+      14.0
+     ],
+     "role": "structure",
+     "w": 2.5
+    },
+    {
+     "op": "line",
+     "from": [
+      302.0,
+      14.0
+     ],
+     "to": [
+      310.0,
+      14.0
+     ],
+     "role": "structure",
+     "w": 2.5
+    },
+    {
+     "op": "line",
+     "from": [
+      22.0,
+      79.0
+     ],
+     "to": [
+      107.0,
+      79.0
+     ],
+     "role": "water",
+     "w": 2.5
+    },
+    {
+     "op": "line",
+     "from": [
+      217.0,
+      79.0
+     ],
+     "to": [
+      302.0,
+      79.0
+     ],
+     "role": "water",
+     "w": 2.5
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       112.0,
+       47.0
+      ],
+      [
+       152.0,
+       29.0
+      ],
+      [
+       197.0,
+       39.0
+      ],
+      [
+       217.0,
+       77.0
+      ],
+      [
+       210.0,
+       137.0
+      ],
+      [
+       162.0,
+       147.0
+      ],
+      [
+       110.0,
+       131.0
+      ],
+      [
+       104.0,
+       77.0
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "floating_ice"
+    },
+    {
+     "op": "line",
+     "from": [
+      152.0,
+      29.0
+     ],
+     "to": [
+      157.0,
+      145.0
+     ],
+     "role": "ink",
+     "w": 1.5,
+     "part": "floating_ice"
+    },
+    {
+     "op": "line",
+     "from": [
+      112.0,
+      47.0
+     ],
+     "to": [
+      157.0,
+      84.0
+     ],
+     "role": "ink",
+     "w": 1.2,
+     "part": "floating_ice"
+    },
+    {
+     "op": "line",
+     "from": [
+      197.0,
+      39.0
+     ],
+     "to": [
+      157.0,
+      84.0
+     ],
+     "role": "ink",
+     "w": 1.2,
+     "part": "floating_ice"
+    },
+    {
+     "op": "line",
+     "from": [
+      104.0,
+      79.0
+     ],
+     "to": [
+      217.0,
+      79.0
+     ],
+     "role": "muted",
+     "w": 1.5,
+     "dash": true,
+     "part": "floating_ice"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      162.0,
+      74.0
+     ],
+     "to": [
+      162.0,
+      114.0
+     ],
+     "role": "heat",
+     "w": 2.5,
+     "part": "floating_ice"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      162.0,
+      184.0
+     ],
+     "to": [
+      162.0,
+      147.0
+     ],
+     "role": "highlight",
+     "w": 3,
+     "part": "floating_ice"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      132.0,
+      179.0
+     ],
+     "to": [
+      132.0,
+      139.0
+     ],
+     "role": "highlight",
+     "w": 2,
+     "part": "floating_ice"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      192.0,
+      179.0
+     ],
+     "to": [
+      192.0,
+      139.0
+     ],
+     "role": "highlight",
+     "w": 2,
+     "part": "floating_ice"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "floating_ice",
+      "type": "slide",
+      "by": [
+       0.0,
+       -10.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "buoyancy_of_ice_floating_on_water",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

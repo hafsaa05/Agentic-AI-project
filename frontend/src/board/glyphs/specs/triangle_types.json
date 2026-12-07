@@ -1,0 +1,29 @@
+{
+  "name": "triangle_types",
+  "width": 520,
+  "height": 200,
+  "aliases": ["types of triangle", "classifying triangles", "equilateral isosceles scalene"],
+  "defaults": ["equilateral", "isosceles", "scalene", "right_angled", "right_angle", "vertex", "base", "hypotenuse"],
+  "anchors": {
+    "equilateral": [85, 140],
+    "vertex": [85, 84],
+    "base": [85, 160],
+    "isosceles": [215, 140],
+    "scalene": [345, 140],
+    "right_angled": [458, 145],
+    "right_angle": [436, 154],
+    "hypotenuse": [470, 120]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[40, 160], [130, 160], [85, 82]], "role": "plant", "fill": true, "w": 2.2},
+    {"op": "line", "from": [58, 124], "to": [66, 120], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [104, 120], "to": [112, 124], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [81, 160], "to": [89, 160], "role": "ink", "w": 1.8},
+    {"op": "poly", "points": [[170, 160], [260, 160], [215, 74]], "role": "water", "fill": true, "w": 2.2},
+    {"op": "line", "from": [186, 122], "to": [194, 118], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [236, 118], "to": [244, 122], "role": "ink", "w": 1.8},
+    {"op": "poly", "points": [[300, 160], [398, 160], [340, 96]], "role": "energy", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[430, 160], [500, 160], [430, 90]], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[430, 148], [442, 148], [442, 160], [430, 160]], "role": "muted", "w": 1.6}
+  ]
+}

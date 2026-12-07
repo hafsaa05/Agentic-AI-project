@@ -1,0 +1,519 @@
+{
+ "id": "blue_sky_rayleigh_scattering-20261206-015619",
+ "topic": "why the sky is blue",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T01:56:19",
+ "caption": "Rayleigh scattering of sunlight in the atmosphere",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 440.0,
+  "height": 320.0,
+  "caption": "Rayleigh scattering of sunlight in the atmosphere",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sun",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "sun"
+   },
+   {
+    "text": "Atmosphere",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "atmosphere"
+   },
+   {
+    "text": "Air Molecule",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "air_molecule"
+   },
+   {
+    "text": "Scattered Blue Light",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "scattered_blue_light"
+   },
+   {
+    "text": "Transmitted Red Light",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "transmitted_red_light"
+   },
+   {
+    "text": "Observer's Eye",
+    "x": 220.0,
+    "y": 160.0,
+    "part": "observer_eye"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_blue_sky_rayleigh_scattering",
+   "width": 440,
+   "height": 320,
+   "anchors": {
+    "sun": [
+     50.0,
+     50.0
+    ],
+    "atmosphere": [
+     240.0,
+     140.0
+    ],
+    "air_molecule": [
+     200.0,
+     180.0
+    ],
+    "incoming_sunlight": [
+     120.0,
+     115.0
+    ],
+    "scattered_blue_light": [
+     270.0,
+     215.0
+    ],
+    "transmitted_red_light": [
+     310.0,
+     195.0
+    ],
+    "observer_eye": [
+     340.0,
+     255.0
+    ],
+    "earth_surface": [
+     220.0,
+     285.0
+    ]
+   },
+   "defaults": [
+    "sun",
+    "atmosphere",
+    "air_molecule",
+    "scattered_blue_light",
+    "transmitted_red_light",
+    "observer_eye"
+   ],
+   "shapes": [
+    {
+     "op": "blob",
+     "points": [
+      [
+       20,
+       290
+      ],
+      [
+       220,
+       265
+      ],
+      [
+       420,
+       290
+      ],
+      [
+       420,
+       110
+      ],
+      [
+       220,
+       80
+      ],
+      [
+       20,
+       110
+      ]
+     ],
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       20,
+       290
+      ],
+      [
+       220,
+       265
+      ],
+      [
+       420,
+       290
+      ],
+      [
+       420,
+       310
+      ],
+      [
+       20,
+       310
+      ]
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      50,
+      50
+     ],
+     "r": 24,
+     "role": "energy",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      50,
+      18
+     ],
+     "to": [
+      50,
+      10
+     ],
+     "role": "energy",
+     "w": 2
+    },
+    {
+     "op": "line",
+     "from": [
+      78,
+      50
+     ],
+     "to": [
+      86,
+      50
+     ],
+     "role": "energy",
+     "w": 2
+    },
+    {
+     "op": "line",
+     "from": [
+      70,
+      70
+     ],
+     "to": [
+      76,
+      76
+     ],
+     "role": "energy",
+     "w": 2
+    },
+    {
+     "op": "line",
+     "from": [
+      70,
+      30
+     ],
+     "to": [
+      76,
+      24
+     ],
+     "role": "energy",
+     "w": 2
+    },
+    {
+     "op": "dot",
+     "at": [
+      140,
+      140
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      280,
+      130
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      160,
+      210
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      260,
+      200
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      320,
+      160
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "line",
+     "from": [
+      72,
+      62
+     ],
+     "to": [
+      200,
+      180
+     ],
+     "role": "energy",
+     "w": 3
+    },
+    {
+     "op": "arrow",
+     "from": [
+      72,
+      62
+     ],
+     "to": [
+      185,
+      167
+     ],
+     "role": "energy",
+     "w": 2.5,
+     "part": "sunlight_beam"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      200,
+      180
+     ],
+     "to": [
+      410,
+      210
+     ],
+     "role": "heat",
+     "w": 3,
+     "part": "red_light_beam"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      200,
+      180
+     ],
+     "to": [
+      340,
+      250
+     ],
+     "role": "abstract",
+     "w": 3,
+     "part": "blue_ray_eye"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      200,
+      180
+     ],
+     "to": [
+      180,
+      95
+     ],
+     "role": "abstract",
+     "w": 2,
+     "part": "blue_ray_up"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      200,
+      180
+     ],
+     "to": [
+      110,
+      195
+     ],
+     "role": "abstract",
+     "w": 2,
+     "part": "blue_ray_back"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      200,
+      180
+     ],
+     "to": [
+      240,
+      250
+     ],
+     "role": "abstract",
+     "w": 2,
+     "part": "blue_ray_down"
+    },
+    {
+     "op": "circle",
+     "at": [
+      200,
+      180
+     ],
+     "r": 10,
+     "role": "structure",
+     "fill": true,
+     "part": "air_molecule_part"
+    },
+    {
+     "op": "dot",
+     "at": [
+      200,
+      180
+     ],
+     "r": 4,
+     "role": "highlight"
+    },
+    {
+     "op": "circle",
+     "at": [
+      200,
+      180
+     ],
+     "r": 5,
+     "role": "abstract",
+     "fill": true,
+     "part": "blue_photon"
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       325,
+       255
+      ],
+      [
+       340,
+       247
+      ],
+      [
+       355,
+       255
+      ],
+      [
+       340,
+       263
+      ]
+     ],
+     "role": "ink",
+     "fill": true,
+     "w": 1.5
+    },
+    {
+     "op": "dot",
+     "at": [
+      340,
+      255
+     ],
+     "r": 4,
+     "role": "highlight"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "blue_photon",
+      "type": "travel",
+      "path": [
+       [
+        200.0,
+        180.0
+       ],
+       [
+        270.0,
+        215.0
+       ],
+       [
+        340.0,
+        250.0
+       ]
+      ]
+     },
+     {
+      "part": "sunlight_beam",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "blue_ray_eye",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "blue_ray_up",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "blue_ray_back",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "blue_ray_down",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "red_light_beam",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "air_molecule_part",
+      "type": "pulse",
+      "amp": 0.15,
+      "pivot": [
+       200.0,
+       180.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "rayleigh_scattering_of_sunlight",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

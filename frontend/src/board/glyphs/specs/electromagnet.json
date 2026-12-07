@@ -1,0 +1,35 @@
+{
+  "name": "electromagnet",
+  "width": 360,
+  "height": 240,
+  "aliases": ["solenoid", "coil and core", "electromagnetism", "current carrying coil"],
+  "defaults": ["iron_core", "coil", "battery", "north_pole", "south_pole", "magnetic_field", "wire", "current"],
+  "anchors": {
+    "iron_core": [180, 115],
+    "coil": [142, 88],
+    "battery": [166, 40],
+    "north_pole": [81, 115],
+    "south_pole": [279, 115],
+    "magnetic_field": [180, 26],
+    "wire": [104, 56],
+    "current": [220, 40]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [180, 115], "r": [150, 90], "role": "abstract", "w": 1.4},
+    {"op": "rect", "at": [72, 96], "size": [18, 38], "rx": 3, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [270, 96], "size": [18, 38], "rx": 3, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [90, 90], "size": [180, 50], "rx": 6, "role": "structure", "fill": true, "w": 2.1},
+    {"op": "ellipse", "at": [110, 115], "r": [10, 42], "role": "heat", "w": 2.4},
+    {"op": "ellipse", "at": [142, 115], "r": [10, 42], "role": "heat", "w": 2.4},
+    {"op": "ellipse", "at": [174, 115], "r": [10, 42], "role": "heat", "w": 2.4},
+    {"op": "ellipse", "at": [206, 115], "r": [10, 42], "role": "heat", "w": 2.4},
+    {"op": "ellipse", "at": [238, 115], "r": [10, 42], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [104, 73], "to": [104, 40], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [104, 40], "to": [156, 40], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [156, 28], "to": [156, 52], "role": "ink", "w": 3},
+    {"op": "line", "from": [166, 34], "to": [166, 46], "role": "ink", "w": 2},
+    {"op": "line", "from": [166, 40], "to": [244, 40], "role": "ink", "w": 1.8},
+    {"op": "line", "from": [244, 40], "to": [244, 73], "role": "ink", "w": 1.8},
+    {"op": "arrow", "from": [170, 26], "to": [196, 27], "role": "abstract", "w": 1.6}
+  ]
+}

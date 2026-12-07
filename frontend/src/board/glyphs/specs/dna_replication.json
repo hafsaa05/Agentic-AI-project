@@ -1,0 +1,37 @@
+{
+  "name": "dna_replication",
+  "width": 460,
+  "height": 280,
+  "aliases": ["replication fork", "semiconservative replication", "okazaki fragments", "dna synthesis"],
+  "defaults": ["parent_dna", "base_pair", "helicase", "template_strand", "dna_polymerase", "leading_strand", "lagging_strand", "okazaki_fragment"],
+  "anchors": {
+    "parent_dna": [400, 126],
+    "base_pair": [344, 140],
+    "helicase": [312, 140],
+    "replication_fork": [322, 140],
+    "template_strand": [160, 86],
+    "dna_polymerase": [232, 116],
+    "leading_strand": [160, 104],
+    "lagging_strand": [172, 182],
+    "okazaki_fragment": [96, 186]
+  },
+  "shapes": [
+    {"op": "curve", "points": [[436, 118], [380, 126], [322, 134]], "role": "ink", "w": 2.4},
+    {"op": "curve", "points": [[436, 162], [380, 154], [322, 146]], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [428, 121], "to": [428, 159], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [404, 124], "to": [404, 156], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [372, 128], "to": [372, 152], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [344, 131], "to": [344, 149], "role": "muted", "w": 1.5},
+    {"op": "curve", "points": [[300, 132], [240, 104], [160, 86], [60, 80]], "role": "ink", "w": 2.4},
+    {"op": "curve", "points": [[300, 148], [240, 176], [160, 194], [60, 200]], "role": "ink", "w": 2.4},
+    {"op": "curve", "points": [[292, 148], [240, 122], [160, 104], [64, 98]], "role": "plant", "w": 2.4},
+    {"op": "curve", "points": [[284, 158], [250, 168], [218, 174]], "role": "heat", "w": 2.4},
+    {"op": "curve", "points": [[204, 178], [172, 182], [140, 184]], "role": "heat", "w": 2.4},
+    {"op": "curve", "points": [[126, 185], [96, 186], [68, 186]], "role": "heat", "w": 2.4},
+    {"op": "circle", "at": [312, 140], "r": 20, "role": "highlight", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [232, 116], "r": 14, "role": "process", "fill": true, "w": 2},
+    {"op": "circle", "at": [216, 172], "r": 14, "role": "process", "fill": true, "w": 2},
+    {"op": "arrow", "from": [100, 96], "to": [72, 94], "role": "plant", "w": 1.8},
+    {"op": "arrow", "from": [150, 184], "to": [126, 185], "role": "heat", "w": 1.8}
+  ]
+}

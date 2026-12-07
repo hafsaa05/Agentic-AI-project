@@ -1,0 +1,29 @@
+{
+  "name": "seed",
+  "width": 320,
+  "height": 240,
+  "aliases": ["bean seed", "seed structure", "inside a seed", "dicot seed"],
+  "defaults": ["testa", "seed_coat", "cotyledon", "food_store", "embryo", "plumule", "radicle", "hilum"],
+  "anchors": {
+    "testa": [160, 44],
+    "seed_coat": [160, 196],
+    "cotyledon": [200, 120],
+    "food_store": [220, 90],
+    "embryo": [110, 122],
+    "plumule": [96, 92],
+    "radicle": [96, 156],
+    "hilum": [46, 120],
+    "micropyle": [52, 150]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [160, 120], "r": [80, 120, 80, 120], "role": "structure", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [180, 120], "r": [68, 92, 68, 92], "role": "plant", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[110, 140], [86, 166]], "width": 16, "role": "energy", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[110, 104], [84, 84]], "width": 14, "role": "energy", "fill": true, "w": 1.9},
+    {"op": "ellipse", "at": [46, 120], "r": [8, 20], "role": "muted", "fill": true, "w": 1.8},
+    {"op": "dot", "at": [52, 150], "r": 5, "role": "muted"},
+    {"op": "dot", "at": [220, 90], "r": 5, "role": "plant"},
+    {"op": "dot", "at": [240, 140], "r": 5, "role": "plant"},
+    {"op": "dot", "at": [210, 160], "r": 5, "role": "plant"}
+  ]
+}

@@ -1,0 +1,364 @@
+{
+ "id": "solar_system_orbits-20261112-182629",
+ "topic": "what is a solar system",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:26:29",
+ "caption": "Planets orbit the Sun at different speeds",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 400.0,
+  "height": 300.0,
+  "caption": "Planets orbit the Sun at different speeds",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sun",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "sun"
+   },
+   {
+    "text": "Inner Planet",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "inner_planet"
+   },
+   {
+    "text": "Earth",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "earth"
+   },
+   {
+    "text": "Outer Planet",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "outer_planet"
+   },
+   {
+    "text": "Orbit Path",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "orbit_path"
+   },
+   {
+    "text": "Comet",
+    "x": 200.0,
+    "y": 150.0,
+    "part": "comet"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_solar_system_orbits",
+   "width": 400,
+   "height": 300,
+   "anchors": {
+    "sun": [
+     200.0,
+     150.0
+    ],
+    "inner_planet": [
+     265.0,
+     150.0
+    ],
+    "earth": [
+     315.0,
+     150.0
+    ],
+    "outer_planet": [
+     370.0,
+     150.0
+    ],
+    "orbit_path": [
+     200.0,
+     30.0
+    ],
+    "comet": [
+     380.0,
+     25.0
+    ]
+   },
+   "defaults": [
+    "sun",
+    "inner_planet",
+    "earth",
+    "outer_planet",
+    "orbit_path",
+    "comet"
+   ],
+   "shapes": [
+    {
+     "op": "ellipse",
+     "at": [
+      200,
+      150
+     ],
+     "r": [
+      170,
+      120
+     ],
+     "role": "muted",
+     "fill": false,
+     "w": 1.5
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      200,
+      150
+     ],
+     "r": [
+      115,
+      80
+     ],
+     "role": "muted",
+     "fill": false,
+     "w": 1.5
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      200,
+      150
+     ],
+     "r": [
+      65,
+      45
+     ],
+     "role": "muted",
+     "fill": false,
+     "w": 1.5
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       380,
+       25
+      ],
+      [
+       280,
+       75
+      ],
+      [
+       180,
+       140
+      ],
+      [
+       140,
+       220
+      ]
+     ],
+     "role": "muted",
+     "w": 1
+    },
+    {
+     "op": "circle",
+     "at": [
+      200,
+      150
+     ],
+     "r": 30,
+     "role": "energy",
+     "fill": true,
+     "part": "sun_corona"
+    },
+    {
+     "op": "circle",
+     "at": [
+      200,
+      150
+     ],
+     "r": 20,
+     "role": "heat",
+     "fill": true,
+     "part": "sun"
+    },
+    {
+     "op": "circle",
+     "at": [
+      265,
+      150
+     ],
+     "r": 5,
+     "role": "structure",
+     "fill": true,
+     "part": "inner_planet"
+    },
+    {
+     "op": "circle",
+     "at": [
+      315,
+      150
+     ],
+     "r": 9,
+     "role": "water",
+     "fill": true,
+     "part": "earth"
+    },
+    {
+     "op": "dot",
+     "at": [
+      313,
+      148
+     ],
+     "r": 3,
+     "role": "plant",
+     "part": "earth"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      370,
+      150
+     ],
+     "r": [
+      18,
+      5
+     ],
+     "role": "highlight",
+     "fill": false,
+     "w": 2,
+     "part": "outer_planet"
+    },
+    {
+     "op": "circle",
+     "at": [
+      370,
+      150
+     ],
+     "r": 11,
+     "role": "heat",
+     "fill": true,
+     "part": "outer_planet"
+    },
+    {
+     "op": "line",
+     "from": [
+      380,
+      25
+     ],
+     "to": [
+      396,
+      13
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "comet"
+    },
+    {
+     "op": "dot",
+     "at": [
+      380,
+      25
+     ],
+     "r": 4,
+     "role": "highlight",
+     "part": "comet"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "sun_corona",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       200.0,
+       150.0
+      ]
+     },
+     {
+      "part": "sun",
+      "type": "pulse",
+      "amp": 0.04,
+      "pivot": [
+       200.0,
+       150.0
+      ]
+     },
+     {
+      "part": "inner_planet",
+      "type": "rotate",
+      "turns": 3.0,
+      "pivot": [
+       200.0,
+       150.0
+      ]
+     },
+     {
+      "part": "earth",
+      "type": "rotate",
+      "turns": 1.0,
+      "pivot": [
+       200.0,
+       150.0
+      ]
+     },
+     {
+      "part": "outer_planet",
+      "type": "rotate",
+      "turns": 0.4,
+      "pivot": [
+       200.0,
+       150.0
+      ]
+     },
+     {
+      "part": "comet",
+      "type": "travel",
+      "path": [
+       [
+        380.0,
+        25.0
+       ],
+       [
+        280.0,
+        75.0
+       ],
+       [
+        180.0,
+        140.0
+       ],
+       [
+        140.0,
+        220.0
+       ]
+      ]
+     }
+    ],
+    "period": 6.0
+   }
+  },
+  "glyph_wanted": "planetary_motion_around_sun",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "id": "merge_sort-20261113-015715",
+ "topic": "merge sort explanation",
+ "source": "studio",
+ "saved_at": "2026-11-13T01:57:15",
+ "caption": "Merge sort on 38, 27, 43, 3, 9",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 484.0,
+  "height": 292.0,
+  "caption": "Merge sort on 38, 27, 43, 3, 9",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_merge_sort",
+   "cols": 8,
+   "rows": 4,
+   "items": [
+    {
+     "id": "v0",
+     "text": "38",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v1",
+     "text": "27",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v2",
+     "text": "43",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v3",
+     "text": "3",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v4",
+     "text": "9",
+     "at": [
+      4.0,
+      0.0
+     ],
+     "kind": "cell"
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Split [38, 27, 43, 3, 9] into [38, 27, 43] and [3, 9].",
+     "move": {
+      "v0": [
+       0.0,
+       1.0
+      ],
+      "v1": [
+       1.0,
+       1.0
+      ],
+      "v2": [
+       2.0,
+       1.0
+      ],
+      "v3": [
+       4.0,
+       1.0
+      ],
+      "v4": [
+       5.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "say": "Split [38, 27, 43] into [38, 27] and [43].",
+     "move": {
+      "v0": [
+       0.0,
+       2.0
+      ],
+      "v1": [
+       1.0,
+       2.0
+      ],
+      "v2": [
+       3.0,
+       2.0
+      ]
+     }
+    },
+    {
+     "say": "Split [38, 27] into [38] and [27].",
+     "move": {
+      "v0": [
+       0.0,
+       3.0
+      ],
+      "v1": [
+       2.0,
+       3.0
+      ]
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 38 and 27.",
+     "mark": {
+      "v0": "compare",
+      "v1": "compare"
+     }
+    },
+    {
+     "say": "27 is smaller than 38, so 27 goes up next.",
+     "move": {
+      "v1": [
+       0.0,
+       2.0
+      ]
+     },
+     "mark": {
+      "v1": "plain",
+      "v0": "plain"
+     }
+    },
+    {
+     "say": "The other side is empty: 38 follows.",
+     "move": {
+      "v0": [
+       1.0,
+       2.0
+      ]
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 27 and 43.",
+     "mark": {
+      "v1": "compare",
+      "v2": "compare"
+     }
+    },
+    {
+     "say": "27 is smaller than 43, so 27 goes up next.",
+     "move": {
+      "v1": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v1": "plain",
+      "v2": "plain"
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 38 and 43.",
+     "mark": {
+      "v0": "compare",
+      "v2": "compare"
+     }
+    },
+    {
+     "say": "38 is smaller than 43, so 38 goes up next.",
+     "move": {
+      "v0": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v0": "plain",
+      "v2": "plain"
+     }
+    },
+    {
+     "say": "The other side is empty: 43 follows.",
+     "move": {
+      "v2": [
+       2.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "say": "Split [3, 9] into [3] and [9].",
+     "move": {
+      "v3": [
+       5.0,
+       2.0
+      ],
+      "v4": [
+       7.0,
+       2.0
+      ]
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 3 and 9.",
+     "mark": {
+      "v3": "compare",
+      "v4": "compare"
+     }
+    },
+    {
+     "say": "3 is smaller than 9, so 3 goes up next.",
+     "move": {
+      "v3": [
+       4.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v3": "plain",
+      "v4": "plain"
+     }
+    },
+    {
+     "say": "The other side is empty: 9 follows.",
+     "move": {
+      "v4": [
+       5.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 27 and 3.",
+     "mark": {
+      "v1": "compare",
+      "v3": "compare"
+     }
+    },
+    {
+     "say": "3 is smaller than 27, so 3 goes up next.",
+     "move": {
+      "v3": [
+       0.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "v3": "done",
+      "v1": "plain"
+     }
+    },
+    {
+     "say": "Merge: compare the fronts, 27 and 9.",
+     "mark": {
+      "v1": "compare",
+      "v4": "compare"
+     }
+    },
+    {
+     "say": "9 is smaller than 27, so 9 goes up next.",
+     "move": {
+      "v4": [
+       1.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "v4": "done",
+      "v1": "plain"
+     }
+    },
+    {
+     "say": "The other side is empty: 27, 38, 43 follow in order. Sorted: 3, 9, 27, 38, 43.",
+     "move": {
+      "v1": [
+       2.0,
+       0.0
+      ],
+      "v0": [
+       3.0,
+       0.0
+      ],
+      "v2": [
+       4.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "v1": "done",
+      "v0": "done",
+      "v2": "done"
+     }
+    }
+   ],
+   "caption": "Merge sort on 38, 27, 43, 3, 9"
+  },
+  "glyph_wanted": "merge_sort",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

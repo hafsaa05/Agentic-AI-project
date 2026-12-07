@@ -1,0 +1,866 @@
+{
+ "id": "balance_equation-20261113-132126",
+ "topic": "potassium permanganate with hydrochloric acid, balanced",
+ "source": "studio",
+ "saved_at": "2026-11-13T13:21:26",
+ "caption": "Balance KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 484.0,
+  "height": 524.0,
+  "caption": "Balance KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_balance_equation",
+   "cols": 8,
+   "rows": 8,
+   "items": [
+    {
+     "id": "s0",
+     "text": "KMnO₄",
+     "at": [
+      1.5,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s1",
+     "text": "HCl",
+     "at": [
+      2.7,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s2",
+     "text": "KCl",
+     "at": [
+      3.75,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s3",
+     "text": "MnCl₂",
+     "at": [
+      4.85,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s4",
+     "text": "Cl₂",
+     "at": [
+      5.95,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s5",
+     "text": "H₂O",
+     "at": [
+      6.9,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o0",
+     "text": "+",
+     "at": [
+      2.2,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o1",
+     "text": "→",
+     "at": [
+      3.2,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o2",
+     "text": "+",
+     "at": [
+      4.25,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o3",
+     "text": "+",
+     "at": [
+      5.45,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o4",
+     "text": "+",
+     "at": [
+      6.4,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "hl",
+     "text": "reactants",
+     "at": [
+      1.5,
+      2.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "hr",
+     "text": "products",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e0",
+     "text": "K",
+     "at": [
+      0.0,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l0",
+     "text": "1",
+     "at": [
+      1.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r0",
+     "text": "1",
+     "at": [
+      5.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q0",
+     "text": "=",
+     "at": [
+      3.5,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e1",
+     "text": "Mn",
+     "at": [
+      0.0,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l1",
+     "text": "1",
+     "at": [
+      1.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r1",
+     "text": "1",
+     "at": [
+      5.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q1",
+     "text": "=",
+     "at": [
+      3.5,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e2",
+     "text": "O",
+     "at": [
+      0.0,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l2",
+     "text": "4",
+     "at": [
+      1.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r2",
+     "text": "1",
+     "at": [
+      5.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q2",
+     "text": "≠",
+     "at": [
+      3.5,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e3",
+     "text": "H",
+     "at": [
+      0.0,
+      6.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l3",
+     "text": "1",
+     "at": [
+      1.5,
+      6.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r3",
+     "text": "2",
+     "at": [
+      5.5,
+      6.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q3",
+     "text": "≠",
+     "at": [
+      3.5,
+      6.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e4",
+     "text": "Cl",
+     "at": [
+      0.0,
+      7.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l4",
+     "text": "1",
+     "at": [
+      1.5,
+      7.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r4",
+     "text": "5",
+     "at": [
+      5.5,
+      7.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q4",
+     "text": "≠",
+     "at": [
+      3.5,
+      7.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c1",
+     "text": "4",
+     "at": [
+      5.5,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "8",
+     "at": [
+      1.5,
+      6.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "5/2",
+     "at": [
+      5.5,
+      7.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "times",
+     "text": "× 2",
+     "at": [
+      3.05,
+      1.0
+     ],
+     "kind": "note",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Atoms are not made or lost, so count each element on both sides. O, H and Cl do not match yet.",
+     "mark": {
+      "l0": "done",
+      "r0": "done",
+      "q0": "done",
+      "e0": "done",
+      "l1": "done",
+      "r1": "done",
+      "q1": "done",
+      "e1": "done",
+      "l2": "wrong",
+      "r2": "wrong",
+      "q2": "wrong",
+      "e2": "wrong",
+      "l3": "wrong",
+      "r3": "wrong",
+      "q3": "wrong",
+      "e3": "wrong",
+      "l4": "wrong",
+      "r4": "wrong",
+      "q4": "wrong",
+      "e4": "wrong"
+     },
+     "show": [
+      "hl",
+      "hr",
+      "e0",
+      "l0",
+      "r0",
+      "q0",
+      "e1",
+      "l1",
+      "r1",
+      "q1",
+      "e2",
+      "l2",
+      "r2",
+      "q2",
+      "e3",
+      "l3",
+      "r3",
+      "q3",
+      "e4",
+      "l4",
+      "r4",
+      "q4"
+     ]
+    },
+    {
+     "say": "Start with K: 1 on each side, so KMnO₄ and KCl stay as they are.",
+     "mark": {
+      "s0": "compare",
+      "s2": "compare"
+     }
+    },
+    {
+     "say": "Mn: 1 on each side with one MnCl₂, so MnCl₂ stays as it is.",
+     "mark": {
+      "s0": "plain",
+      "s2": "plain",
+      "s3": "compare",
+      "e1": "active"
+     }
+    },
+    {
+     "say": "O: 4 on the left, so the right needs 4 H₂O.",
+     "move": {
+      "c1": [
+       6.9,
+       0.0
+      ]
+     },
+     "mark": {
+      "e1": "done",
+      "s3": "plain",
+      "s5": "active",
+      "e2": "active"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Write 4H₂O. O: 4 = 4. H is now 1 vs 8.",
+     "move": {
+      "s0": [
+       1.45,
+       1.0
+      ],
+      "o0": [
+       2.15,
+       1.0
+      ],
+      "s1": [
+       2.65,
+       1.0
+      ],
+      "o1": [
+       3.15,
+       1.0
+      ],
+      "s2": [
+       3.7,
+       1.0
+      ],
+      "o2": [
+       4.2,
+       1.0
+      ],
+      "s3": [
+       4.8,
+       1.0
+      ],
+      "o3": [
+       5.4,
+       1.0
+      ],
+      "s4": [
+       5.9,
+       1.0
+      ],
+      "o4": [
+       6.35,
+       1.0
+      ],
+      "s5": [
+       6.95,
+       1.0
+      ],
+      "c1": [
+       6.95,
+       1.0
+      ]
+     },
+     "mark": {
+      "s5": "active",
+      "e2": "done",
+      "l2": "done",
+      "r2": "done",
+      "q2": "done",
+      "l3": "wrong",
+      "r3": "wrong",
+      "q3": "wrong",
+      "e3": "wrong"
+     },
+     "set": {
+      "l2": "4",
+      "r2": "4",
+      "q2": "=",
+      "l3": "1",
+      "r3": "8",
+      "q3": "≠",
+      "s5": "4H₂O"
+     },
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "H: 8 on the right, so the left needs 8 HCl.",
+     "move": {
+      "c2": [
+       2.65,
+       0.0
+      ]
+     },
+     "mark": {
+      "s5": "plain",
+      "s1": "active",
+      "e3": "active"
+     },
+     "show": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Write 8HCl. H: 8 = 8. Cl is now 8 vs 5.",
+     "move": {
+      "s0": [
+       1.4,
+       1.0
+      ],
+      "o0": [
+       2.1,
+       1.0
+      ],
+      "o1": [
+       3.25,
+       1.0
+      ],
+      "s2": [
+       3.8,
+       1.0
+      ],
+      "o2": [
+       4.25,
+       1.0
+      ],
+      "s3": [
+       4.9,
+       1.0
+      ],
+      "o3": [
+       5.5,
+       1.0
+      ],
+      "s4": [
+       5.95,
+       1.0
+      ],
+      "o4": [
+       6.45,
+       1.0
+      ],
+      "s5": [
+       7.05,
+       1.0
+      ],
+      "c2": [
+       2.65,
+       1.0
+      ]
+     },
+     "mark": {
+      "s1": "active",
+      "e3": "done",
+      "l3": "done",
+      "r3": "done",
+      "q3": "done",
+      "l4": "wrong",
+      "r4": "wrong",
+      "q4": "wrong",
+      "e4": "wrong"
+     },
+     "set": {
+      "l3": "8",
+      "r3": "8",
+      "q3": "=",
+      "l4": "8",
+      "r4": "5",
+      "q4": "≠",
+      "s1": "8HCl"
+     },
+     "hide": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Cl: 8 on the left; 3 already on the right. Cl₂ must add 5, so 5/2 Cl₂.",
+     "move": {
+      "c3": [
+       5.95,
+       0.0
+      ]
+     },
+     "mark": {
+      "s1": "plain",
+      "s4": "active",
+      "e4": "active"
+     },
+     "show": [
+      "c3"
+     ]
+    },
+    {
+     "say": "Write 5/2 Cl₂. Cl: 8 = 8.",
+     "move": {
+      "s0": [
+       1.2,
+       1.0
+      ],
+      "o0": [
+       1.9,
+       1.0
+      ],
+      "s1": [
+       2.45,
+       1.0
+      ],
+      "o1": [
+       3.05,
+       1.0
+      ],
+      "s2": [
+       3.6,
+       1.0
+      ],
+      "o2": [
+       4.05,
+       1.0
+      ],
+      "s3": [
+       4.7,
+       1.0
+      ],
+      "o3": [
+       5.3,
+       1.0
+      ],
+      "s4": [
+       5.95,
+       1.0
+      ],
+      "o4": [
+       6.65,
+       1.0
+      ],
+      "s5": [
+       7.25,
+       1.0
+      ],
+      "c3": [
+       5.95,
+       1.0
+      ]
+     },
+     "mark": {
+      "s4": "active",
+      "e4": "done",
+      "l4": "done",
+      "r4": "done",
+      "q4": "done"
+     },
+     "set": {
+      "l4": "8",
+      "r4": "8",
+      "q4": "=",
+      "s4": "5/2 Cl₂"
+     },
+     "hide": [
+      "c3"
+     ]
+    },
+    {
+     "say": "Coefficients must be whole numbers: multiply every one by 2.",
+     "move": {
+      "s0": [
+       1.15,
+       1.0
+      ],
+      "s1": [
+       2.5,
+       1.0
+      ],
+      "o1": [
+       3.15,
+       1.0
+      ],
+      "s2": [
+       3.75,
+       1.0
+      ],
+      "o2": [
+       4.3,
+       1.0
+      ],
+      "s3": [
+       4.95,
+       1.0
+      ],
+      "o3": [
+       5.65,
+       1.0
+      ],
+      "s4": [
+       6.2,
+       1.0
+      ],
+      "o4": [
+       6.7,
+       1.0
+      ],
+      "s5": [
+       7.3,
+       1.0
+      ],
+      "times": [
+       3.15,
+       0.0
+      ]
+     },
+     "mark": {
+      "s4": "active",
+      "l0": "done",
+      "r0": "done",
+      "q0": "done",
+      "e0": "done",
+      "l1": "done",
+      "r1": "done",
+      "q1": "done",
+      "e1": "done",
+      "l2": "done",
+      "r2": "done",
+      "q2": "done",
+      "e2": "done",
+      "l3": "done",
+      "r3": "done",
+      "q3": "done",
+      "e3": "done",
+      "l4": "done",
+      "r4": "done",
+      "q4": "done",
+      "e4": "done",
+      "s0": "active",
+      "s1": "active",
+      "s2": "active",
+      "s3": "active",
+      "s5": "active"
+     },
+     "set": {
+      "l0": "2",
+      "r0": "2",
+      "q0": "=",
+      "l1": "2",
+      "r1": "2",
+      "q1": "=",
+      "l2": "8",
+      "r2": "8",
+      "q2": "=",
+      "l3": "16",
+      "r3": "16",
+      "q3": "=",
+      "l4": "16",
+      "r4": "16",
+      "q4": "=",
+      "s0": "2KMnO₄",
+      "s1": "16HCl",
+      "s2": "2KCl",
+      "s3": "2MnCl₂",
+      "s4": "5Cl₂",
+      "s5": "8H₂O"
+     },
+     "show": [
+      "times"
+     ]
+    },
+    {
+     "say": "Balanced: 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O. Every element has the same count on both sides.",
+     "mark": {
+      "s0": "done",
+      "s1": "done",
+      "s2": "done",
+      "s4": "done",
+      "s5": "done",
+      "s3": "done"
+     },
+     "hide": [
+      "times"
+     ]
+    }
+   ],
+   "caption": "Balance KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O"
+  },
+  "glyph_wanted": "balancing_a_chemical_equation",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

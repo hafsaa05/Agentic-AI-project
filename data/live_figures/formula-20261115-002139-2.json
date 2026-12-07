@@ -1,0 +1,165 @@
+{
+ "id": "formula-20261115-002139-2",
+ "topic": "ohm's law",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-15T00:21:39",
+ "caption": "Work out I",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 542.0,
+  "height": 350.0,
+  "caption": "Work out I",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_formula",
+   "cols": 9,
+   "rows": 5,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      8.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "f",
+     "text": "I = V ÷ R",
+     "at": [
+      4.0,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "v0",
+     "text": "V = 12",
+     "at": [
+      2.2,
+      1.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "v1",
+     "text": "R = 4",
+     "at": [
+      5.8,
+      1.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "w0",
+     "text": "12 ÷ 4 = 3",
+     "at": [
+      4.0,
+      2.6
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "ans",
+     "text": "I = 3 A",
+     "at": [
+      4.0,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "The formula: I = V ÷ R.",
+     "mark": {
+      "f": "active"
+     }
+    },
+    {
+     "say": "What we know: V = 12 and R = 4.",
+     "mark": {
+      "f": "plain",
+      "v0": "compare",
+      "v1": "compare"
+     },
+     "show": [
+      "v0",
+      "v1"
+     ]
+    },
+    {
+     "say": "Put the numbers in. First: 12 ÷ 4 = 3.",
+     "mark": {
+      "w0": "active",
+      "v0": "plain",
+      "v1": "plain"
+     },
+     "show": [
+      "w0"
+     ]
+    },
+    {
+     "say": "So I = 3 A.",
+     "mark": {
+      "ans": "done",
+      "w0": "plain",
+      "f": "done"
+     },
+     "show": [
+      "ans"
+     ]
+    }
+   ],
+   "caption": "Work out I"
+  },
+  "glyph_wanted": "working_out_a_formula",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

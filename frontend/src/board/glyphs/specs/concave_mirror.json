@@ -1,0 +1,31 @@
+{
+  "name": "concave_mirror",
+  "width": 380,
+  "height": 260,
+  "aliases": ["converging mirror", "curved mirror", "concave mirror ray diagram", "spherical mirror"],
+  "defaults": ["mirror", "principal_axis", "pole", "focus", "centre_of_curvature", "object", "image", "incident_ray"],
+  "anchors": {
+    "mirror": [144, 100],
+    "principal_axis": [200, 130],
+    "pole": [140, 130],
+    "focus": [235, 130],
+    "centre_of_curvature": [330, 130],
+    "object": [330, 104],
+    "image": [330, 156],
+    "incident_ray": [240, 80],
+    "reflected_ray": [200, 176]
+  },
+  "shapes": [
+    {"op": "arc", "at": [330, 130], "r": 190, "deg": [250, 290], "role": "structure", "w": 3},
+    {"op": "line", "from": [40, 130], "to": [364, 130], "role": "muted", "w": 1.5, "dash": true},
+    {"op": "line", "from": [330, 80], "to": [147, 80], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [147, 80], "to": [330, 180], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [330, 80], "to": [146, 176], "role": "highlight", "w": 1.8},
+    {"op": "line", "from": [146, 176], "to": [330, 176], "role": "highlight", "w": 1.8},
+    {"op": "dot", "at": [330, 130], "r": 5, "role": "ink"},
+    {"op": "dot", "at": [235, 130], "r": 5, "role": "heat"},
+    {"op": "dot", "at": [140, 130], "r": 4, "role": "ink"},
+    {"op": "arrow", "from": [330, 130], "to": [330, 80], "role": "plant", "w": 2.4},
+    {"op": "arrow", "from": [330, 130], "to": [330, 180], "role": "heat", "w": 2.4}
+  ]
+}

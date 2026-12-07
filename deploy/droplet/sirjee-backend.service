@@ -1,0 +1,14 @@
+[Unit]
+Description=Sir Jee AI FastAPI backend (uvicorn)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/sirjee-backend
+ExecStart=/opt/sirjee-backend/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8001 --workers 2
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

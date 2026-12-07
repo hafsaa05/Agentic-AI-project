@@ -1,0 +1,290 @@
+{
+ "id": "bubble_sort_swapping_nei-20261113-131910",
+ "topic": "how would you put 9, 4, 7 and 1 in order by swapping neighbours",
+ "source": "studio",
+ "saved_at": "2026-11-13T13:19:10",
+ "caption": "Bubble sort on 9, 4, 7, 1 by swapping neighbours",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 176.0,
+  "caption": "Bubble sort on 9, 4, 7, 1 by swapping neighbours",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_bubble_sort_swapping_nei",
+   "cols": 4,
+   "rows": 2,
+   "items": [
+    {
+     "id": "c0",
+     "text": "9",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "c1",
+     "text": "4",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "c2",
+     "text": "7",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "c3",
+     "text": "1",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "p_i",
+     "text": "i",
+     "at": [
+      0.0,
+      1.0
+     ],
+     "kind": "pointer"
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "We start the first pass by comparing the first two neighbours, 9 and 4.",
+     "mark": {
+      "c0": "compare",
+      "c1": "compare"
+     }
+    },
+    {
+     "say": "Since 9 is greater than 4, we swap them.",
+     "move": {
+      "c0": [
+       1.0,
+       0.0
+      ],
+      "c1": [
+       0.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c0": "plain",
+      "c1": "plain"
+     }
+    },
+    {
+     "say": "Now we move to the next pair: the value 9 (now at index 1) and 7.",
+     "move": {
+      "p_i": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "c0": "plain",
+      "c1": "compare",
+      "c2": "compare"
+     }
+    },
+    {
+     "say": "9 is greater than 7, so we swap them.",
+     "move": {
+      "c1": [
+       2.0,
+       0.0
+      ],
+      "c2": [
+       1.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c1": "plain",
+      "c2": "plain"
+     }
+    },
+    {
+     "say": "Next, we compare the value 9 (now at index 2) and 1.",
+     "move": {
+      "p_i": [
+       2.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "c1": "compare",
+      "c3": "compare"
+     }
+    },
+    {
+     "say": "9 is greater than 1, so we swap them.",
+     "move": {
+      "c1": [
+       3.0,
+       0.0
+      ],
+      "c3": [
+       2.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c1": "plain",
+      "c3": "plain"
+     }
+    },
+    {
+     "say": "That completes the first pass. The largest value, 9, is now at the end and is in its sorted place.",
+     "mark": {
+      "c1": "done"
+     }
+    },
+    {
+     "say": "Now we start the second pass, comparing 4 and 7. We only need to check up to the sorted part.",
+     "move": {
+      "p_i": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "c0": "compare",
+      "c2": "compare"
+     }
+    },
+    {
+     "say": "4 is not greater than 7, so they stay in place.",
+     "mark": {
+      "c0": "plain",
+      "c2": "plain"
+     }
+    },
+    {
+     "say": "We move to the next pair: the value 7 (now at index 1) and 1.",
+     "move": {
+      "p_i": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "c2": "compare",
+      "c3": "compare"
+     }
+    },
+    {
+     "say": "7 is greater than 1, so we swap them.",
+     "move": {
+      "c2": [
+       2.0,
+       0.0
+      ],
+      "c3": [
+       1.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c2": "plain",
+      "c3": "plain"
+     }
+    },
+    {
+     "say": "That completes the second pass. The value 7 is now in its sorted place.",
+     "mark": {
+      "c2": "done"
+     }
+    },
+    {
+     "say": "Now we start the third pass, comparing 4 and 1. We only need to check up to the sorted part.",
+     "move": {
+      "p_i": [
+       0.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "c0": "compare",
+      "c3": "compare"
+     }
+    },
+    {
+     "say": "4 is greater than 1, so we swap them.",
+     "move": {
+      "c0": [
+       1.0,
+       0.0
+      ],
+      "c3": [
+       0.0,
+       0.0
+      ]
+     },
+     "mark": {
+      "c0": "plain",
+      "c3": "plain"
+     }
+    },
+    {
+     "say": "That completes the third pass. The value 4 is now in its sorted place.",
+     "mark": {
+      "c0": "done"
+     }
+    },
+    {
+     "say": "All elements are now in their sorted positions. The array is sorted: 1, 4, 7, 9.",
+     "mark": {
+      "c3": "done"
+     }
+    }
+   ],
+   "caption": "Bubble sort on 9, 4, 7, 1 by swapping neighbours"
+  },
+  "glyph_wanted": "bubble_sort",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

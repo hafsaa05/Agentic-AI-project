@@ -1,0 +1,30 @@
+{
+  "name": "hydraulic_press",
+  "width": 400,
+  "height": 260,
+  "aliases": ["hydraulic system", "pascals principle", "hydraulic lift", "force multiplier"],
+  "defaults": ["effort", "small_piston", "hydraulic_fluid", "pressure", "large_piston", "load", "cylinder", "pascals_law"],
+  "anchors": {
+    "effort": [95, 46],
+    "small_piston": [95, 114],
+    "hydraulic_fluid": [160, 200],
+    "pressure": [220, 200],
+    "pascals_law": [95, 200],
+    "large_piston": [295, 84],
+    "load": [295, 22],
+    "cylinder": [348, 150]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[70, 120], [120, 120], [120, 180], [240, 180], [240, 90], [350, 90], [350, 220], [70, 220]], "role": "water", "fill": true, "w": 2.2},
+    {"op": "rect", "at": [66, 104], "size": [58, 20], "rx": 3, "role": "structure", "fill": true, "w": 2},
+    {"op": "rect", "at": [88, 60], "size": [14, 46], "rx": 3, "role": "structure", "fill": true, "w": 1.9},
+    {"op": "rect", "at": [236, 74], "size": [118, 20], "rx": 3, "role": "structure", "fill": true, "w": 2},
+    {"op": "rect", "at": [288, 30], "size": [14, 46], "rx": 3, "role": "structure", "fill": true, "w": 1.9},
+    {"op": "rect", "at": [252, 8], "size": [86, 24], "rx": 4, "role": "heat", "fill": true, "w": 2},
+    {"op": "arrow", "from": [95, 30], "to": [95, 56], "role": "highlight", "w": 2.2},
+    {"op": "dot", "at": [95, 200], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [160, 200], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [220, 200], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [300, 150], "r": 4, "role": "abstract"}
+  ]
+}

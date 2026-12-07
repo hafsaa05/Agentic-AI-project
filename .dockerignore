@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+.env
+.venv/
+.git/
+.github/
+__pycache__/
+*.pyc

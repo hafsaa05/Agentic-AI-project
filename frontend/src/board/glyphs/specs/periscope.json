@@ -1,0 +1,28 @@
+{
+  "name": "periscope",
+  "width": 260,
+  "height": 340,
+  "aliases": ["submarine periscope", "two mirror periscope", "plane mirror periscope"],
+  "defaults": ["tube", "opening", "top_mirror", "bottom_mirror", "angle_of_45", "image", "eye"],
+  "anchors": {
+    "tube": [130, 170],
+    "opening": [185, 82],
+    "top_mirror": [130, 80],
+    "angle_of_45": [150, 94],
+    "light_ray": [180, 80],
+    "bottom_mirror": [130, 260],
+    "image": [80, 260],
+    "eye": [30, 260]
+  },
+  "shapes": [
+    {"op": "rect", "at": [80, 40], "size": [100, 260], "rx": 6, "role": "structure", "fill": true, "w": 2.3},
+    {"op": "rect", "at": [172, 60], "size": [26, 44], "rx": 3, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [62, 236], "size": [26, 44], "rx": 3, "role": "water", "fill": true, "w": 1.8},
+    {"op": "line", "from": [96, 56], "to": [164, 104], "role": "muted", "w": 4},
+    {"op": "line", "from": [96, 236], "to": [164, 284], "role": "muted", "w": 4},
+    {"op": "arrow", "from": [236, 80], "to": [134, 80], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [130, 84], "to": [130, 256], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [126, 260], "to": [44, 260], "role": "energy", "w": 2},
+    {"op": "circle", "at": [30, 260], "r": 12, "role": "biology", "fill": true, "w": 1.9}
+  ]
+}

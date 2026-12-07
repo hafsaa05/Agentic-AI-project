@@ -1,0 +1,662 @@
+{
+ "id": "dijkstra-20261113-165952",
+ "topic": "dijkstra",
+ "source": "studio",
+ "saved_at": "2026-11-13T16:59:52",
+ "caption": "Dijkstra's shortest paths from A",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 542.0,
+  "height": 582.0,
+  "caption": "Dijkstra's shortest paths from A",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_dijkstra",
+   "cols": 9,
+   "rows": 9,
+   "items": [
+    {
+     "id": "nA",
+     "text": "A",
+     "at": [
+      4.9,
+      0.0
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "nB",
+     "text": "B",
+     "at": [
+      7.1499999999999995,
+      1.3
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "nC",
+     "text": "C",
+     "at": [
+      2.65,
+      1.3
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "nD",
+     "text": "D",
+     "at": [
+      7.1499999999999995,
+      3.9
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "nE",
+     "text": "E",
+     "at": [
+      2.65,
+      3.9
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "nF",
+     "text": "F",
+     "at": [
+      4.9,
+      5.2
+     ],
+     "kind": "node"
+    },
+    {
+     "id": "w0",
+     "text": "4",
+     "at": [
+      6.199999999999999,
+      0.35
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w1",
+     "text": "2",
+     "at": [
+      3.5999999999999996,
+      0.35
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w2",
+     "text": "1",
+     "at": [
+      4.9,
+      0.95
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w3",
+     "text": "5",
+     "at": [
+      7.5,
+      2.6
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w4",
+     "text": "8",
+     "at": [
+      4.75,
+      2.9
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w5",
+     "text": "10",
+     "at": [
+      2.3,
+      2.6
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w6",
+     "text": "2",
+     "at": [
+      4.9,
+      4.25
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w7",
+     "text": "6",
+     "at": [
+      6.199999999999999,
+      4.85
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "w8",
+     "text": "2",
+     "at": [
+      3.5999999999999996,
+      4.85
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dt",
+     "text": "distance",
+     "at": [
+      0.0,
+      7.5
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "tA",
+     "text": "A",
+     "at": [
+      1.5999999999999999,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dA",
+     "text": "0",
+     "at": [
+      1.5999999999999999,
+      7.5
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "tB",
+     "text": "B",
+     "at": [
+      2.8499999999999996,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dB",
+     "text": "∞",
+     "at": [
+      2.8499999999999996,
+      7.5
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "tC",
+     "text": "C",
+     "at": [
+      4.1,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dC",
+     "text": "∞",
+     "at": [
+      4.1,
+      7.5
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "tD",
+     "text": "D",
+     "at": [
+      5.35,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dD",
+     "text": "∞",
+     "at": [
+      5.35,
+      7.5
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "tE",
+     "text": "E",
+     "at": [
+      6.6,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dE",
+     "text": "∞",
+     "at": [
+      6.6,
+      7.5
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "tF",
+     "text": "F",
+     "at": [
+      7.85,
+      6.55
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "dF",
+     "text": "∞",
+     "at": [
+      7.85,
+      7.5
+     ],
+     "kind": "cell"
+    }
+   ],
+   "links": [
+    {
+     "from": "nA",
+     "to": "nB"
+    },
+    {
+     "from": "nA",
+     "to": "nC"
+    },
+    {
+     "from": "nB",
+     "to": "nC"
+    },
+    {
+     "from": "nB",
+     "to": "nD"
+    },
+    {
+     "from": "nC",
+     "to": "nD"
+    },
+    {
+     "from": "nC",
+     "to": "nE"
+    },
+    {
+     "from": "nD",
+     "to": "nE"
+    },
+    {
+     "from": "nD",
+     "to": "nF"
+    },
+    {
+     "from": "nE",
+     "to": "nF"
+    }
+   ],
+   "steps": [
+    {
+     "say": "Start at A: its distance is 0. Every other distance is ∞ until a path to it is found.",
+     "mark": {
+      "nA": "active",
+      "dA": "active"
+     }
+    },
+    {
+     "say": "A is the start: final at distance 0.",
+     "mark": {
+      "dA": "done",
+      "nA": "done"
+     }
+    },
+    {
+     "say": "A–B: 0 + 4 = 4, less than ∞, so the distance to B becomes 4.",
+     "mark": {
+      "dB": "active",
+      "nB": "compare",
+      "w0": "compare"
+     },
+     "set": {
+      "dB": "4"
+     },
+     "tint": [
+      [
+       "nA",
+       "nB",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "A–C: 0 + 2 = 2, less than ∞, so the distance to C becomes 2.",
+     "mark": {
+      "nB": "plain",
+      "w0": "plain",
+      "dB": "plain",
+      "dC": "active",
+      "nC": "compare",
+      "w1": "compare"
+     },
+     "set": {
+      "dC": "2"
+     },
+     "tint": [
+      [
+       "nA",
+       "nC",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "C = 2 is the smallest distance not yet final, so no shorter path to C can appear. C is final.",
+     "mark": {
+      "w1": "plain",
+      "dC": "done",
+      "nC": "done"
+     },
+     "tint": [
+      [
+       "nA",
+       "nC",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "C–B: 2 + 1 = 3, less than 4, so the distance to B becomes 3.",
+     "mark": {
+      "dB": "active",
+      "nB": "compare",
+      "w2": "compare"
+     },
+     "set": {
+      "dB": "3"
+     },
+     "tint": [
+      [
+       "nB",
+       "nC",
+       "active"
+      ],
+      [
+       "nA",
+       "nB",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "say": "C–D: 2 + 8 = 10, less than ∞, so the distance to D becomes 10.",
+     "mark": {
+      "nB": "plain",
+      "w2": "plain",
+      "dB": "plain",
+      "dD": "active",
+      "nD": "compare",
+      "w4": "compare"
+     },
+     "set": {
+      "dD": "10"
+     },
+     "tint": [
+      [
+       "nC",
+       "nD",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "C–E: 2 + 10 = 12, less than ∞, so the distance to E becomes 12.",
+     "mark": {
+      "nD": "plain",
+      "w4": "plain",
+      "dD": "plain",
+      "dE": "active",
+      "nE": "compare",
+      "w5": "compare"
+     },
+     "set": {
+      "dE": "12"
+     },
+     "tint": [
+      [
+       "nC",
+       "nE",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "B = 3 is the smallest distance not yet final, so no shorter path to B can appear. B is final.",
+     "mark": {
+      "dE": "plain",
+      "nE": "plain",
+      "w5": "plain",
+      "nB": "done",
+      "dB": "done"
+     },
+     "tint": [
+      [
+       "nB",
+       "nC",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "B–D: 3 + 5 = 8, less than 10, so the distance to D becomes 8.",
+     "mark": {
+      "dD": "active",
+      "nD": "compare",
+      "w3": "compare"
+     },
+     "set": {
+      "dD": "8"
+     },
+     "tint": [
+      [
+       "nB",
+       "nD",
+       "active"
+      ],
+      [
+       "nC",
+       "nD",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "say": "D = 8 is the smallest distance not yet final, so no shorter path to D can appear. D is final.",
+     "mark": {
+      "nD": "done",
+      "dD": "done",
+      "w3": "plain"
+     },
+     "tint": [
+      [
+       "nB",
+       "nD",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "D–E: 8 + 2 = 10, less than 12, so the distance to E becomes 10.",
+     "mark": {
+      "dE": "active",
+      "nE": "compare",
+      "w6": "compare"
+     },
+     "set": {
+      "dE": "10"
+     },
+     "tint": [
+      [
+       "nD",
+       "nE",
+       "active"
+      ],
+      [
+       "nC",
+       "nE",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "say": "D–F: 8 + 6 = 14, less than ∞, so the distance to F becomes 14.",
+     "mark": {
+      "dE": "plain",
+      "nE": "plain",
+      "w6": "plain",
+      "dF": "active",
+      "nF": "compare",
+      "w7": "compare"
+     },
+     "set": {
+      "dF": "14"
+     },
+     "tint": [
+      [
+       "nD",
+       "nF",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "E = 10 is the smallest distance not yet final, so no shorter path to E can appear. E is final.",
+     "mark": {
+      "w7": "plain",
+      "dF": "plain",
+      "nF": "plain",
+      "nE": "done",
+      "dE": "done"
+     },
+     "tint": [
+      [
+       "nD",
+       "nE",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "E–F: 10 + 2 = 12, less than 14, so the distance to F becomes 12.",
+     "mark": {
+      "dF": "active",
+      "nF": "compare",
+      "w8": "compare"
+     },
+     "set": {
+      "dF": "12"
+     },
+     "tint": [
+      [
+       "nE",
+       "nF",
+       "active"
+      ],
+      [
+       "nD",
+       "nF",
+       "plain"
+      ]
+     ]
+    },
+    {
+     "say": "F = 12 is the smallest distance not yet final, so no shorter path to F can appear. F is final.",
+     "mark": {
+      "w8": "plain",
+      "dF": "done",
+      "nF": "done"
+     },
+     "tint": [
+      [
+       "nE",
+       "nF",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "All distances are final. From A: B 3, C 2, D 8, E 10, F 12.",
+     "tint": [
+      [
+       "nB",
+       "nC",
+       "done"
+      ],
+      [
+       "nA",
+       "nC",
+       "done"
+      ],
+      [
+       "nB",
+       "nD",
+       "done"
+      ],
+      [
+       "nD",
+       "nE",
+       "done"
+      ],
+      [
+       "nE",
+       "nF",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Dijkstra's shortest paths from A"
+  },
+  "glyph_wanted": "dijkstra_s_shortest_paths",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

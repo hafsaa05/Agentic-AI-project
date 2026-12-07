@@ -1,0 +1,554 @@
+{
+ "id": "female_reproductive_system-20261112-210921",
+ "topic": "female reproductive system",
+ "source": "studio",
+ "saved_at": "2026-11-12T21:09:21",
+ "caption": "Female reproductive system and egg pathway",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 422.0,
+  "height": 253.0,
+  "caption": "Female reproductive system and egg pathway",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Ovary",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "ovary"
+   },
+   {
+    "text": "Fallopian Tube",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "fallopian_tube"
+   },
+   {
+    "text": "Fimbriae",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "fimbriae"
+   },
+   {
+    "text": "Uterus",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "uterus"
+   },
+   {
+    "text": "Endometrium",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "endometrium"
+   },
+   {
+    "text": "Cervix",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "cervix"
+   },
+   {
+    "text": "Vagina",
+    "x": 211.0,
+    "y": 126.5,
+    "part": "vagina"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_female_reproductive_system",
+   "width": 422,
+   "height": 253,
+   "anchors": {
+    "ovary": [
+     36.0,
+     94.0
+    ],
+    "fallopian_tube": [
+     101.0,
+     34.0
+    ],
+    "fimbriae": [
+     43.0,
+     67.0
+    ],
+    "uterus": [
+     211.0,
+     21.0
+    ],
+    "endometrium": [
+     186.0,
+     89.0
+    ],
+    "cervix": [
+     211.0,
+     144.0
+    ],
+    "vagina": [
+     211.0,
+     201.0
+    ],
+    "ovum": [
+     86.0,
+     36.0
+    ]
+   },
+   "defaults": [
+    "ovary",
+    "fallopian_tube",
+    "fimbriae",
+    "uterus",
+    "endometrium",
+    "cervix",
+    "vagina"
+   ],
+   "shapes": [
+    {
+     "op": "poly",
+     "points": [
+      [
+       181.0,
+       164.0
+      ],
+      [
+       241.0,
+       164.0
+      ],
+      [
+       236.0,
+       239.0
+      ],
+      [
+       186.0,
+       239.0
+      ]
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       176.0,
+       124.0
+      ],
+      [
+       246.0,
+       124.0
+      ],
+      [
+       241.0,
+       167.0
+      ],
+      [
+       181.0,
+       167.0
+      ]
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       141.0,
+       39.0
+      ],
+      [
+       211.0,
+       14.0
+      ],
+      [
+       281.0,
+       39.0
+      ],
+      [
+       281.0,
+       104.0
+      ],
+      [
+       241.0,
+       129.0
+      ],
+      [
+       181.0,
+       129.0
+      ],
+      [
+       141.0,
+       104.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       166.0,
+       44.0
+      ],
+      [
+       101.0,
+       34.0
+      ],
+      [
+       56.0,
+       44.0
+      ],
+      [
+       43.0,
+       59.0
+      ]
+     ],
+     "width": 14,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       256.0,
+       44.0
+      ],
+      [
+       321.0,
+       34.0
+      ],
+      [
+       366.0,
+       44.0
+      ],
+      [
+       379.0,
+       59.0
+      ]
+     ],
+     "width": 14,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       211.0,
+       37.0
+      ],
+      [
+       246.0,
+       54.0
+      ],
+      [
+       236.0,
+       124.0
+      ],
+      [
+       186.0,
+       124.0
+      ],
+      [
+       176.0,
+       54.0
+      ]
+     ],
+     "role": "heat",
+     "fill": true,
+     "w": 1.5
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       211.0,
+       51.0
+      ],
+      [
+       229.0,
+       61.0
+      ],
+      [
+       221.0,
+       119.0
+      ],
+      [
+       201.0,
+       119.0
+      ],
+      [
+       193.0,
+       61.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       211.0,
+       119.0
+      ],
+      [
+       211.0,
+       167.0
+      ]
+     ],
+     "width": 8,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       193.0,
+       164.0
+      ],
+      [
+       229.0,
+       164.0
+      ],
+      [
+       226.0,
+       234.0
+      ],
+      [
+       196.0,
+       234.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      56.0,
+      94.0
+     ],
+     "to": [
+      141.0,
+      87.0
+     ],
+     "role": "muted",
+     "w": 3
+    },
+    {
+     "op": "line",
+     "from": [
+      366.0,
+      94.0
+     ],
+     "to": [
+      281.0,
+      87.0
+     ],
+     "role": "muted",
+     "w": 3
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      36.0,
+      94.0
+     ],
+     "r": [
+      22,
+      16
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      386.0,
+      94.0
+     ],
+     "r": [
+      22,
+      16
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       51.0,
+       55.0
+      ],
+      [
+       36.0,
+       59.0
+      ],
+      [
+       29.0,
+       71.0
+      ],
+      [
+       41.0,
+       75.0
+      ],
+      [
+       49.0,
+       65.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 1.5
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       371.0,
+       55.0
+      ],
+      [
+       386.0,
+       59.0
+      ],
+      [
+       393.0,
+       71.0
+      ],
+      [
+       381.0,
+       75.0
+      ],
+      [
+       373.0,
+       65.0
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 1.5
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       43.0,
+       59.0
+      ],
+      [
+       56.0,
+       44.0
+      ],
+      [
+       101.0,
+       34.0
+      ],
+      [
+       166.0,
+       44.0
+      ]
+     ],
+     "role": "process",
+     "w": 1.5,
+     "part": "tube_flow"
+    },
+    {
+     "op": "dot",
+     "at": [
+      36.0,
+      89.0
+     ],
+     "r": 7,
+     "role": "highlight",
+     "part": "ovum"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "ovum",
+      "type": "travel",
+      "path": [
+       [
+        36.0,
+        89.0
+       ],
+       [
+        39.0,
+        69.0
+       ],
+       [
+        46.0,
+        57.0
+       ],
+       [
+        86.0,
+        36.0
+       ],
+       [
+        131.0,
+        39.0
+       ],
+       [
+        171.0,
+        47.0
+       ],
+       [
+        211.0,
+        61.0
+       ],
+       [
+        211.0,
+        94.0
+       ]
+      ]
+     },
+     {
+      "part": "tube_flow",
+      "type": "flow",
+      "speed": 3.0
+     }
+    ],
+    "period": 4.0
+   }
+  },
+  "glyph_wanted": "female_reproductive_system_structure",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

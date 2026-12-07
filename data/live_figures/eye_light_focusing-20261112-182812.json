@@ -1,0 +1,414 @@
+{
+ "id": "eye_light_focusing-20261112-182812",
+ "topic": "How we can see through Eyes",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:28:12",
+ "caption": "Light enters the eye and focuses onto the retina",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 420.0,
+  "height": 260.0,
+  "caption": "Light enters the eye and focuses onto the retina",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Cornea",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "cornea"
+   },
+   {
+    "text": "Iris",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "iris"
+   },
+   {
+    "text": "Lens",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "lens"
+   },
+   {
+    "text": "Retina",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "retina"
+   },
+   {
+    "text": "Optic Nerve",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "optic_nerve"
+   },
+   {
+    "text": "Light Rays",
+    "x": 210.0,
+    "y": 130.0,
+    "part": "light_ray"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_eye_light_focusing",
+   "width": 420,
+   "height": 260,
+   "anchors": {
+    "cornea": [
+     165.0,
+     130.0
+    ],
+    "iris": [
+     182.0,
+     75.0
+    ],
+    "lens": [
+     198.0,
+     130.0
+    ],
+    "retina": [
+     310.0,
+     75.0
+    ],
+    "optic_nerve": [
+     345.0,
+     175.0
+    ],
+    "light_ray": [
+     110.0,
+     105.0
+    ]
+   },
+   "defaults": [
+    "cornea",
+    "iris",
+    "lens",
+    "retina",
+    "optic_nerve",
+    "light_ray"
+   ],
+   "shapes": [
+    {
+     "op": "tube",
+     "points": [
+      [
+       315,
+       160
+      ],
+      [
+       350,
+       185
+      ],
+      [
+       390,
+       205
+      ]
+     ],
+     "width": 24,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       315,
+       148
+      ],
+      [
+       350,
+       173
+      ],
+      [
+       390,
+       193
+      ]
+     ],
+     "role": "highlight",
+     "w": 3,
+     "part": "nerve_signal"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      255,
+      130
+     ],
+     "r": [
+      75,
+      75
+     ],
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      255,
+      130
+     ],
+     "r": [
+      67,
+      67
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       195,
+       58
+      ],
+      [
+       275,
+       58
+      ],
+      [
+       330,
+       130
+      ],
+      [
+       275,
+       202
+      ],
+      [
+       195,
+       202
+      ]
+     ],
+     "role": "heat",
+     "fill": false,
+     "w": 4
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       195,
+       65
+      ],
+      [
+       160,
+       95
+      ],
+      [
+       160,
+       165
+      ],
+      [
+       195,
+       195
+      ]
+     ],
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      182,
+      65
+     ],
+     "size": [
+      12,
+      38
+     ],
+     "rx": 3,
+     "role": "ink",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      182,
+      157
+     ],
+     "size": [
+      12,
+      38
+     ],
+     "rx": 3,
+     "role": "ink",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      198,
+      130
+     ],
+     "r": [
+      9,
+      32
+     ],
+     "role": "highlight",
+     "fill": true,
+     "part": "lens_part"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      30,
+      70
+     ],
+     "to": [
+      198,
+      105
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "ray_top"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      198,
+      105
+     ],
+     "to": [
+      325,
+      155
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "ray_top_refracted"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      30,
+      190
+     ],
+     "to": [
+      198,
+      155
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "ray_bottom"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      198,
+      155
+     ],
+     "to": [
+      325,
+      105
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "ray_bottom_refracted"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      30,
+      130
+     ],
+     "to": [
+      325,
+      130
+     ],
+     "role": "energy",
+     "w": 1.5,
+     "part": "ray_center"
+    },
+    {
+     "op": "dot",
+     "at": [
+      30,
+      130
+     ],
+     "r": 4,
+     "role": "energy",
+     "part": "light_source"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "ray_top",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "ray_top_refracted",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "ray_bottom",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "ray_bottom_refracted",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "ray_center",
+      "type": "flow",
+      "speed": 5.0
+     },
+     {
+      "part": "lens_part",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       198.0,
+       130.0
+      ]
+     },
+     {
+      "part": "nerve_signal",
+      "type": "flash"
+     },
+     {
+      "part": "light_source",
+      "type": "pulse",
+      "amp": 0.25,
+      "pivot": [
+       30.0,
+       130.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "eye_light_focusing",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

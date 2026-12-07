@@ -1,0 +1,26 @@
+{
+  "name": "enzyme",
+  "width": 400,
+  "height": 220,
+  "aliases": ["lock and key model", "enzyme action", "active site", "induced fit"],
+  "defaults": ["enzyme", "active_site", "substrate", "enzyme_substrate_complex", "induced_fit", "specificity", "reaction"],
+  "anchors": {
+    "enzyme": [124, 140],
+    "active_site": [124, 108],
+    "substrate": [124, 70],
+    "specificity": [70, 140],
+    "reaction": [242, 130],
+    "enzyme_substrate_complex": [316, 140],
+    "induced_fit": [324, 104],
+    "product": [316, 168]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[40, 90], [100, 90], [112, 112], [136, 112], [148, 90], [208, 90], [208, 176], [40, 176]], "role": "process", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[98, 46], [150, 46], [136, 84], [112, 84]], "role": "plant", "fill": true, "w": 2},
+    {"op": "line", "from": [100, 90], "to": [148, 90], "role": "highlight", "w": 2, "dash": true},
+    {"op": "arrow", "from": [222, 130], "to": [262, 130], "role": "muted", "w": 2},
+    {"op": "poly", "points": [[252, 90], [300, 90], [312, 112], [336, 112], [348, 90], [380, 90], [380, 176], [252, 176]], "role": "process", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[300, 78], [348, 78], [336, 112], [312, 112]], "role": "plant", "fill": true, "w": 2},
+    {"op": "line", "from": [300, 90], "to": [348, 90], "role": "highlight", "w": 2, "dash": true}
+  ]
+}

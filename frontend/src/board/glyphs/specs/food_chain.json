@@ -1,0 +1,37 @@
+{
+  "name": "food_chain",
+  "width": 520,
+  "height": 180,
+  "aliases": ["food chains", "feeding relationship", "who eats what", "energy flow in a food chain"],
+  "defaults": ["sun", "producer", "primary_consumer", "secondary_consumer", "tertiary_consumer", "energy_flow", "ground"],
+  "anchors": {
+    "sun": [46, 58],
+    "sunlight": [92, 91],
+    "producer": [130, 112],
+    "ground": [130, 140],
+    "primary_consumer": [230, 110],
+    "secondary_consumer": [356, 112],
+    "tertiary_consumer": [466, 116],
+    "energy_flow": [186, 110]
+  },
+  "shapes": [
+    {"op": "circle", "at": [46, 58], "r": 26, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [76, 78], "to": [108, 104], "role": "energy", "w": 1.8},
+    {"op": "line", "from": [96, 140], "to": [164, 140], "role": "structure", "w": 2.4},
+    {"op": "line", "from": [120, 140], "to": [112, 90], "role": "plant", "w": 3},
+    {"op": "line", "from": [130, 140], "to": [130, 86], "role": "plant", "w": 3},
+    {"op": "line", "from": [140, 140], "to": [150, 92], "role": "plant", "w": 3},
+    {"op": "arrow", "from": [176, 110], "to": [196, 110], "role": "muted", "w": 1.8},
+    {"op": "ellipse", "at": [230, 110], "r": [30, 14], "role": "plant", "fill": true, "w": 2},
+    {"op": "circle", "at": [258, 106], "r": 10, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "line", "from": [222, 122], "to": [214, 136], "role": "plant", "w": 2},
+    {"op": "line", "from": [238, 122], "to": [246, 136], "role": "plant", "w": 2},
+    {"op": "arrow", "from": [272, 110], "to": [316, 110], "role": "muted", "w": 1.8},
+    {"op": "lobe", "at": [356, 112], "r": [26, 34, 22, 34], "role": "plant", "fill": true, "w": 2.1},
+    {"op": "dot", "at": [344, 94], "r": 5, "role": "ink"},
+    {"op": "dot", "at": [368, 94], "r": 5, "role": "ink"},
+    {"op": "arrow", "from": [396, 112], "to": [430, 116], "role": "muted", "w": 1.8},
+    {"op": "poly", "points": [[440, 120], [492, 104], [470, 134]], "role": "structure", "fill": true, "w": 2},
+    {"op": "circle", "at": [488, 98], "r": 11, "role": "structure", "fill": true, "w": 1.9}
+  ]
+}

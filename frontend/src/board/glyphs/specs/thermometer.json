@@ -1,0 +1,32 @@
+{
+  "name": "thermometer",
+  "width": 200,
+  "height": 340,
+  "aliases": ["mercury thermometer", "measuring temperature", "liquid in glass thermometer"],
+  "defaults": ["bulb", "mercury", "liquid_level", "capillary_tube", "stem", "scale", "reading", "glass"],
+  "anchors": {
+    "capillary_tube": [100, 60],
+    "stem": [100, 80],
+    "scale": [121, 140],
+    "liquid_level": [100, 152],
+    "reading": [121, 180],
+    "mercury": [100, 210],
+    "glass": [88, 240],
+    "bulb": [100, 278]
+  },
+  "shapes": [
+    {"op": "rect", "at": [86, 40], "size": [28, 220], "rx": 12, "role": "muted", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [100, 278], "r": 32, "role": "heat", "fill": true, "w": 2.3},
+    {"op": "rect", "at": [92, 150], "size": [16, 120], "rx": 8, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "line", "from": [114, 60], "to": [130, 60], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 80], "to": [124, 80], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 100], "to": [130, 100], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 120], "to": [124, 120], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 140], "to": [130, 140], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 160], "to": [124, 160], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 180], "to": [130, 180], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 200], "to": [124, 200], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 220], "to": [130, 220], "role": "ink", "w": 1.5},
+    {"op": "line", "from": [114, 240], "to": [124, 240], "role": "ink", "w": 1.5}
+  ]
+}

@@ -1,0 +1,385 @@
+{
+ "id": "concept-20261115-000524",
+ "topic": "past tense in English grammar",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-15T00:05:24",
+ "caption": "Past tense in English",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Past tense in English",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Past tense in English",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Speaker",
+     "at": [
+      2.6,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Verb",
+     "at": [
+      8.4,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n4",
+     "text": "choose base form",
+     "at": [
+      3.45,
+      4.8
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n5",
+     "text": "add past form",
+     "at": [
+      7.55,
+      4.2
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c6",
+     "text": "Identify action",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c7",
+     "text": "Select verb",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c8",
+     "text": "Apply past rule",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c9",
+     "text": "Use in sentence",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c2",
+     "to": "c3",
+     "hidden": true
+    },
+    {
+     "from": "c6",
+     "to": "c7",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c7",
+     "to": "c8",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c8",
+     "to": "c9",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "The past tense shows an action happened before the present moment.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: Speaker and Verb.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Speaker selects the verb to describe.",
+     "move": {
+      "n4": [
+       5.5,
+       4.8
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n4": "active"
+     },
+     "show": [
+      "n4"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Verb changes to past according to rule.",
+     "move": {
+      "n5": [
+       5.5,
+       4.2
+      ]
+     },
+     "mark": {
+      "c2": "active",
+      "c3": "done",
+      "n5": "active",
+      "n4": "dim"
+     },
+     "show": [
+      "n5"
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "First, Identify action.",
+     "mark": {
+      "c6": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c6"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "n4",
+      "n5"
+     ],
+     "unlink": [
+      [
+       "c2",
+       "c3"
+      ]
+     ]
+    },
+    {
+     "say": "Then Select verb.",
+     "mark": {
+      "c7": "active",
+      "c6": "done"
+     },
+     "show": [
+      "c7"
+     ],
+     "link": [
+      [
+       "c6",
+       "c7"
+      ]
+     ],
+     "tint": [
+      [
+       "c6",
+       "c7",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Apply past rule.",
+     "mark": {
+      "c8": "active",
+      "c7": "done"
+     },
+     "show": [
+      "c8"
+     ],
+     "link": [
+      [
+       "c7",
+       "c8"
+      ]
+     ],
+     "tint": [
+      [
+       "c7",
+       "c8",
+       "active"
+      ],
+      [
+       "c6",
+       "c7",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Use in sentence.",
+     "mark": {
+      "c9": "done",
+      "c8": "done"
+     },
+     "show": [
+      "c9"
+     ],
+     "link": [
+      [
+       "c8",
+       "c9"
+      ]
+     ],
+     "tint": [
+      [
+       "c8",
+       "c9",
+       "active"
+      ],
+      [
+       "c7",
+       "c8",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Past tense in English"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

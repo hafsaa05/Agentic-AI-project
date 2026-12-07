@@ -1,0 +1,33 @@
+{
+  "name": "calvin_cycle",
+  "width": 400,
+  "height": 300,
+  "aliases": ["dark reaction", "light independent reactions", "c3 cycle", "carbon fixation cycle"],
+  "defaults": ["carbon_dioxide", "rubp", "carbon_fixation", "pga", "atp", "nadph", "reduction", "g3p", "glucose"],
+  "anchors": {
+    "carbon_dioxide": [200, 16],
+    "rubp": [200, 64],
+    "carbon_fixation": [270, 130],
+    "pga": [283, 208],
+    "atp": [348, 187],
+    "nadph": [347, 230],
+    "reduction": [200, 252],
+    "g3p": [117, 208],
+    "regeneration": [126, 129],
+    "glucose": [30, 276]
+  },
+  "shapes": [
+    {"op": "circle", "at": [200, 160], "r": 96, "role": "process", "w": 2.2},
+    {"op": "arrow", "from": [268, 118], "to": [280, 140], "role": "process", "w": 2.2},
+    {"op": "arrow", "from": [220, 252], "to": [180, 252], "role": "process", "w": 2.2},
+    {"op": "arrow", "from": [120, 140], "to": [132, 118], "role": "process", "w": 2.2},
+    {"op": "lobe", "at": [200, 64], "r": [26, 40, 26, 40], "role": "plant", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [283, 208], "r": [24, 38, 24, 38], "role": "water", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [117, 208], "r": [24, 38, 24, 38], "role": "energy", "fill": true, "w": 2.3},
+    {"op": "arrow", "from": [200, 10], "to": [200, 34], "role": "muted", "w": 2.2},
+    {"op": "arrow", "from": [368, 178], "to": [330, 196], "role": "energy", "w": 2.2},
+    {"op": "arrow", "from": [368, 236], "to": [326, 224], "role": "energy", "w": 2.2},
+    {"op": "arrow", "from": [86, 252], "to": [46, 270], "role": "plant", "w": 2.4},
+    {"op": "circle", "at": [30, 276], "r": 16, "role": "plant", "fill": true, "w": 2.2}
+  ]
+}

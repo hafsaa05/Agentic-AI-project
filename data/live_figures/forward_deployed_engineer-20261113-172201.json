@@ -1,0 +1,467 @@
+{
+ "id": "forward_deployed_engineer-20261113-172201",
+ "topic": "what is forward deployed engineer? explain in depth",
+ "source": "studio",
+ "saved_at": "2026-11-13T17:22:01",
+ "caption": "FDEs bridge customer sites directly to core platform development",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 460.0,
+  "height": 198.0,
+  "caption": "FDEs bridge customer sites directly to core platform development",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Client Environment",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "client_site"
+   },
+   {
+    "text": "Field Data & Needs",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "field_data"
+   },
+   {
+    "text": "Forward Deployed Engineer",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "fde_layer"
+   },
+   {
+    "text": "On-Site Custom Solution",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "custom_solution"
+   },
+   {
+    "text": "Core Feedback & Specs",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "feedback_loop"
+   },
+   {
+    "text": "HQ Product Core",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "hq_core"
+   },
+   {
+    "text": "Platform Releases",
+    "x": 230.0,
+    "y": 99.0,
+    "part": "platform_updates"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_forward_deployed_engineer",
+   "width": 460,
+   "height": 198,
+   "anchors": {
+    "client_site": [
+     70.0,
+     34.0
+    ],
+    "field_data": [
+     150.0,
+     74.0
+    ],
+    "fde_layer": [
+     230.0,
+     99.0
+    ],
+    "custom_solution": [
+     150.0,
+     124.0
+    ],
+    "feedback_loop": [
+     310.0,
+     74.0
+    ],
+    "hq_core": [
+     390.0,
+     34.0
+    ],
+    "platform_updates": [
+     310.0,
+     124.0
+    ]
+   },
+   "defaults": [
+    "client_site",
+    "field_data",
+    "fde_layer",
+    "custom_solution",
+    "feedback_loop",
+    "hq_core",
+    "platform_updates"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      14.0,
+      14.0
+     ],
+     "size": [
+      112,
+      170
+     ],
+     "rx": 10,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      14.0,
+      14.0
+     ],
+     "size": [
+      112,
+      30
+     ],
+     "rx": 6,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      70.0,
+      79.0
+     ],
+     "r": [
+      28,
+      10
+     ],
+     "role": "process",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      42.0,
+      79.0
+     ],
+     "size": [
+      56,
+      30
+     ],
+     "rx": 0,
+     "role": "process",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      70.0,
+      109.0
+     ],
+     "r": [
+      28,
+      10
+     ],
+     "role": "process",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      174.0,
+      14.0
+     ],
+     "size": [
+      112,
+      170
+     ],
+     "rx": 10,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      174.0,
+      14.0
+     ],
+     "size": [
+      112,
+      30
+     ],
+     "rx": 6,
+     "role": "highlight",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      230.0,
+      99.0
+     ],
+     "r": 32,
+     "role": "energy",
+     "fill": true
+    },
+    {
+     "op": "circle",
+     "at": [
+      230.0,
+      99.0
+     ],
+     "r": 24,
+     "role": "highlight",
+     "fill": true,
+     "part": "fde_layer"
+    },
+    {
+     "op": "rect",
+     "at": [
+      334.0,
+      14.0
+     ],
+     "size": [
+      112,
+      170
+     ],
+     "rx": 10,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      334.0,
+      14.0
+     ],
+     "size": [
+      112,
+      30
+     ],
+     "rx": 6,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      354.0,
+      69.0
+     ],
+     "size": [
+      72,
+      60
+     ],
+     "rx": 6,
+     "role": "abstract",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       126.0,
+       74.0
+      ],
+      [
+       174.0,
+       74.0
+      ]
+     ],
+     "width": 12,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       174.0,
+       124.0
+      ],
+      [
+       126.0,
+       124.0
+      ]
+     ],
+     "width": 12,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       286.0,
+       74.0
+      ],
+      [
+       334.0,
+       74.0
+      ]
+     ],
+     "width": 12,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       334.0,
+       124.0
+      ],
+      [
+       286.0,
+       124.0
+      ]
+     ],
+     "width": 12,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "dot",
+     "at": [
+      126.0,
+      74.0
+     ],
+     "r": 6,
+     "role": "heat",
+     "part": "field_data"
+    },
+    {
+     "op": "dot",
+     "at": [
+      174.0,
+      124.0
+     ],
+     "r": 6,
+     "role": "plant",
+     "part": "custom_solution"
+    },
+    {
+     "op": "dot",
+     "at": [
+      286.0,
+      74.0
+     ],
+     "r": 6,
+     "role": "energy",
+     "part": "feedback_loop"
+    },
+    {
+     "op": "dot",
+     "at": [
+      334.0,
+      124.0
+     ],
+     "r": 6,
+     "role": "water",
+     "part": "platform_updates"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "field_data",
+      "type": "travel",
+      "path": [
+       [
+        126.0,
+        74.0
+       ],
+       [
+        174.0,
+        74.0
+       ]
+      ]
+     },
+     {
+      "part": "custom_solution",
+      "type": "travel",
+      "path": [
+       [
+        174.0,
+        124.0
+       ],
+       [
+        126.0,
+        124.0
+       ]
+      ]
+     },
+     {
+      "part": "feedback_loop",
+      "type": "travel",
+      "path": [
+       [
+        286.0,
+        74.0
+       ],
+       [
+        334.0,
+        74.0
+       ]
+      ]
+     },
+     {
+      "part": "platform_updates",
+      "type": "travel",
+      "path": [
+       [
+        334.0,
+        124.0
+       ],
+       [
+        286.0,
+        124.0
+       ]
+      ]
+     },
+     {
+      "part": "fde_layer",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       230.0,
+       99.0
+      ]
+     }
+    ],
+    "period": 4.0
+   }
+  },
+  "glyph_wanted": "forward_deployed_engineer_model",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

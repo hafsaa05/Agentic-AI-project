@@ -1,0 +1,572 @@
+{
+ "id": "concept-20261114-154616",
+ "topic": "what is forward deployed engineer? explain in depth",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T15:46:16",
+ "caption": "Forward deployed engineer",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Forward deployed engineer",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Forward deployed engineer",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Forward deployed engineer",
+     "at": [
+      5.5,
+      1.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Customer teams",
+     "at": [
+      8.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Product engineering",
+     "at": [
+      2.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n5",
+     "text": "requirements & feedback",
+     "at": [
+      9.9,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "implementation details",
+     "at": [
+      3.35,
+      2.65
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c7",
+     "text": "Deploy",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c8",
+     "text": "Support",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c9",
+     "text": "Feedback",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c10",
+     "text": "Iterate",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Bridges gap between product",
+     "at": [
+      5.5,
+      2.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c12",
+     "text": "Provides rapid on‑site problem",
+     "at": [
+      5.5,
+      3.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c13",
+     "text": "Feeds real‑world data back",
+     "at": [
+      5.5,
+      5.1
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c14",
+     "text": "Often works in security",
+     "at": [
+      5.5,
+      6.5
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c3",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c4",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c7",
+     "to": "c8",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c8",
+     "to": "c9",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c9",
+     "to": "c10",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c10",
+     "to": "c7",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "A forward deployed engineer (FDE) builds and supports technology solutions directly at customer sites —.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Often in complex, mission‑critical environments.",
+     "mark": {
+      "c1": "done"
+     }
+    },
+    {
+     "say": "Three sides make this work: Forward deployed engineer, Customer teams and Product engineering.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "The FDE gathers needs and constraints.",
+     "move": {
+      "n5": [
+       8.85,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "c2": "active"
+     },
+     "show": [
+      "n5"
+     ],
+     "link": [
+      [
+       "c3",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c3",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "The FDE translates field insights into product improvements.",
+     "move": {
+      "n6": [
+       2.3,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "plain",
+      "c2": "done",
+      "c4": "active"
+     },
+     "show": [
+      "n6"
+     ],
+     "link": [
+      [
+       "c2",
+       "c4"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c4",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Deploy: install and integrate solutions on‑site.",
+     "mark": {
+      "c7": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c7"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "n5",
+      "n6"
+     ],
+     "unlink": [
+      [
+       "c3",
+       "c2"
+      ],
+      [
+       "c2",
+       "c4"
+      ]
+     ]
+    },
+    {
+     "say": "Then Support: troubleshoot and adapt systems in real time.",
+     "mark": {
+      "c8": "active",
+      "c7": "done"
+     },
+     "show": [
+      "c8"
+     ],
+     "link": [
+      [
+       "c7",
+       "c8"
+      ]
+     ],
+     "tint": [
+      [
+       "c7",
+       "c8",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Feedback: relay observations to product teams.",
+     "mark": {
+      "c9": "active",
+      "c8": "done"
+     },
+     "show": [
+      "c9"
+     ],
+     "link": [
+      [
+       "c8",
+       "c9"
+      ]
+     ],
+     "tint": [
+      [
+       "c8",
+       "c9",
+       "active"
+      ],
+      [
+       "c7",
+       "c8",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Iterate: improve the product based on field data.",
+     "mark": {
+      "c10": "active",
+      "c9": "done"
+     },
+     "show": [
+      "c10"
+     ],
+     "link": [
+      [
+       "c9",
+       "c10"
+      ]
+     ],
+     "tint": [
+      [
+       "c9",
+       "c10",
+       "active"
+      ],
+      [
+       "c8",
+       "c9",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then back to Deploy: the loop runs again, a little better each time round.",
+     "mark": {
+      "c10": "done",
+      "c7": "active"
+     },
+     "link": [
+      [
+       "c10",
+       "c7"
+      ]
+     ],
+     "tint": [
+      [
+       "c10",
+       "c7",
+       "active"
+      ],
+      [
+       "c9",
+       "c10",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Ensures technology works in real environments.",
+     "mark": {
+      "c11": "active"
+     },
+     "set": {
+      "head": "Remember"
+     },
+     "show": [
+      "c11"
+     ],
+     "hide": [
+      "c7",
+      "c8",
+      "c9",
+      "c10"
+     ],
+     "unlink": [
+      [
+       "c7",
+       "c8"
+      ],
+      [
+       "c8",
+       "c9"
+      ],
+      [
+       "c9",
+       "c10"
+      ],
+      [
+       "c10",
+       "c7"
+      ]
+     ]
+    },
+    {
+     "say": "Reduces downtime for critical systems.",
+     "mark": {
+      "c12": "active",
+      "c11": "done"
+     },
+     "show": [
+      "c12"
+     ]
+    },
+    {
+     "say": "Drives product evolution.",
+     "mark": {
+      "c13": "active",
+      "c12": "done"
+     },
+     "show": [
+      "c13"
+     ]
+    },
+    {
+     "say": "Handles high‑stakes deployments.",
+     "mark": {
+      "c14": "active",
+      "c13": "done"
+     },
+     "show": [
+      "c14"
+     ]
+    },
+    {
+     "say": "FDEs embed with customers to deliver, maintain, and improve technology where it’s needed most.",
+     "mark": {
+      "c11": "done",
+      "c12": "done",
+      "c13": "done",
+      "c14": "done"
+     },
+     "set": {
+      "head": "In short"
+     }
+    }
+   ],
+   "caption": "Forward deployed engineer"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

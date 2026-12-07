@@ -1,0 +1,34 @@
+{
+  "name": "distillation",
+  "width": 420,
+  "height": 300,
+  "aliases": ["simple distillation", "fractional distillation", "distilling apparatus", "separating liquids"],
+  "defaults": ["round_bottom_flask", "mixture", "heat_source", "thermometer", "condenser", "cooling_water", "receiving_flask", "distillate"],
+  "anchors": {
+    "round_bottom_flask": [90, 200],
+    "mixture": [90, 226],
+    "heat_source": [90, 262],
+    "thermometer": [89, 80],
+    "delivery_tube": [150, 96],
+    "condenser": [265, 101],
+    "cooling_water": [216, 130],
+    "receiving_flask": [364, 214],
+    "distillate": [364, 236]
+  },
+  "shapes": [
+    {"op": "circle", "at": [90, 200], "r": 46, "role": "muted", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [90, 200], "r": 44, "deg": [90, 270], "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [78, 120], "size": [24, 60], "rx": 3, "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [84, 58], "size": [10, 48], "rx": 4, "role": "heat", "fill": true, "w": 1.7},
+    {"op": "zigzag", "from": 60, "to": 120, "y": 264, "amp": 8, "teeth": 3, "role": "heat", "w": 2.2},
+    {"op": "tube", "points": [[90, 118], [90, 96], [206, 96]], "width": 14, "role": "structure", "fill": true, "w": 1.9},
+    {"op": "rect", "at": [200, 80], "size": [130, 38], "rx": 10, "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [200, 92], "size": [130, 16], "rx": 4, "role": "water", "fill": true, "w": 1.6},
+    {"op": "arrow", "from": [216, 142], "to": [216, 120], "role": "water", "w": 1.8},
+    {"op": "arrow", "from": [314, 120], "to": [314, 142], "role": "water", "w": 1.8},
+    {"op": "line", "from": [330, 100], "to": [356, 152], "role": "water", "w": 3},
+    {"op": "rect", "at": [352, 150], "size": [24, 50], "rx": 3, "role": "muted", "fill": true, "w": 2},
+    {"op": "circle", "at": [364, 214], "r": 40, "role": "muted", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [364, 214], "r": 38, "deg": [90, 270], "role": "water", "fill": true, "w": 1.8}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "truss_bridge",
+  "width": 520,
+  "height": 240,
+  "aliases": ["bridge truss", "girder bridge", "bridge forces", "warren truss"],
+  "defaults": ["deck", "top_chord", "vertical_member", "diagonal", "joint", "compression", "tension", "pier"],
+  "anchors": {
+    "deck": [260, 168],
+    "top_chord": [260, 80],
+    "vertical_member": [110, 120],
+    "diagonal": [148, 120],
+    "joint": [185, 160],
+    "compression": [370, 120],
+    "tension": [260, 136],
+    "pier": [48, 200],
+    "abutment": [472, 200]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 176], "size": [36, 50], "rx": 3, "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [454, 176], "size": [36, 50], "rx": 3, "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [40, 160], "size": [440, 16], "rx": 2, "role": "structure", "fill": true, "w": 2.1},
+    {"op": "line", "from": [110, 80], "to": [410, 80], "role": "structure", "w": 4},
+    {"op": "line", "from": [110, 80], "to": [110, 160], "role": "structure", "w": 3},
+    {"op": "line", "from": [260, 80], "to": [260, 160], "role": "structure", "w": 3},
+    {"op": "line", "from": [410, 80], "to": [410, 160], "role": "structure", "w": 3},
+    {"op": "line", "from": [40, 160], "to": [110, 80], "role": "process", "w": 3},
+    {"op": "line", "from": [110, 80], "to": [185, 160], "role": "process", "w": 3},
+    {"op": "line", "from": [185, 160], "to": [260, 80], "role": "process", "w": 3},
+    {"op": "line", "from": [260, 80], "to": [335, 160], "role": "process", "w": 3},
+    {"op": "line", "from": [335, 160], "to": [410, 80], "role": "process", "w": 3},
+    {"op": "line", "from": [410, 80], "to": [480, 160], "role": "process", "w": 3},
+    {"op": "arrow", "from": [260, 108], "to": [260, 152], "role": "heat", "w": 2.2}
+  ]
+}

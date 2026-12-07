@@ -1,0 +1,29 @@
+{
+  "name": "comet",
+  "width": 420,
+  "height": 240,
+  "aliases": ["comets", "comet tail", "comet orbit"],
+  "defaults": ["sun", "orbit", "nucleus", "coma", "dust_tail", "ion_tail", "solar_wind"],
+  "anchors": {
+    "sun": [40, 150],
+    "orbit": [200, 230],
+    "nucleus": [316, 89],
+    "coma": [316, 64],
+    "dust_tail": [372, 92],
+    "ion_tail": [366, 56],
+    "solar_wind": [105, 132]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [200, 150], "r": [180, 80], "role": "muted", "w": 1.5},
+    {"op": "circle", "at": [40, 150], "r": 32, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "line", "from": [40, 108], "to": [40, 96], "role": "energy", "w": 2},
+    {"op": "line", "from": [82, 150], "to": [94, 150], "role": "energy", "w": 2},
+    {"op": "line", "from": [70, 120], "to": [80, 110], "role": "energy", "w": 2},
+    {"op": "line", "from": [70, 180], "to": [80, 190], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [80, 138], "to": [130, 126], "role": "energy", "w": 1.7},
+    {"op": "poly", "points": [[316, 89], [404, 60], [408, 80], [322, 104]], "role": "muted", "fill": true, "w": 1.6},
+    {"op": "poly", "points": [[316, 89], [396, 44], [404, 56], [324, 98]], "role": "water", "fill": true, "w": 1.6},
+    {"op": "circle", "at": [316, 89], "r": 32, "role": "water", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [316, 89], "r": 15, "role": "structure", "fill": true, "w": 2}
+  ]
+}

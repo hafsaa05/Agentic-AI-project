@@ -1,0 +1,32 @@
+{
+  "name": "spinal_cord",
+  "width": 400,
+  "height": 300,
+  "aliases": ["spinal cord cross section", "grey matter and white matter", "spinal cord structure"],
+  "defaults": ["meninges", "white_matter", "dorsal_horn", "dorsal_root", "dorsal_root_ganglion", "spinal_nerve", "central_canal", "grey_matter", "ventral_root"],
+  "anchors": {
+    "meninges": [180, 50],
+    "white_matter": [120, 110],
+    "grey_matter": [180, 120],
+    "dorsal_horn": [214, 110],
+    "ventral_horn": [214, 196],
+    "central_canal": [180, 150],
+    "dorsal_root": [310, 96],
+    "dorsal_root_ganglion": [352, 88],
+    "ventral_root": [310, 204],
+    "spinal_nerve": [382, 150]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [180, 150], "r": [116, 104], "role": "ink", "w": 1.6},
+    {"op": "ellipse", "at": [180, 150], "r": [104, 92], "role": "muted", "fill": true, "w": 2.4},
+    {"op": "blob", "points": [[180, 88], [210, 100], [236, 110], [228, 132], [206, 146], [228, 178], [236, 200], [206, 208], [180, 196], [154, 208], [124, 200], [132, 178], [154, 146], [132, 132], [124, 110], [150, 100]], "role": "biology", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [180, 150], "r": 10, "role": "water", "fill": true, "w": 2},
+    {"op": "line", "from": [180, 58], "to": [180, 96], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [172, 242], "to": [178, 200], "role": "ink", "w": 2},
+    {"op": "line", "from": [188, 242], "to": [182, 200], "role": "ink", "w": 2},
+    {"op": "tube", "points": [[268, 110], [314, 92], [344, 88]], "width": 12, "role": "process", "fill": true, "w": 2},
+    {"op": "tube", "points": [[268, 192], [314, 208], [344, 214]], "width": 12, "role": "energy", "fill": true, "w": 2},
+    {"op": "lobe", "at": [352, 88], "r": [20, 26, 20, 26], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "tube", "points": [[374, 100], [388, 142], [372, 180], [348, 206]], "width": 16, "role": "structure", "fill": true, "w": 2}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "period": 4,
+  "parts": {
+    "flow_0": [
+      4
+    ]
+  },
+  "motions": [
+    {
+      "part": "flow_0",
+      "type": "flow",
+      "speed": 3
+    }
+  ],
+  "_note": "fallback: no reviewed motion"
+}

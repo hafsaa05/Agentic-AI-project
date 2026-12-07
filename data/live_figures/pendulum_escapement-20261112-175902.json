@@ -1,0 +1,411 @@
+{
+ "id": "pendulum_escapement-20261112-175902",
+ "topic": "How a pendulum clock keeps time",
+ "source": "studio",
+ "saved_at": "2026-11-12T17:59:02",
+ "caption": "Escapement converts pendulum swing into steady gear rotation",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 320.0,
+  "height": 360.0,
+  "caption": "Escapement converts pendulum swing into steady gear rotation",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Pallet Arms",
+    "x": 160.0,
+    "y": 180.0,
+    "part": "pallets"
+   },
+   {
+    "text": "Escape Wheel",
+    "x": 160.0,
+    "y": 180.0,
+    "part": "escape_wheel"
+   },
+   {
+    "text": "Pendulum Rod",
+    "x": 160.0,
+    "y": 180.0,
+    "part": "pendulum_rod"
+   },
+   {
+    "text": "Pendulum Bob",
+    "x": 160.0,
+    "y": 180.0,
+    "part": "pendulum_bob"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_pendulum_escapement",
+   "width": 320,
+   "height": 360,
+   "anchors": {
+    "pivot": [
+     160.0,
+     50.0
+    ],
+    "pallets": [
+     160.0,
+     100.0
+    ],
+    "escape_wheel": [
+     160.0,
+     155.0
+    ],
+    "pendulum_rod": [
+     160.0,
+     220.0
+    ],
+    "pendulum_bob": [
+     160.0,
+     315.0
+    ],
+    "gear_teeth": [
+     205.0,
+     140.0
+    ]
+   },
+   "defaults": [
+    "pallets",
+    "escape_wheel",
+    "pendulum_rod",
+    "pendulum_bob"
+   ],
+   "shapes": [
+    {
+     "op": "circle",
+     "at": [
+      160,
+      155
+     ],
+     "r": 50,
+     "role": "muted",
+     "fill": false,
+     "w": 1.5
+    },
+    {
+     "op": "circle",
+     "at": [
+      160,
+      155
+     ],
+     "r": 10,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      160,
+      155
+     ],
+     "to": [
+      160,
+      105
+     ],
+     "role": "process",
+     "w": 3,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "line",
+     "from": [
+      160,
+      155
+     ],
+     "to": [
+      210,
+      155
+     ],
+     "role": "process",
+     "w": 3,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "line",
+     "from": [
+      160,
+      155
+     ],
+     "to": [
+      160,
+      205
+     ],
+     "role": "process",
+     "w": 3,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "line",
+     "from": [
+      160,
+      155
+     ],
+     "to": [
+      110,
+      155
+     ],
+     "role": "process",
+     "w": 3,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       160,
+       105
+      ],
+      [
+       168,
+       112
+      ],
+      [
+       160,
+       115
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       210,
+       155
+      ],
+      [
+       217,
+       163
+      ],
+      [
+       215,
+       155
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       160,
+       205
+      ],
+      [
+       152,
+       198
+      ],
+      [
+       160,
+       195
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       110,
+       155
+      ],
+      [
+       103,
+       147
+      ],
+      [
+       105,
+       155
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       195,
+       120
+      ],
+      [
+       204,
+       126
+      ],
+      [
+       199,
+       123
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       125,
+       190
+      ],
+      [
+       116,
+       184
+      ],
+      [
+       121,
+       187
+      ]
+     ],
+     "role": "process",
+     "fill": true,
+     "part": "escape_wheel"
+    },
+    {
+     "op": "line",
+     "from": [
+      160,
+      50
+     ],
+     "to": [
+      160,
+      315
+     ],
+     "role": "highlight",
+     "w": 3.5,
+     "part": "pendulum"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       160,
+       50
+      ],
+      [
+       120,
+       110
+      ],
+      [
+       128,
+       118
+      ],
+      [
+       154,
+       75
+      ],
+      [
+       166,
+       75
+      ],
+      [
+       192,
+       118
+      ],
+      [
+       200,
+       110
+      ]
+     ],
+     "role": "highlight",
+     "fill": true,
+     "part": "pendulum"
+    },
+    {
+     "op": "circle",
+     "at": [
+      160,
+      315
+     ],
+     "r": 24,
+     "role": "highlight",
+     "fill": true,
+     "part": "pendulum"
+    },
+    {
+     "op": "circle",
+     "at": [
+      160,
+      315
+     ],
+     "r": 18,
+     "role": "energy",
+     "fill": true,
+     "part": "pendulum"
+    },
+    {
+     "op": "dot",
+     "at": [
+      160,
+      50
+     ],
+     "r": 5,
+     "role": "ink"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "pendulum",
+      "type": "swing",
+      "amp": 12.0,
+      "bias": 0.0,
+      "pivot": [
+       160.0,
+       50.0
+      ]
+     },
+     {
+      "part": "escape_wheel",
+      "type": "rotate",
+      "turns": 0.5,
+      "pivot": [
+       160.0,
+       155.0
+      ]
+     }
+    ],
+    "period": 2.4
+   }
+  },
+  "glyph_wanted": "pendulum_escapement_mechanism",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

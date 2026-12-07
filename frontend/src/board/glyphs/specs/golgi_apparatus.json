@@ -1,0 +1,27 @@
+{
+  "name": "golgi_apparatus",
+  "width": 340,
+  "height": 240,
+  "aliases": ["golgi body", "golgi complex", "dictyosome"],
+  "defaults": ["cisterna", "cis_face", "trans_face", "lumen", "vesicle", "transport_vesicle", "secretory_vesicle", "stack"],
+  "anchors": {
+    "cis_face": [170, 52],
+    "cisterna": [170, 100],
+    "stack": [110, 104],
+    "lumen": [170, 136],
+    "trans_face": [170, 168],
+    "vesicle": [286, 86],
+    "transport_vesicle": [56, 120],
+    "secretory_vesicle": [292, 140]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[70, 64], [170, 48], [270, 64]], "width": 16, "role": "process", "fill": true, "w": 2},
+    {"op": "tube", "points": [[80, 100], [170, 86], [260, 100]], "width": 16, "role": "process", "fill": true, "w": 2},
+    {"op": "tube", "points": [[92, 136], [170, 124], [248, 136]], "width": 16, "role": "process", "fill": true, "w": 2},
+    {"op": "tube", "points": [[104, 172], [170, 162], [236, 172]], "width": 16, "role": "process", "fill": true, "w": 2},
+    {"op": "circle", "at": [56, 120], "r": 13, "role": "water", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [286, 86], "r": 12, "role": "water", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [292, 140], "r": 11, "role": "water", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [66, 186], "r": 10, "role": "water", "fill": true, "w": 1.8}
+  ]
+}

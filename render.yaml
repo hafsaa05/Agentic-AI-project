@@ -1,0 +1,74 @@
+# Render Blueprint — free instance, no card required.
+#
+# Create it once at dashboard.render.com -> New -> Blueprint, point it at this
+# repo, and Render reads this file. Secrets are marked `sync: false`, so Render
+# prompts for them in the browser instead of them living in git.
+#
+# Measured footprint: the app imports at ~161 MB RSS, well inside the free
+# instance's 512 MB. One uvicorn worker (the Dockerfile default) — a second
+# would double that for no gain on a 0.1 CPU instance.
+
+services:
+  - type: web
+    name: sirjee
+    runtime: docker
+    plan: free
+    # Closest free region to Pakistan. Switch to `oregon` if the plan refuses it.
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    # This container serves frontend/dist itself, so / is the app and
+    # /api/health (main.py:156) is the liveness probe.
+    healthCheckPath: /api/health
+    autoDeploy: false
+
+    envVars:
+      # --- set in the Render dashboard, never in git ------------------------
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY_2
+        sync: false
+      - key: GOOGLE_API_KEY_3
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      # Groq writes lessons and quizzes first (LLM_PRIMARY=groq); without the key
+      # every lesson starts on the Gemini safety net instead.
+      - key: GROQ_API_KEY
+        sync: false
+      # Password for /admin. Unset = only signed-in ADMIN_EMAILS accounts get in.
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: RECAPTCHA_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+
+      # --- plain config -----------------------------------------------------
+      # Empty disables the RotatingFileHandler (config.py:23). The free instance
+      # has no persistent disk, and basicConfig already writes to stdout, which
+      # is what Render's log viewer reads.
+      - key: LOG_FILE
+        value: ""
+      # glyph_queue.py drives Playwright and a headless Chromium that the
+      # Dockerfile's runtime stage does not contain.
+      - key: GLYPH_SYNTH_ENABLED
+        value: "false"
+      - key: RECAPTCHA_ENABLED
+        value: "false"
+      # The research, lesson and narration agents (python -m backend.a2a_agents
+      # all) are separate servers this container does not start. Off, every hop
+      # runs in-process without first trying 127.0.0.1:8101-8103.
+      - key: A2A_ENABLED
+        value: "false"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # Same-origin by default. Add the Vercel origin so the existing frontend
+      # deploy keeps working against this backend.
+      - key: CORS_ORIGINS
+        value: "https://sirjee.vercel.app,https://sirjee.onrender.com"

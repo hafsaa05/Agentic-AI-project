@@ -1,0 +1,29 @@
+{
+  "name": "carbon_dioxide",
+  "width": 320,
+  "height": 160,
+  "aliases": ["co2", "carbon dioxide molecule", "double bond molecule"],
+  "defaults": ["carbon", "oxygen", "double_bond", "lone_pair", "linear_shape", "bond_length"],
+  "anchors": {
+    "carbon": [160, 80],
+    "oxygen": [76, 80],
+    "double_bond": [128, 80],
+    "lone_pair": [76, 50],
+    "linear_shape": [160, 124],
+    "bond_length": [192, 72]
+  },
+  "shapes": [
+    {"op": "line", "from": [96, 72], "to": [160, 72], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [96, 88], "to": [160, 88], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [160, 72], "to": [224, 72], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [160, 88], "to": [224, 88], "role": "ink", "w": 2.4},
+    {"op": "circle", "at": [76, 80], "r": 26, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "circle", "at": [244, 80], "r": 26, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "circle", "at": [160, 80], "r": 30, "role": "ink", "fill": true, "w": 2.2},
+    {"op": "dot", "at": [66, 50], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [86, 50], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [234, 50], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [254, 50], "r": 4, "role": "abstract"},
+    {"op": "line", "from": [76, 124], "to": [244, 124], "role": "muted", "w": 1.5, "dash": true}
+  ]
+}

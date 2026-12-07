@@ -1,0 +1,27 @@
+{
+  "name": "solar_eclipse",
+  "width": 480,
+  "height": 220,
+  "aliases": ["eclipse of the sun", "sun moon earth alignment", "umbra and penumbra"],
+  "defaults": ["sun", "light_ray", "moon", "umbra", "penumbra", "earth"],
+  "anchors": {
+    "sun": [70, 110],
+    "light_ray": [190, 95],
+    "moon": [280, 110],
+    "umbra": [340, 110],
+    "penumbra": [240, 130],
+    "shadow": [340, 124],
+    "earth": [400, 110],
+    "total_eclipse": [396, 110]
+  },
+  "shapes": [
+    {"op": "line", "from": [70, 54], "to": [400, 150], "role": "energy", "w": 1.2, "dash": true},
+    {"op": "line", "from": [70, 166], "to": [400, 70], "role": "energy", "w": 1.2, "dash": true},
+    {"op": "circle", "at": [70, 110], "r": 56, "role": "energy", "fill": true, "w": 2.3},
+    {"op": "line", "from": [126, 90], "to": [258, 100], "role": "energy", "w": 1.6},
+    {"op": "line", "from": [126, 130], "to": [258, 120], "role": "energy", "w": 1.6},
+    {"op": "poly", "points": [[280, 86], [280, 134], [396, 113], [396, 107]], "role": "ink", "fill": true, "w": 1.6},
+    {"op": "circle", "at": [400, 110], "r": 46, "role": "water", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [280, 110], "r": 24, "role": "muted", "fill": true, "w": 2.1}
+  ]
+}

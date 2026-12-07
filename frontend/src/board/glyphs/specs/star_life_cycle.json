@@ -1,0 +1,31 @@
+{
+  "name": "star_life_cycle",
+  "width": 560,
+  "height": 240,
+  "aliases": ["life cycle of a star", "stellar evolution", "how stars die"],
+  "defaults": ["nebula", "gravity", "protostar", "main_sequence", "red_giant", "white_dwarf", "supernova", "black_hole"],
+  "anchors": {
+    "nebula": [70, 120],
+    "gravity": [136, 120],
+    "protostar": [180, 120],
+    "main_sequence": [280, 120],
+    "red_giant": [390, 120],
+    "white_dwarf": [490, 100],
+    "supernova": [490, 152],
+    "black_hole": [490, 178]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [70, 120], "r": [46, 50, 46, 50], "role": "abstract", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [124, 120], "to": [150, 120], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [180, 120], "r": 26, "role": "energy", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [210, 120], "to": [242, 120], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [280, 120], "r": 34, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [318, 120], "to": [334, 120], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [390, 120], "r": 52, "role": "heat", "fill": true, "w": 2.3},
+    {"op": "arrow", "from": [446, 110], "to": [470, 100], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [446, 150], "to": [470, 166], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [490, 100], "r": 16, "role": "water", "fill": true, "w": 2},
+    {"op": "circle", "at": [490, 178], "r": 30, "role": "abstract", "w": 1.6},
+    {"op": "circle", "at": [490, 178], "r": 18, "role": "ink", "fill": true, "w": 2}
+  ]
+}

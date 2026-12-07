@@ -1,0 +1,29 @@
+{
+  "name": "camera",
+  "width": 340,
+  "height": 220,
+  "aliases": ["photographic camera", "how a camera works", "pinhole and lens camera"],
+  "defaults": ["camera_body", "lens", "aperture", "shutter_button", "sensor", "viewfinder", "light_ray"],
+  "anchors": {
+    "camera_body": [130, 170],
+    "lens": [276, 125],
+    "aperture": [248, 125],
+    "shutter_button": [77, 65],
+    "sensor": [58, 125],
+    "viewfinder": [120, 56],
+    "light_ray": [180, 103],
+    "flash": [191, 61]
+  },
+  "shapes": [
+    {"op": "rect", "at": [40, 70], "size": [180, 110], "rx": 10, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[90, 42], [150, 42], [170, 70], [70, 70]], "role": "muted", "fill": true, "w": 1.9},
+    {"op": "rect", "at": [176, 52], "size": [30, 18], "rx": 4, "role": "energy", "fill": true, "w": 1.7},
+    {"op": "rect", "at": [64, 58], "size": [26, 14], "rx": 6, "role": "heat", "fill": true, "w": 1.7},
+    {"op": "rect", "at": [52, 86], "size": [12, 78], "rx": 3, "role": "abstract", "fill": true, "w": 1.7},
+    {"op": "rect", "at": [214, 96], "size": [62, 58], "rx": 6, "role": "ink", "fill": true, "w": 2},
+    {"op": "circle", "at": [248, 125], "r": 18, "role": "energy", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [276, 125], "r": [10, 29], "role": "water", "fill": true, "w": 1.9},
+    {"op": "line", "from": [300, 96], "to": [64, 110], "role": "energy", "w": 1.5, "dash": true},
+    {"op": "line", "from": [300, 154], "to": [64, 140], "role": "energy", "w": 1.5, "dash": true}
+  ]
+}

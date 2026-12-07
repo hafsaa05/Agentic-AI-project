@@ -1,0 +1,472 @@
+{
+ "id": "balance_equation-20261114-192955",
+ "topic": "balancing chemical equations",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:29:55",
+ "caption": "Burning methane: CH₄ + O₂ → CO₂ + H₂O",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 408.0,
+  "caption": "Burning methane: CH₄ + O₂ → CO₂ + H₂O",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_balance_equation",
+   "cols": 5,
+   "rows": 6,
+   "items": [
+    {
+     "id": "s0",
+     "text": "CH₄",
+     "at": [
+      1.1,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s1",
+     "text": "O₂",
+     "at": [
+      2.1,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s2",
+     "text": "CO₂",
+     "at": [
+      3.1,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "s3",
+     "text": "H₂O",
+     "at": [
+      4.15,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o0",
+     "text": "+",
+     "at": [
+      1.65,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o1",
+     "text": "→",
+     "at": [
+      2.55,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "o2",
+     "text": "+",
+     "at": [
+      3.65,
+      1.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "hl",
+     "text": "reactants",
+     "at": [
+      1.5,
+      2.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "hr",
+     "text": "products",
+     "at": [
+      3.5,
+      2.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e0",
+     "text": "C",
+     "at": [
+      0.0,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l0",
+     "text": "1",
+     "at": [
+      1.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r0",
+     "text": "1",
+     "at": [
+      3.5,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q0",
+     "text": "=",
+     "at": [
+      2.5,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e1",
+     "text": "H",
+     "at": [
+      0.0,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l1",
+     "text": "4",
+     "at": [
+      1.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r1",
+     "text": "2",
+     "at": [
+      3.5,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q1",
+     "text": "≠",
+     "at": [
+      2.5,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "e2",
+     "text": "O",
+     "at": [
+      0.0,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "l2",
+     "text": "2",
+     "at": [
+      1.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r2",
+     "text": "3",
+     "at": [
+      3.5,
+      5.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "q2",
+     "text": "≠",
+     "at": [
+      2.5,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c1",
+     "text": "2",
+     "at": [
+      3.5,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "2",
+     "at": [
+      1.5,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Atoms are not made or lost, so count each element on both sides. H and O do not match yet.",
+     "mark": {
+      "l0": "done",
+      "r0": "done",
+      "q0": "done",
+      "e0": "done",
+      "l1": "wrong",
+      "r1": "wrong",
+      "q1": "wrong",
+      "e1": "wrong",
+      "l2": "wrong",
+      "r2": "wrong",
+      "q2": "wrong",
+      "e2": "wrong"
+     },
+     "show": [
+      "hl",
+      "hr",
+      "e0",
+      "l0",
+      "r0",
+      "q0",
+      "e1",
+      "l1",
+      "r1",
+      "q1",
+      "e2",
+      "l2",
+      "r2",
+      "q2"
+     ]
+    },
+    {
+     "say": "Start with C: 1 on each side, so CH₄ and CO₂ stay as they are.",
+     "mark": {
+      "s0": "compare",
+      "s2": "compare"
+     }
+    },
+    {
+     "say": "H: 4 on the left. Each H₂O has 2, so 2 H₂O gives 4.",
+     "move": {
+      "c1": [
+       4.15,
+       0.0
+      ]
+     },
+     "mark": {
+      "s2": "plain",
+      "s0": "plain",
+      "s3": "active",
+      "e1": "active"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Write 2H₂O. H: 4 = 4. O is now 2 vs 4.",
+     "move": {
+      "s0": [
+       1.05,
+       1.0
+      ],
+      "o0": [
+       1.6,
+       1.0
+      ],
+      "s1": [
+       2.05,
+       1.0
+      ],
+      "o1": [
+       2.5,
+       1.0
+      ],
+      "s2": [
+       3.05,
+       1.0
+      ],
+      "o2": [
+       3.6,
+       1.0
+      ],
+      "s3": [
+       4.2,
+       1.0
+      ],
+      "c1": [
+       4.2,
+       1.0
+      ]
+     },
+     "mark": {
+      "e1": "done",
+      "s3": "active",
+      "l1": "done",
+      "r1": "done",
+      "q1": "done",
+      "l2": "wrong",
+      "r2": "wrong",
+      "q2": "wrong",
+      "e2": "wrong"
+     },
+     "set": {
+      "l1": "4",
+      "r1": "4",
+      "q1": "=",
+      "l2": "2",
+      "r2": "4",
+      "q2": "≠",
+      "s3": "2H₂O"
+     },
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "O: 4 on the right. Each O₂ has 2, so 2 O₂ gives 4.",
+     "move": {
+      "c2": [
+       2.05,
+       0.0
+      ]
+     },
+     "mark": {
+      "s3": "plain",
+      "s1": "active",
+      "e2": "active"
+     },
+     "show": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Write 2O₂. O: 4 = 4.",
+     "move": {
+      "s0": [
+       1.0,
+       1.0
+      ],
+      "o0": [
+       1.55,
+       1.0
+      ],
+      "o1": [
+       2.6,
+       1.0
+      ],
+      "s2": [
+       3.15,
+       1.0
+      ],
+      "o2": [
+       3.65,
+       1.0
+      ],
+      "s3": [
+       4.25,
+       1.0
+      ],
+      "c2": [
+       2.05,
+       1.0
+      ]
+     },
+     "mark": {
+      "s1": "active",
+      "e2": "done",
+      "l2": "done",
+      "r2": "done",
+      "q2": "done"
+     },
+     "set": {
+      "l2": "4",
+      "r2": "4",
+      "q2": "=",
+      "s1": "2O₂"
+     },
+     "hide": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Balanced: CH₄ + 2O₂ → CO₂ + 2H₂O. Every element has the same count on both sides.",
+     "mark": {
+      "s1": "done",
+      "s0": "done",
+      "s2": "done",
+      "s3": "done"
+     }
+    }
+   ],
+   "caption": "Burning methane: CH₄ + O₂ → CO₂ + H₂O"
+  },
+  "glyph_wanted": "balancing_a_chemical_equation",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "id": "rayleigh_scattering-20261206-015316",
+ "topic": "why the sky is blue",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T01:53:16",
+ "caption": "Blue light scatters while red light passes straight",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 480.0,
+  "height": 320.0,
+  "caption": "Blue light scatters while red light passes straight",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sun",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "sun"
+   },
+   {
+    "text": "Atmosphere",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "atmosphere"
+   },
+   {
+    "text": "Air Molecule",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "air_molecule"
+   },
+   {
+    "text": "White Sunlight",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "incoming_light"
+   },
+   {
+    "text": "Blue Light",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "blue_light"
+   },
+   {
+    "text": "Red Light",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "red_light"
+   },
+   {
+    "text": "Observer Eye",
+    "x": 240.0,
+    "y": 160.0,
+    "part": "observer"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_rayleigh_scattering",
+   "width": 480,
+   "height": 320,
+   "anchors": {
+    "sun": [
+     60.0,
+     60.0
+    ],
+    "atmosphere": [
+     240.0,
+     115.0
+    ],
+    "earth_surface": [
+     240.0,
+     275.0
+    ],
+    "air_molecule": [
+     230.0,
+     150.0
+    ],
+    "incoming_light": [
+     145.0,
+     105.0
+    ],
+    "red_light": [
+     305.0,
+     190.0
+    ],
+    "blue_light": [
+     185.0,
+     190.0
+    ],
+    "observer": [
+     140.0,
+     238.0
+    ]
+   },
+   "defaults": [
+    "sun",
+    "atmosphere",
+    "air_molecule",
+    "incoming_light",
+    "blue_light",
+    "red_light",
+    "observer"
+   ],
+   "shapes": [
+    {
+     "op": "poly",
+     "points": [
+      [
+       20,
+       100
+      ],
+      [
+       460,
+       100
+      ],
+      [
+       460,
+       255
+      ],
+      [
+       20,
+       255
+      ]
+     ],
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      20,
+      100
+     ],
+     "to": [
+      460,
+      100
+     ],
+     "role": "muted",
+     "w": 2,
+     "dash": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       20,
+       255
+      ],
+      [
+       160,
+       248
+      ],
+      [
+       320,
+       248
+      ],
+      [
+       460,
+       255
+      ],
+      [
+       460,
+       304
+      ],
+      [
+       20,
+       304
+      ]
+     ],
+     "role": "structure",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "circle",
+     "at": [
+      60,
+      60
+     ],
+     "r": 26,
+     "role": "energy",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      60,
+      24
+     ],
+     "to": [
+      60,
+      14
+     ],
+     "role": "energy",
+     "w": 2,
+     "dash": false
+    },
+    {
+     "op": "line",
+     "from": [
+      96,
+      60
+     ],
+     "to": [
+      106,
+      60
+     ],
+     "role": "energy",
+     "w": 2,
+     "dash": false
+    },
+    {
+     "op": "line",
+     "from": [
+      86,
+      86
+     ],
+     "to": [
+      94,
+      94
+     ],
+     "role": "energy",
+     "w": 2,
+     "dash": false
+    },
+    {
+     "op": "dot",
+     "at": [
+      130,
+      130
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      330,
+      135
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      390,
+      175
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "dot",
+     "at": [
+      170,
+      175
+     ],
+     "r": 4,
+     "role": "muted"
+    },
+    {
+     "op": "circle",
+     "at": [
+      230,
+      150
+     ],
+     "r": 13,
+     "role": "process",
+     "fill": true,
+     "part": "air_molecule_pulse"
+    },
+    {
+     "op": "circle",
+     "at": [
+      224,
+      145
+     ],
+     "r": 4,
+     "role": "highlight",
+     "fill": true,
+     "part": "air_molecule_pulse"
+    },
+    {
+     "op": "circle",
+     "at": [
+      236,
+      155
+     ],
+     "r": 4,
+     "role": "highlight",
+     "fill": true,
+     "part": "air_molecule_pulse"
+    },
+    {
+     "op": "circle",
+     "at": [
+      140,
+      235
+     ],
+     "r": 9,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      140,
+      244
+     ],
+     "to": [
+      140,
+      256
+     ],
+     "role": "biology",
+     "w": 3,
+     "dash": false
+    },
+    {
+     "op": "arrow",
+     "from": [
+      82,
+      72
+     ],
+     "to": [
+      217,
+      143
+     ],
+     "role": "highlight",
+     "w": 2.5
+    },
+    {
+     "op": "arrow",
+     "from": [
+      243,
+      157
+     ],
+     "to": [
+      380,
+      229
+     ],
+     "role": "heat",
+     "w": 2.5
+    },
+    {
+     "op": "arrow",
+     "from": [
+      221,
+      158
+     ],
+     "to": [
+      148,
+      224
+     ],
+     "role": "water",
+     "w": 2.5
+    },
+    {
+     "op": "arrow",
+     "from": [
+      230,
+      137
+     ],
+     "to": [
+      230,
+      110
+     ],
+     "role": "water",
+     "w": 1.5
+    },
+    {
+     "op": "arrow",
+     "from": [
+      241,
+      144
+     ],
+     "to": [
+      275,
+      125
+     ],
+     "role": "water",
+     "w": 1.5
+    },
+    {
+     "op": "circle",
+     "at": [
+      60,
+      60
+     ],
+     "r": 5,
+     "role": "energy",
+     "fill": true,
+     "part": "incoming_photon"
+    },
+    {
+     "op": "circle",
+     "at": [
+      230,
+      150
+     ],
+     "r": 4,
+     "role": "heat",
+     "fill": true,
+     "part": "red_photon"
+    },
+    {
+     "op": "circle",
+     "at": [
+      230,
+      150
+     ],
+     "r": 4,
+     "role": "water",
+     "fill": true,
+     "part": "blue_photon"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "incoming_photon",
+      "type": "travel",
+      "path": [
+       [
+        60.0,
+        60.0
+       ],
+       [
+        145.0,
+        105.0
+       ],
+       [
+        230.0,
+        150.0
+       ]
+      ]
+     },
+     {
+      "part": "red_photon",
+      "type": "travel",
+      "offset": 0.4,
+      "path": [
+       [
+        230.0,
+        150.0
+       ],
+       [
+        305.0,
+        190.0
+       ],
+       [
+        380.0,
+        229.0
+       ]
+      ]
+     },
+     {
+      "part": "blue_photon",
+      "type": "travel",
+      "offset": 0.4,
+      "path": [
+       [
+        230.0,
+        150.0
+       ],
+       [
+        185.0,
+        190.0
+       ],
+       [
+        140.0,
+        230.0
+       ]
+      ]
+     },
+     {
+      "part": "air_molecule_pulse",
+      "type": "pulse",
+      "amp": 0.12,
+      "pivot": [
+       230.0,
+       150.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "rayleigh_scattering_in_atmosphere",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

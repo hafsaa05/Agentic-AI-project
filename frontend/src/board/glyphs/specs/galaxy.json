@@ -1,0 +1,30 @@
+{
+  "name": "galaxy",
+  "width": 400,
+  "height": 300,
+  "aliases": ["spiral galaxy", "milky way", "galaxies"],
+  "defaults": ["halo", "disc", "galactic_bulge", "galactic_centre", "spiral_arm", "dust_lane", "star", "solar_system"],
+  "anchors": {
+    "halo": [200, 24],
+    "disc": [200, 250],
+    "galactic_bulge": [200, 150],
+    "galactic_centre": [200, 128],
+    "spiral_arm": [280, 60],
+    "dust_lane": [110, 150],
+    "star": [120, 90],
+    "solar_system": [280, 190]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [200, 150], "r": [176, 130], "role": "abstract", "w": 1.4},
+    {"op": "arc", "at": [200, 150], "r": 120, "deg": [10, 170], "role": "water", "w": 3},
+    {"op": "arc", "at": [200, 150], "r": 120, "deg": [190, 350], "role": "water", "w": 3},
+    {"op": "arc", "at": [200, 150], "r": 80, "deg": [60, 220], "role": "process", "w": 2.4},
+    {"op": "arc", "at": [200, 150], "r": 80, "deg": [240, 400], "role": "process", "w": 2.4},
+    {"op": "ellipse", "at": [200, 150], "r": [54, 40], "role": "energy", "fill": true, "w": 2.1},
+    {"op": "dot", "at": [120, 90], "r": 4, "role": "energy"},
+    {"op": "dot", "at": [300, 220], "r": 4, "role": "energy"},
+    {"op": "dot", "at": [150, 214], "r": 3, "role": "energy"},
+    {"op": "dot", "at": [262, 80], "r": 3, "role": "energy"},
+    {"op": "dot", "at": [280, 190], "r": 6, "role": "heat"}
+  ]
+}

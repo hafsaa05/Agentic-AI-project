@@ -1,0 +1,33 @@
+{
+  "name": "number_line",
+  "width": 520,
+  "height": 160,
+  "aliases": ["the number line", "integers on a line", "negative and positive numbers"],
+  "defaults": ["number_line", "zero", "origin", "tick_mark", "interval", "plotted_point", "positive_numbers", "negative_numbers"],
+  "anchors": {
+    "number_line": [140, 90],
+    "zero": [260, 72],
+    "origin": [260, 100],
+    "tick_mark": [110, 84],
+    "interval": [310, 80],
+    "plotted_point": [360, 90],
+    "positive_numbers": [390, 126],
+    "negative_numbers": [130, 126]
+  },
+  "shapes": [
+    {"op": "arrow", "from": [260, 90], "to": [26, 90], "role": "ink", "w": 2.2},
+    {"op": "arrow", "from": [260, 90], "to": [494, 90], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [60, 80], "to": [60, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [110, 80], "to": [110, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [160, 80], "to": [160, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [210, 80], "to": [210, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [310, 80], "to": [310, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [360, 80], "to": [360, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [410, 80], "to": [410, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [460, 80], "to": [460, 100], "role": "ink", "w": 2},
+    {"op": "line", "from": [260, 72], "to": [260, 108], "role": "highlight", "w": 3},
+    {"op": "dot", "at": [360, 90], "r": 8, "role": "heat"},
+    {"op": "arrow", "from": [200, 126], "to": [60, 126], "role": "water", "w": 1.8},
+    {"op": "arrow", "from": [320, 126], "to": [460, 126], "role": "plant", "w": 1.8}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "amino_acid",
+  "width": 420,
+  "height": 220,
+  "aliases": ["amino acid structure", "alpha amino acid", "protein monomer", "amino acids"],
+  "defaults": ["amino_group", "alpha_carbon", "hydrogen", "r_group", "carboxyl_group", "carbonyl_oxygen", "hydroxyl"],
+  "anchors": {
+    "amino_group": [96, 110],
+    "alpha_carbon": [210, 110],
+    "hydrogen": [210, 44],
+    "r_group": [210, 176],
+    "carboxyl_group": [326, 110],
+    "carbonyl_oxygen": [326, 46],
+    "hydroxyl": [392, 152]
+  },
+  "shapes": [
+    {"op": "line", "from": [120, 110], "to": [188, 110], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [232, 110], "to": [304, 110], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [210, 66], "to": [210, 88], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [210, 132], "to": [210, 150], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [56, 74], "to": [80, 94], "role": "ink", "w": 2},
+    {"op": "line", "from": [56, 146], "to": [80, 126], "role": "ink", "w": 2},
+    {"op": "line", "from": [320, 68], "to": [320, 90], "role": "ink", "w": 2},
+    {"op": "line", "from": [332, 68], "to": [332, 90], "role": "ink", "w": 2},
+    {"op": "line", "from": [342, 126], "to": [376, 140], "role": "ink", "w": 2.2},
+    {"op": "circle", "at": [96, 110], "r": 24, "role": "water", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [40, 62], "r": 14, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [40, 158], "r": 14, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [210, 110], "r": 22, "role": "ink", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [210, 44], "r": 16, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [210, 176], "r": 26, "role": "highlight", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [326, 110], "r": 22, "role": "structure", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [326, 46], "r": 18, "role": "heat", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [392, 152], "r": 20, "role": "heat", "fill": true, "w": 2.2}
+  ]
+}

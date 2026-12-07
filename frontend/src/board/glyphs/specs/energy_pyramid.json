@@ -1,0 +1,26 @@
+{
+  "name": "energy_pyramid",
+  "width": 360,
+  "height": 260,
+  "aliases": ["trophic pyramid", "pyramid of energy", "pyramid of biomass", "trophic levels"],
+  "defaults": ["producers", "primary_consumers", "secondary_consumers", "tertiary_consumers", "energy_loss", "biomass", "apex"],
+  "anchors": {
+    "producers": [180, 210],
+    "primary_consumers": [180, 164],
+    "secondary_consumers": [180, 118],
+    "tertiary_consumers": [180, 70],
+    "energy_loss": [318, 203],
+    "biomass": [80, 210],
+    "trophic_level": [180, 142],
+    "apex": [180, 52]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[40, 232], [320, 232], [292, 186], [68, 186]], "role": "plant", "fill": true, "w": 2},
+    {"op": "poly", "points": [[68, 186], [292, 186], [264, 140], [96, 140]], "role": "energy", "fill": true, "w": 2},
+    {"op": "poly", "points": [[96, 140], [264, 140], [236, 94], [124, 94]], "role": "heat", "fill": true, "w": 2},
+    {"op": "poly", "points": [[124, 94], [236, 94], [180, 44]], "role": "abstract", "fill": true, "w": 2},
+    {"op": "arrow", "from": [300, 210], "to": [340, 196], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [272, 164], "to": [316, 150], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [244, 118], "to": [292, 104], "role": "muted", "w": 1.8}
+  ]
+}

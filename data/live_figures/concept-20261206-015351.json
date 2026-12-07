@@ -1,0 +1,455 @@
+{
+ "id": "concept-20261206-015351",
+ "topic": "why the sky is blue",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T01:53:51",
+ "caption": "Why the sky is blue",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Why the sky is blue",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Why the sky is blue",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Air molecules",
+     "at": [
+      5.5,
+      1.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Sunlight",
+     "at": [
+      8.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Human eyes",
+     "at": [
+      2.5,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n5",
+     "text": "photons hit",
+     "at": [
+      9.05,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "scatter blue light",
+     "at": [
+      4.5,
+      2.65
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n7",
+     "text": "send scattered light",
+     "at": [
+      3.5,
+      2.65
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c8",
+     "text": "Sun emits white",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c9",
+     "text": "Blue photons hit",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c10",
+     "text": "Blue light",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Eyes detect",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c3",
+     "to": "c2",
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c4",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c8",
+     "to": "c9",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c9",
+     "to": "c10",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c10",
+     "to": "c11",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "Sunlight contains all colors; blue light is scattered more by air molecules.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Three sides make this work: Air molecules, Sunlight and Human eyes.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Sunlight reaches the atmosphere.",
+     "move": {
+      "n5": [
+       8.0,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "c2": "active",
+      "n5": "active"
+     },
+     "show": [
+      "n5"
+     ],
+     "link": [
+      [
+       "c3",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c3",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Short‑wavelength light is scattered in all directions.",
+     "move": {
+      "n6": [
+       5.55,
+       4.4
+      ]
+     },
+     "mark": {
+      "c3": "active",
+      "c2": "done",
+      "n6": "active",
+      "n5": "dim"
+     },
+     "show": [
+      "n6"
+     ],
+     "tint": [
+      [
+       "c3",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Eyes receive more blue light than other colors.",
+     "move": {
+      "n7": [
+       2.45,
+       4.4
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "done",
+      "c4": "active",
+      "n7": "active",
+      "n6": "dim"
+     },
+     "show": [
+      "n7"
+     ],
+     "link": [
+      [
+       "c2",
+       "c4"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c4",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Sun emits white light.",
+     "mark": {
+      "c8": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c8"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "n5",
+      "n6",
+      "n7"
+     ],
+     "unlink": [
+      [
+       "c3",
+       "c2"
+      ],
+      [
+       "c2",
+       "c4"
+      ]
+     ]
+    },
+    {
+     "say": "Then Blue photons hit tiny air particles.",
+     "mark": {
+      "c9": "active",
+      "c8": "done"
+     },
+     "show": [
+      "c9"
+     ],
+     "link": [
+      [
+       "c8",
+       "c9"
+      ]
+     ],
+     "tint": [
+      [
+       "c8",
+       "c9",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Blue light scatters widely.",
+     "mark": {
+      "c10": "active",
+      "c9": "done"
+     },
+     "show": [
+      "c10"
+     ],
+     "link": [
+      [
+       "c9",
+       "c10"
+      ]
+     ],
+     "tint": [
+      [
+       "c9",
+       "c10",
+       "active"
+      ],
+      [
+       "c8",
+       "c9",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Eyes detect scattered blue, sky appears blue.",
+     "mark": {
+      "c11": "done",
+      "c10": "done"
+     },
+     "show": [
+      "c11"
+     ],
+     "link": [
+      [
+       "c10",
+       "c11"
+      ]
+     ],
+     "tint": [
+      [
+       "c10",
+       "c11",
+       "active"
+      ],
+      [
+       "c9",
+       "c10",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Why the sky is blue"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

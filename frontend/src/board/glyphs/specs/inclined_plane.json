@@ -1,0 +1,27 @@
+{
+  "name": "inclined_plane",
+  "width": 400,
+  "height": 260,
+  "aliases": ["ramp", "slope forces", "block on a slope", "forces on an incline"],
+  "defaults": ["inclined_plane", "block", "weight", "normal_force", "friction", "angle", "height", "base"],
+  "anchors": {
+    "inclined_plane": [250, 120],
+    "block": [182, 130],
+    "weight": [182, 170],
+    "normal_force": [170, 105],
+    "friction": [205, 118],
+    "angle": [96, 205],
+    "height": [340, 140],
+    "base": [190, 220]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[40, 220], [340, 220], [340, 70]], "role": "structure", "fill": true, "w": 2.2},
+    {"op": "line", "from": [20, 220], "to": [380, 220], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [340, 70], "to": [340, 220], "role": "muted", "w": 1.5, "dash": true},
+    {"op": "arc", "at": [40, 220], "r": 60, "deg": [63, 90], "role": "highlight", "w": 2},
+    {"op": "poly", "points": [[163, 158], [217, 132], [202, 102], [148, 128]], "role": "muted", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [182, 130], "to": [182, 196], "role": "heat", "w": 2.1},
+    {"op": "arrow", "from": [182, 130], "to": [160, 86], "role": "plant", "w": 2.1},
+    {"op": "arrow", "from": [182, 130], "to": [227, 108], "role": "process", "w": 2.1}
+  ]
+}

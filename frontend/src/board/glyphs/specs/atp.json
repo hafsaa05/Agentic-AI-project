@@ -1,0 +1,35 @@
+{
+  "name": "atp",
+  "width": 420,
+  "height": 200,
+  "aliases": ["adenosine triphosphate", "atp molecule", "energy currency of the cell"],
+  "defaults": ["adenine", "glycosidic_bond", "ribose", "hydroxyl", "alpha_phosphate", "high_energy_bond", "beta_phosphate", "gamma_phosphate"],
+  "anchors": {
+    "adenine": [76, 96],
+    "glycosidic_bond": [178, 93],
+    "ribose": [232, 96],
+    "hydroxyl": [232, 148],
+    "alpha_phosphate": [300, 96],
+    "beta_phosphate": [352, 96],
+    "gamma_phosphate": [404, 96],
+    "high_energy_bond": [326, 96]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[76, 62], [105.4, 79], [105.4, 113], [76, 130], [46.6, 113], [46.6, 79]], "role": "abstract", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[105.4, 79], [105.4, 113], [136, 124], [154, 96], [136, 68]], "role": "abstract", "fill": true, "w": 2.2},
+    {"op": "dot", "at": [76, 62], "r": 4.5, "role": "water"},
+    {"op": "dot", "at": [46.6, 113], "r": 4.5, "role": "water"},
+    {"op": "dot", "at": [136, 68], "r": 4.5, "role": "water"},
+    {"op": "dot", "at": [136, 124], "r": 4.5, "role": "water"},
+    {"op": "line", "from": [154, 96], "to": [201.6, 90], "role": "ink", "w": 2.2},
+    {"op": "poly", "points": [[232, 64], [262.4, 86.1], [250.8, 121.9], [213.2, 121.9], [201.6, 86.1]], "role": "plant", "fill": true, "w": 2.2},
+    {"op": "line", "from": [232, 122], "to": [232, 136], "role": "ink", "w": 2},
+    {"op": "circle", "at": [232, 148], "r": 12, "role": "heat", "fill": true, "w": 1.9},
+    {"op": "line", "from": [262.4, 90], "to": [284, 94], "role": "ink", "w": 2.2},
+    {"op": "circle", "at": [300, 96], "r": 16, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "zigzag", "from": 318, "to": 334, "y": 96, "amp": 5, "teeth": 2, "role": "heat", "w": 2.4},
+    {"op": "circle", "at": [352, 96], "r": 16, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "zigzag", "from": 370, "to": 386, "y": 96, "amp": 5, "teeth": 2, "role": "heat", "w": 2.4},
+    {"op": "circle", "at": [404, 96], "r": 16, "role": "energy", "fill": true, "w": 2.2}
+  ]
+}

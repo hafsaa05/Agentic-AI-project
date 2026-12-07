@@ -1,0 +1,30 @@
+{
+  "name": "chromatography",
+  "width": 300,
+  "height": 300,
+  "aliases": ["paper chromatography", "separating mixtures", "chromatogram"],
+  "defaults": ["chromatography_paper", "baseline", "solvent", "solvent_front", "spot", "beaker", "rod"],
+  "anchors": {
+    "chromatography_paper": [150, 90],
+    "baseline": [150, 236],
+    "solvent": [100, 250],
+    "solvent_front": [150, 120],
+    "spot": [150, 170],
+    "beaker": [60, 130],
+    "rod": [150, 58],
+    "rf_value": [168, 180]
+  },
+  "shapes": [
+    {"op": "rect", "at": [50, 110], "size": [200, 162], "rx": 6, "role": "muted", "w": 2.2},
+    {"op": "rect", "at": [56, 232], "size": [188, 36], "rx": 4, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [130, 68], "size": [40, 196], "rx": 3, "role": "structure", "fill": true, "w": 1.9},
+    {"op": "line", "from": [110, 58], "to": [190, 58], "role": "structure", "w": 3},
+    {"op": "line", "from": [150, 58], "to": [150, 70], "role": "structure", "w": 2},
+    {"op": "line", "from": [132, 236], "to": [168, 236], "role": "ink", "w": 1.6, "dash": true},
+    {"op": "line", "from": [132, 120], "to": [168, 120], "role": "muted", "w": 1.6, "dash": true},
+    {"op": "dot", "at": [150, 236], "r": 7, "role": "ink"},
+    {"op": "dot", "at": [150, 206], "r": 8, "role": "heat"},
+    {"op": "dot", "at": [150, 170], "r": 8, "role": "plant"},
+    {"op": "dot", "at": [150, 140], "r": 8, "role": "abstract"}
+  ]
+}

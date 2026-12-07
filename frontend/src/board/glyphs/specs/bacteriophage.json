@@ -1,0 +1,31 @@
+{
+  "name": "bacteriophage",
+  "width": 280,
+  "height": 360,
+  "aliases": ["phage", "t4 phage", "bacteriophage t4", "virus that infects bacteria"],
+  "defaults": ["head", "dna", "collar", "sheath", "tail_core", "base_plate", "spike", "tail_fibre"],
+  "anchors": {
+    "head": [140, 60],
+    "dna": [150, 96],
+    "collar": [140, 140],
+    "sheath": [140, 184],
+    "tail_core": [140, 235],
+    "base_plate": [140, 255],
+    "spike": [107, 270],
+    "tail_fibre": [72, 300]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[140, 22], [188.5, 50], [188.5, 106], [140, 134], [91.5, 106], [91.5, 50]], "role": "process", "fill": true, "w": 2.4},
+    {"op": "curve", "points": [[112, 60], [168, 72], [112, 88], [168, 100], [120, 112]], "role": "abstract", "w": 2},
+    {"op": "rect", "at": [124, 132], "size": [32, 14], "rx": 3, "role": "structure", "fill": true, "w": 2},
+    {"op": "rect", "at": [126, 144], "size": [28, 78], "rx": 2, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "rect", "at": [134, 220], "size": [12, 30], "rx": 2, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [100, 246], "size": [80, 16], "rx": 4, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "line", "from": [110, 262], "to": [104, 280], "role": "muted", "w": 2},
+    {"op": "line", "from": [170, 262], "to": [176, 280], "role": "muted", "w": 2},
+    {"op": "curve", "points": [[104, 262], [76, 296], [40, 318], [28, 344]], "role": "ink", "w": 2.2},
+    {"op": "curve", "points": [[118, 262], [110, 300], [86, 330], [76, 344]], "role": "ink", "w": 2.2},
+    {"op": "curve", "points": [[162, 262], [170, 300], [194, 330], [204, 344]], "role": "ink", "w": 2.2},
+    {"op": "curve", "points": [[176, 262], [204, 296], [240, 318], [252, 344]], "role": "ink", "w": 2.2}
+  ]
+}

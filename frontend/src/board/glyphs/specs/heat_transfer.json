@@ -1,0 +1,36 @@
+{
+  "name": "heat_transfer",
+  "width": 460,
+  "height": 240,
+  "aliases": ["conduction convection radiation", "ways heat travels", "thermal energy transfer"],
+  "defaults": ["conduction", "metal_rod", "flame", "convection", "water_current", "radiation", "heater", "absorbing_surface"],
+  "anchors": {
+    "conduction": [95, 100],
+    "metal_rod": [95, 123],
+    "flame": [66, 156],
+    "convection": [235, 140],
+    "water_current": [206, 140],
+    "radiation": [362, 130],
+    "heater": [400, 84],
+    "absorbing_surface": [346, 188]
+  },
+  "shapes": [
+    {"op": "rect", "at": [40, 110], "size": [110, 26], "rx": 4, "role": "structure", "fill": true, "w": 2},
+    {"op": "arrow", "from": [60, 100], "to": [136, 100], "role": "heat", "w": 1.8},
+    {"op": "zigzag", "from": 46, "to": 86, "y": 156, "amp": 8, "teeth": 3, "role": "heat", "w": 2.2},
+    {"op": "dot", "at": [60, 123], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [86, 123], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [112, 123], "r": 5, "role": "energy"},
+    {"op": "dot", "at": [136, 123], "r": 5, "role": "energy"},
+    {"op": "rect", "at": [180, 80], "size": [110, 110], "rx": 6, "role": "muted", "w": 2.2},
+    {"op": "rect", "at": [186, 96], "size": [98, 90], "rx": 4, "role": "water", "fill": true, "w": 1.6},
+    {"op": "arrow", "from": [206, 170], "to": [206, 110], "role": "heat", "w": 1.8},
+    {"op": "arrow", "from": [206, 110], "to": [264, 110], "role": "heat", "w": 1.8},
+    {"op": "arrow", "from": [264, 118], "to": [264, 172], "role": "water", "w": 1.8},
+    {"op": "zigzag", "from": 206, "to": 264, "y": 206, "amp": 8, "teeth": 3, "role": "heat", "w": 2.2},
+    {"op": "circle", "at": [400, 84], "r": 28, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "zigzag", "from": 336, "to": 388, "y": 130, "amp": 6, "teeth": 4, "role": "energy", "w": 2},
+    {"op": "zigzag", "from": 336, "to": 388, "y": 152, "amp": 6, "teeth": 4, "role": "energy", "w": 2},
+    {"op": "rect", "at": [318, 166], "size": [56, 44], "rx": 4, "role": "structure", "fill": true, "w": 2}
+  ]
+}

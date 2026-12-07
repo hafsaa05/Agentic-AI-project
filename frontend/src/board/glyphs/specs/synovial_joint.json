@@ -1,0 +1,28 @@
+{
+  "name": "synovial_joint",
+  "width": 240,
+  "height": 300,
+  "aliases": ["knee joint", "hinge joint", "movable joint", "joint structure"],
+  "defaults": ["femur", "condyle", "articular_cartilage", "synovial_fluid", "ligament", "joint_capsule", "tibia"],
+  "anchors": {
+    "femur": [120, 60],
+    "condyle": [120, 128],
+    "articular_cartilage": [120, 150],
+    "synovial_cavity": [120, 163],
+    "synovial_fluid": [96, 163],
+    "ligament": [60, 150],
+    "joint_capsule": [180, 150],
+    "tibia": [120, 240]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[120, 44], [120, 118]], "width": 46, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "tube", "points": [[120, 200], [120, 258]], "width": 44, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [120, 128], "r": [16, 44, 24, 44], "role": "structure", "fill": true, "w": 2.1},
+    {"op": "lobe", "at": [120, 190], "r": [20, 44, 18, 44], "role": "structure", "fill": true, "w": 2.1},
+    {"op": "lobe", "at": [120, 150], "r": [6, 42, 6, 42], "role": "water", "fill": true, "w": 1.8},
+    {"op": "lobe", "at": [120, 176], "r": [6, 42, 6, 42], "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [78, 156], "size": [84, 14], "rx": 6, "role": "water", "fill": true, "w": 1.7},
+    {"op": "curve", "points": [[70, 110], [58, 150], [64, 196], [76, 220]], "role": "biology", "w": 3},
+    {"op": "curve", "points": [[170, 110], [182, 150], [176, 196], [164, 220]], "role": "biology", "w": 3}
+  ]
+}

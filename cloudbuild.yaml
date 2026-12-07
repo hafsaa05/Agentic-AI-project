@@ -1,0 +1,92 @@
+# Cloud Build -> Artifact Registry -> Cloud Run.
+#
+# Every flag on the deploy step below is chosen to keep this inside the Cloud
+# Run always-free tier (180k vCPU-seconds, 360k GiB-seconds, 2M requests,
+# 1 GiB North America egress per month). See deploy/cloudrun/README.md for the
+# arithmetic and for what happens when a limit is crossed.
+#
+# Do NOT add --no-cpu-throttling or --cpu-boost. Both bill CPU outside request
+# handling, which turns a scale-to-zero service into an always-billed one.
+
+substitutions:
+  _REGION: us-central1
+  _SERVICE: chalkmind
+  _REPO: chalkmind
+  # Same-origin by default: this container serves frontend/dist itself, so the
+  # browser talks to its own origin and needs no VITE_API_BASE_URL. Add the
+  # Vercel origin here only if you keep serving the frontend from Vercel too.
+  _CORS_ORIGINS: 'https://sirjee.vercel.app'
+  _RECAPTCHA_ENABLED: 'false'
+
+steps:
+  # Build container image
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}'
+      - '.'
+
+  # Push to Artifact Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}']
+
+  # Deploy to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - '${_SERVICE}'
+      - '--image'
+      - '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}'
+      - '--region'
+      - '${_REGION}'
+      - '--platform'
+      - 'managed'
+      - '--allow-unauthenticated'
+
+      # --- free-tier guardrails ---------------------------------------------
+      # Scale to zero. An idle service must cost nothing overnight.
+      - '--min-instances'
+      - '0'
+      # Blast radius cap. Default is 100; a scraper or a bad retry loop against
+      # 100 instances is how a student project produces a four-figure bill.
+      # Two instances at concurrency 20 is 40 simultaneous learners — past that
+      # requests queue, which is the correct failure mode here.
+      - '--max-instances'
+      - '2'
+      - '--concurrency'
+      - '20'
+      - '--cpu'
+      - '1'
+      - '--memory'
+      - '1Gi'
+      # ----------------------------------------------------------------------
+
+      # /ws/voice holds a socket open for a whole narration session and
+      # /api/generate-lesson runs ~2 minutes, so neither fits a short timeout.
+      - '--timeout'
+      - '3600'
+      # Pins a WebSocket to the instance that accepted it.
+      - '--session-affinity'
+
+      - '--set-env-vars'
+      - 'CORS_ORIGINS=${_CORS_ORIGINS},LOG_FILE=,RECAPTCHA_ENABLED=${_RECAPTCHA_ENABLED},GLYPH_SYNTH_ENABLED=false,A2A_ENABLED=false'
+
+      # A2A_ENABLED=false: this image runs only the web app, not the three A2A
+      # agent servers, so every hop runs in-process without a failed connect.
+      # GLYPH_SYNTH_ENABLED stays false: backend/glyph_queue.py drives Playwright
+      # and a headless Chromium, neither of which is in the runtime stage of the
+      # Dockerfile. Its own docstring documents idling as the container default.
+
+      - '--set-secrets'
+      - 'GOOGLE_API_KEY=GOOGLE_API_KEY:latest,GOOGLE_API_KEY_2=GOOGLE_API_KEY_2:latest,GOOGLE_API_KEY_3=GOOGLE_API_KEY_3:latest,MONGODB_URI=MONGODB_URI:latest,JWT_SECRET=JWT_SECRET:latest,ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,GROQ_API_KEY=GROQ_API_KEY:latest,ADMIN_PASSWORD=ADMIN_PASSWORD:latest,RECAPTCHA_SECRET_KEY=RECAPTCHA_SECRET_KEY:latest,LANGFUSE_SECRET_KEY=LANGFUSE_SECRET_KEY:latest,LANGFUSE_PUBLIC_KEY=LANGFUSE_PUBLIC_KEY:latest'
+
+images:
+  - '${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/${_SERVICE}'
+
+options:
+  # No machineType: the default pool is the one covered by Cloud Build's 2,500
+  # free build-minutes per month. E2_HIGHCPU_* pools are billed on top of that.
+  logging: CLOUD_LOGGING_ONLY

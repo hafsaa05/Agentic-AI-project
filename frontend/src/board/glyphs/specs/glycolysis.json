@@ -1,0 +1,42 @@
+{
+  "name": "glycolysis",
+  "width": 480,
+  "height": 240,
+  "aliases": ["emp pathway", "glucose breakdown", "glycolytic pathway", "embden meyerhof pathway"],
+  "defaults": ["glucose", "atp_invested", "glucose_6_phosphate", "fructose_bisphosphate", "g3p", "nadh", "atp_produced", "pyruvate"],
+  "anchors": {
+    "glucose": [44, 120],
+    "atp_invested": [104, 44],
+    "glucose_6_phosphate": [146, 120],
+    "fructose_bisphosphate": [244, 120],
+    "nadh": [330, 24],
+    "g3p": [338, 78],
+    "atp_produced": [400, 36],
+    "pyruvate": [432, 78]
+  },
+  "shapes": [
+    {"op": "circle", "at": [44, 120], "r": 30, "role": "plant", "fill": true, "w": 2.4},
+    {"op": "arrow", "from": [74, 120], "to": [114, 120], "role": "process", "w": 2.2},
+    {"op": "circle", "at": [146, 120], "r": 28, "role": "plant", "fill": true, "w": 2.4},
+    {"op": "arrow", "from": [174, 120], "to": [212, 120], "role": "process", "w": 2.2},
+    {"op": "circle", "at": [244, 120], "r": 28, "role": "plant", "fill": true, "w": 2.4},
+    {"op": "arrow", "from": [272, 112], "to": [308, 88], "role": "process", "w": 2},
+    {"op": "arrow", "from": [272, 128], "to": [308, 152], "role": "process", "w": 2},
+    {"op": "circle", "at": [338, 78], "r": 24, "role": "energy", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [338, 162], "r": 24, "role": "energy", "fill": true, "w": 2.4},
+    {"op": "arrow", "from": [362, 78], "to": [400, 78], "role": "process", "w": 2.2},
+    {"op": "arrow", "from": [362, 162], "to": [400, 162], "role": "process", "w": 2.2},
+    {"op": "circle", "at": [432, 78], "r": 26, "role": "heat", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [432, 162], "r": 26, "role": "heat", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [104, 44], "r": 16, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [104, 60], "to": [110, 100], "role": "heat", "w": 1.8},
+    {"op": "circle", "at": [204, 44], "r": 16, "role": "heat", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [204, 60], "to": [214, 100], "role": "heat", "w": 1.8},
+    {"op": "circle", "at": [330, 24], "r": 16, "role": "process", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [338, 54], "to": [334, 42], "role": "process", "w": 1.8},
+    {"op": "circle", "at": [400, 36], "r": 16, "role": "energy", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [382, 66], "to": [396, 52], "role": "energy", "w": 1.8},
+    {"op": "circle", "at": [400, 204], "r": 16, "role": "energy", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [382, 174], "to": [396, 188], "role": "energy", "w": 1.8}
+  ]
+}

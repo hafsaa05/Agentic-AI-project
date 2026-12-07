@@ -1,0 +1,39 @@
+{
+  "name": "carbon_cycle",
+  "width": 400,
+  "height": 280,
+  "aliases": ["the carbon cycle", "carbon flow", "carbon in nature"],
+  "defaults": ["atmosphere", "photosynthesis", "respiration", "combustion", "plant", "animal", "fossil_fuels", "soil"],
+  "anchors": {
+    "atmosphere": [200, 44],
+    "carbon_dioxide": [200, 62],
+    "photosynthesis": [183, 94],
+    "respiration": [100, 124],
+    "combustion": [340, 92],
+    "plant": [189, 144],
+    "animal": [96, 196],
+    "factory": [324, 196],
+    "fossil_fuels": [280, 244],
+    "soil": [90, 244]
+  },
+  "shapes": [
+    {"op": "rect", "at": [40, 30], "size": [320, 50], "rx": 14, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [24, 224], "size": [352, 40], "rx": 6, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [280, 244], "r": [38, 12], "role": "ink", "fill": true, "w": 1.7},
+    {"op": "rect", "at": [182, 168], "size": [14, 58], "rx": 3, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "lobe", "at": [189, 144], "r": [40, 44, 40, 44], "role": "plant", "fill": true, "w": 2.1},
+    {"op": "rect", "at": [292, 168], "size": [64, 58], "rx": 4, "role": "muted", "fill": true, "w": 1.9},
+    {"op": "rect", "at": [300, 140], "size": [16, 30], "rx": 2, "role": "muted", "fill": true, "w": 1.7},
+    {"op": "circle", "at": [308, 124], "r": 10, "role": "muted", "fill": true, "w": 1.5},
+    {"op": "circle", "at": [320, 110], "r": 12, "role": "muted", "fill": true, "w": 1.5},
+    {"op": "circle", "at": [334, 96], "r": 13, "role": "muted", "fill": true, "w": 1.5},
+    {"op": "lobe", "at": [96, 196], "r": [18, 30, 20, 30], "role": "biology", "fill": true, "w": 2},
+    {"op": "circle", "at": [62, 190], "r": 13, "role": "biology", "fill": true, "w": 1.8},
+    {"op": "line", "from": [82, 214], "to": [82, 228], "role": "biology", "w": 2},
+    {"op": "line", "from": [110, 214], "to": [110, 228], "role": "biology", "w": 2},
+    {"op": "arrow", "from": [180, 84], "to": [186, 104], "role": "plant", "w": 2},
+    {"op": "arrow", "from": [104, 160], "to": [96, 88], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [336, 96], "to": [344, 84], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [258, 236], "to": [312, 214], "role": "muted", "w": 1.8}
+  ]
+}

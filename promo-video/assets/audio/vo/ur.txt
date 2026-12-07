@@ -1,0 +1,7 @@
+file 'trim/u01.wav'
+file 'gap.wav'
+file 'trim/u02.wav'
+file 'gap.wav'
+file 'trim/u03.wav'
+file 'gap.wav'
+file 'trim/u04.wav'

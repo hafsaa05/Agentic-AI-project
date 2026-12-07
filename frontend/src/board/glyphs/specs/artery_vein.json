@@ -1,0 +1,27 @@
+{
+  "name": "artery_vein",
+  "width": 340,
+  "height": 200,
+  "aliases": ["artery", "vein", "blood vessel", "artery and vein"],
+  "defaults": ["artery", "tunica_externa", "tunica_media", "lumen", "vein", "vein_lumen"],
+  "anchors": {
+    "artery": [40, 100],
+    "tunica_externa": [96, 44],
+    "tunica_media": [96, 62],
+    "lumen": [96, 100],
+    "vein": [198, 100],
+    "endothelium": [252, 62],
+    "vein_lumen": [252, 100],
+    "valve": [238, 96]
+  },
+  "shapes": [
+    {"op": "circle", "at": [96, 100], "r": 62, "role": "heat", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [96, 100], "r": 46, "role": "structure", "fill": true, "w": 2},
+    {"op": "circle", "at": [96, 100], "r": 22, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [252, 100], "r": 58, "role": "water", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [252, 100], "r": 48, "role": "structure", "fill": true, "w": 2},
+    {"op": "circle", "at": [252, 100], "r": 40, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "poly", "points": [[234, 82], [252, 96], [234, 110]], "role": "plant", "fill": true, "w": 1.6},
+    {"op": "poly", "points": [[270, 82], [252, 96], [270, 110]], "role": "plant", "fill": true, "w": 1.6}
+  ]
+}

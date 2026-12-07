@@ -1,0 +1,33 @@
+{
+  "name": "angle_types",
+  "width": 520,
+  "height": 190,
+  "aliases": ["types of angles", "acute obtuse right", "naming angles", "angle classification"],
+  "defaults": ["acute_angle", "right_angle", "obtuse_angle", "straight_angle", "vertex", "arm", "ray"],
+  "anchors": {
+    "acute_angle": [66, 140],
+    "right_angle": [177, 143],
+    "obtuse_angle": [281, 126],
+    "straight_angle": [430, 128],
+    "vertex": [40, 150],
+    "arm": [78, 111],
+    "ray": [96, 150]
+  },
+  "shapes": [
+    {"op": "line", "from": [40, 150], "to": [140, 150], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [40, 150], "to": [116, 72], "role": "ink", "w": 2.2},
+    {"op": "arc", "at": [40, 150], "r": 30, "deg": [45, 90], "role": "highlight", "w": 2},
+    {"op": "line", "from": [170, 150], "to": [262, 150], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [170, 66], "role": "ink", "w": 2.2},
+    {"op": "poly", "points": [[170, 136], [184, 136], [184, 150], [170, 150]], "role": "highlight", "fill": true, "w": 1.8},
+    {"op": "line", "from": [300, 150], "to": [392, 150], "role": "ink", "w": 2.2},
+    {"op": "line", "from": [300, 150], "to": [252, 84], "role": "ink", "w": 2.2},
+    {"op": "arc", "at": [300, 150], "r": 34, "deg": [90, 324], "role": "highlight", "w": 2},
+    {"op": "line", "from": [360, 150], "to": [500, 150], "role": "ink", "w": 2.2},
+    {"op": "arc", "at": [430, 150], "r": 28, "deg": [270, 450], "role": "highlight", "w": 2},
+    {"op": "dot", "at": [40, 150], "r": 4, "role": "ink"},
+    {"op": "dot", "at": [170, 150], "r": 4, "role": "ink"},
+    {"op": "dot", "at": [300, 150], "r": 4, "role": "ink"},
+    {"op": "dot", "at": [430, 150], "r": 4, "role": "ink"}
+  ]
+}

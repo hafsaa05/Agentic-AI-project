@@ -1,0 +1,242 @@
+{
+ "id": "fraction_multiplication-20261114-190317-2",
+ "topic": "how to add and multiply fractions",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:03:17",
+ "caption": "Work out 2/3 × 3/5",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 426.0,
+  "height": 176.0,
+  "caption": "Work out 2/3 × 3/5",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_fraction_multiplication",
+   "cols": 7,
+   "rows": 2,
+   "items": [
+    {
+     "id": "t1",
+     "text": "2",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "r2",
+     "text": "———",
+     "at": [
+      0.0,
+      0.5
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "d3",
+     "text": "3",
+     "at": [
+      0.0,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "s4",
+     "text": "×",
+     "at": [
+      1.0,
+      0.5
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "t5",
+     "text": "3",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "r6",
+     "text": "———",
+     "at": [
+      2.0,
+      0.5
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "d7",
+     "text": "5",
+     "at": [
+      2.0,
+      1.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "s8",
+     "text": "=",
+     "at": [
+      3.0,
+      0.5
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t9",
+     "text": "6",
+     "at": [
+      4.0,
+      0.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r10",
+     "text": "———",
+     "at": [
+      4.0,
+      0.5
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "d11",
+     "text": "15",
+     "at": [
+      4.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "s12",
+     "text": "=",
+     "at": [
+      5.0,
+      0.5
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t13",
+     "text": "2",
+     "at": [
+      6.0,
+      0.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "r14",
+     "text": "———",
+     "at": [
+      6.0,
+      0.5
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "d15",
+     "text": "5",
+     "at": [
+      6.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Multiply the tops: 2 × 3 = 6. Multiply the bottoms: 3 × 5 = 15.",
+     "mark": {
+      "t1": "compare",
+      "t5": "compare",
+      "d3": "compare",
+      "d7": "compare",
+      "t9": "active",
+      "d11": "active"
+     },
+     "show": [
+      "s8",
+      "t9",
+      "r10",
+      "d11"
+     ]
+    },
+    {
+     "say": "Divide top and bottom by their HCF, 3: 6/15 = 2/5.",
+     "mark": {
+      "t1": "plain",
+      "t5": "plain",
+      "d3": "plain",
+      "d7": "plain",
+      "t9": "plain",
+      "d11": "plain",
+      "t13": "active",
+      "d15": "active"
+     },
+     "show": [
+      "s12",
+      "t13",
+      "r14",
+      "d15"
+     ]
+    },
+    {
+     "say": "Answer: 2/3 × 3/5 = 6/15 = 2/5.",
+     "mark": {
+      "t13": "done",
+      "d15": "done"
+     }
+    }
+   ],
+   "caption": "Work out 2/3 × 3/5"
+  },
+  "glyph_wanted": "multiplying_fractions",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

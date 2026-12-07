@@ -1,0 +1,40 @@
+{
+  "name": "krebs_cycle",
+  "width": 400,
+  "height": 340,
+  "aliases": ["citric acid cycle", "tca cycle", "tricarboxylic acid cycle", "krebs"],
+  "defaults": ["acetyl_coa", "citrate", "carbon_dioxide", "alpha_ketoglutarate", "atp", "succinate", "fadh2", "oxaloacetate", "nadh"],
+  "anchors": {
+    "acetyl_coa": [200, 24],
+    "citrate": [200, 90],
+    "carbon_dioxide": [352, 118],
+    "alpha_ketoglutarate": [298, 207],
+    "atp": [330, 268],
+    "succinate": [183, 288],
+    "fadh2": [72, 268],
+    "oxaloacetate": [102, 173],
+    "nadh": [60, 90]
+  },
+  "shapes": [
+    {"op": "circle", "at": [200, 190], "r": 100, "role": "process", "w": 2.2},
+    {"op": "arrow", "from": [272, 124], "to": [288, 148], "role": "process", "w": 2},
+    {"op": "arrow", "from": [248, 272], "to": [222, 286], "role": "process", "w": 2},
+    {"op": "arrow", "from": [122, 232], "to": [108, 206], "role": "process", "w": 2},
+    {"op": "circle", "at": [200, 24], "r": 22, "role": "structure", "fill": true, "w": 2.3},
+    {"op": "arrow", "from": [200, 46], "to": [200, 64], "role": "structure", "w": 2},
+    {"op": "lobe", "at": [200, 90], "r": [24, 36, 24, 36], "role": "plant", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [298, 207], "r": [22, 32, 22, 32], "role": "energy", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [183, 288], "r": [22, 32, 22, 32], "role": "water", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [102, 173], "r": [22, 32, 22, 32], "role": "heat", "fill": true, "w": 2.3},
+    {"op": "arrow", "from": [300, 140], "to": [336, 124], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [352, 118], "r": 16, "role": "muted", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [250, 280], "to": [284, 300], "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [300, 306], "r": 16, "role": "muted", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [110, 140], "to": [80, 110], "role": "plant", "w": 1.8},
+    {"op": "circle", "at": [60, 90], "r": 16, "role": "plant", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [128, 246], "to": [92, 262], "role": "plant", "w": 1.8},
+    {"op": "circle", "at": [72, 268], "r": 16, "role": "plant", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [268, 262], "to": [310, 266], "role": "energy", "w": 1.8},
+    {"op": "circle", "at": [330, 268], "r": 16, "role": "energy", "fill": true, "w": 2.1}
+  ]
+}

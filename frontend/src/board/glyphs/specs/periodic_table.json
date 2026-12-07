@@ -1,0 +1,28 @@
+{
+  "name": "periodic_table",
+  "width": 560,
+  "height": 300,
+  "aliases": ["periodic table blocks", "table of elements", "periodic table layout"],
+  "defaults": ["hydrogen", "s_block", "alkali_metals", "d_block", "transition_metals", "p_block", "noble_gases", "lanthanides"],
+  "anchors": {
+    "hydrogen": [45, 44],
+    "s_block": [75, 160],
+    "alkali_metals": [45, 160],
+    "d_block": [270, 220],
+    "transition_metals": [270, 140],
+    "period": [200, 140],
+    "p_block": [440, 160],
+    "noble_gases": [515, 160],
+    "lanthanides": [270, 281]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 30], "size": [30, 28], "rx": 3, "role": "energy", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [30, 60], "size": [60, 200], "rx": 4, "role": "heat", "fill": true, "w": 2},
+    {"op": "rect", "at": [30, 60], "size": [30, 200], "rx": 4, "role": "highlight", "fill": true, "w": 2},
+    {"op": "rect", "at": [150, 120], "size": [240, 140], "rx": 4, "role": "process", "fill": true, "w": 2},
+    {"op": "rect", "at": [390, 60], "size": [140, 200], "rx": 4, "role": "water", "fill": true, "w": 2},
+    {"op": "rect", "at": [500, 60], "size": [30, 200], "rx": 4, "role": "abstract", "fill": true, "w": 2},
+    {"op": "rect", "at": [150, 268], "size": [240, 26], "rx": 4, "role": "abstract", "fill": true, "w": 1.8},
+    {"op": "line", "from": [420, 60], "to": [500, 260], "role": "ink", "w": 1.8, "dash": true}
+  ]
+}

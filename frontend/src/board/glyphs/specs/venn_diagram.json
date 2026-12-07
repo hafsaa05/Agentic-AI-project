@@ -1,0 +1,26 @@
+{
+  "name": "venn_diagram",
+  "width": 400,
+  "height": 260,
+  "aliases": ["venn diagrams", "set diagram", "intersection and union", "sets"],
+  "defaults": ["universal_set", "set_a", "set_b", "intersection", "union", "element", "complement"],
+  "anchors": {
+    "universal_set": [40, 34],
+    "set_a": [110, 130],
+    "set_b": [290, 130],
+    "intersection": [200, 130],
+    "union": [200, 66],
+    "overlap": [200, 168],
+    "element": [110, 108],
+    "complement": [340, 60]
+  },
+  "shapes": [
+    {"op": "rect", "at": [20, 20], "size": [360, 220], "rx": 8, "role": "muted", "w": 2.2},
+    {"op": "circle", "at": [160, 130], "r": 82, "role": "water", "fill": true, "w": 2.3},
+    {"op": "circle", "at": [240, 130], "r": 82, "role": "plant", "fill": true, "w": 2.3},
+    {"op": "dot", "at": [110, 108], "r": 5, "role": "ink"},
+    {"op": "dot", "at": [290, 108], "r": 5, "role": "ink"},
+    {"op": "dot", "at": [200, 130], "r": 5, "role": "ink"},
+    {"op": "dot", "at": [340, 60], "r": 5, "role": "ink"}
+  ]
+}

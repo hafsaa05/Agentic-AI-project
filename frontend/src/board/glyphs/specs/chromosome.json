@@ -1,0 +1,26 @@
+{
+  "name": "chromosome",
+  "width": 260,
+  "height": 300,
+  "aliases": ["chromosomes", "chromatids", "chromosome structure", "karyotype unit"],
+  "defaults": ["chromatid", "sister_chromatid", "centromere", "short_arm", "long_arm", "gene", "telomere"],
+  "anchors": {
+    "chromatid": [100, 120],
+    "sister_chromatid": [161, 180],
+    "centromere": [130, 146],
+    "kinetochore": [130, 132],
+    "short_arm": [100, 86],
+    "long_arm": [100, 220],
+    "telomere": [106, 58],
+    "gene": [99, 185]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[106, 54], [92, 110], [106, 146], [92, 206], [106, 258]], "width": 26, "role": "abstract", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[154, 54], [168, 110], [154, 146], [168, 206], [154, 258]], "width": 26, "role": "abstract", "fill": true, "w": 2.1},
+    {"op": "ellipse", "at": [130, 146], "r": [34, 14], "role": "heat", "fill": true, "w": 2},
+    {"op": "dot", "at": [130, 132], "r": 6, "role": "process"},
+    {"op": "rect", "at": [86, 178], "size": [26, 14], "rx": 4, "role": "plant", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [148, 104], "size": [26, 14], "rx": 4, "role": "plant", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [148, 226], "size": [26, 14], "rx": 4, "role": "plant", "fill": true, "w": 1.6}
+  ]
+}

@@ -1,0 +1,508 @@
+{
+ "id": "concept-20261206-063902",
+ "topic": "how vaccines train the immune system",
+ "source": "lesson_auto",
+ "saved_at": "2026-12-06T06:39:02",
+ "caption": "Vaccine training of the immune system",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Vaccine training of the immune system",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Vaccine training of the immune",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "B cell",
+     "at": [
+      5.5,
+      1.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Antigen",
+     "at": [
+      9.1,
+      4.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Dendritic cell",
+     "at": [
+      7.7,
+      7.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c5",
+     "text": "Helper T cell",
+     "at": [
+      3.3,
+      7.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c6",
+     "text": "Plasma cell",
+     "at": [
+      1.9,
+      4.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n7",
+     "text": "capture",
+     "at": [
+      9.65,
+      4.65
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n8",
+     "text": "activation",
+     "at": [
+      4.55,
+      6.4
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n9",
+     "text": "differentiation",
+     "at": [
+      4.95,
+      1.1
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c10",
+     "text": "Entry",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Presentation",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c12",
+     "text": "Clonal selection",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c13",
+     "text": "Effector phase",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c3",
+     "to": "c4",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c5",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c6",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c10",
+     "to": "c11",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c11",
+     "to": "c12",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c12",
+     "to": "c13",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "Vaccines expose the body to harmless antigens so the adaptive immune system can learn and remember the pathogen.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: B cell, Antigen, Dendritic cell, Helper T cell and Plasma cell.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Dendritic cells engulf the vaccine antigen.",
+     "move": {
+      "n7": [
+       9.15,
+       5.7
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "c4": "active",
+      "n7": "active"
+     },
+     "show": [
+      "n7"
+     ],
+     "link": [
+      [
+       "c3",
+       "c4"
+      ]
+     ],
+     "tint": [
+      [
+       "c3",
+       "c4",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "B cells that recognize the antigen receive help and proliferate.",
+     "move": {
+      "n8": [
+       5.3,
+       4.45
+      ]
+     },
+     "mark": {
+      "c3": "plain",
+      "c4": "plain",
+      "c5": "done",
+      "c2": "active",
+      "n8": "active",
+      "n7": "dim"
+     },
+     "show": [
+      "n8"
+     ],
+     "link": [
+      [
+       "c5",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c5",
+       "c2",
+       "active"
+      ],
+      [
+       "c3",
+       "c4",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Activated B cells become plasma cells that secrete antibodies.",
+     "move": {
+      "n9": [
+       3.7,
+       1.95
+      ]
+     },
+     "mark": {
+      "c5": "plain",
+      "c2": "done",
+      "c6": "active",
+      "n9": "active",
+      "n8": "dim"
+     },
+     "show": [
+      "n9"
+     ],
+     "link": [
+      [
+       "c2",
+       "c6"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c6",
+       "active"
+      ],
+      [
+       "c3",
+       "c4",
+       "done"
+      ],
+      [
+       "c5",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Entry: vaccine delivers antigen into muscle tissue.",
+     "mark": {
+      "c10": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c10"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "n7",
+      "n8",
+      "n9"
+     ],
+     "unlink": [
+      [
+       "c3",
+       "c4"
+      ],
+      [
+       "c5",
+       "c2"
+      ],
+      [
+       "c2",
+       "c6"
+      ]
+     ]
+    },
+    {
+     "say": "Then Presentation: dendritic cells process and present antigen in lymph nodes.",
+     "mark": {
+      "c11": "active",
+      "c10": "done"
+     },
+     "show": [
+      "c11"
+     ],
+     "link": [
+      [
+       "c10",
+       "c11"
+      ]
+     ],
+     "tint": [
+      [
+       "c10",
+       "c11",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Clonal selection: specific T and B cells expand.",
+     "mark": {
+      "c12": "active",
+      "c11": "done"
+     },
+     "show": [
+      "c12"
+     ],
+     "link": [
+      [
+       "c11",
+       "c12"
+      ]
+     ],
+     "tint": [
+      [
+       "c11",
+       "c12",
+       "active"
+      ],
+      [
+       "c10",
+       "c11",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Effector phase: plasma cells produce antibodies and memory cells form.",
+     "mark": {
+      "c13": "done",
+      "c12": "done"
+     },
+     "show": [
+      "c13"
+     ],
+     "link": [
+      [
+       "c12",
+       "c13"
+      ]
+     ],
+     "tint": [
+      [
+       "c12",
+       "c13",
+       "active"
+      ],
+      [
+       "c11",
+       "c12",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Vaccine training of the immune system"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

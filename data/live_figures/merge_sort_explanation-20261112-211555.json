@@ -1,0 +1,601 @@
+{
+ "id": "merge_sort_explanation-20261112-211555",
+ "topic": "merge sort explanation",
+ "source": "studio",
+ "saved_at": "2026-11-12T21:15:55",
+ "caption": "Merge step: combining two sorted sub-arrays",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 560.0,
+  "height": 300.0,
+  "caption": "Merge step: combining two sorted sub-arrays",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Left Array",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "left_array_box"
+   },
+   {
+    "text": "Right Array",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "right_array_box"
+   },
+   {
+    "text": "Output Array",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "output_array_box"
+   },
+   {
+    "text": "Left Pointer",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "left_pointer"
+   },
+   {
+    "text": "Right Pointer",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "right_pointer"
+   },
+   {
+    "text": "Output Pointer",
+    "x": 280.0,
+    "y": 150.0,
+    "part": "output_pointer"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_merge_sort_explanation",
+   "width": 560,
+   "height": 300,
+   "anchors": {
+    "left_array_box": [
+     120.0,
+     80.0
+    ],
+    "right_array_box": [
+     380.0,
+     80.0
+    ],
+    "output_array_box": [
+     280.0,
+     220.0
+    ],
+    "left_pointer": [
+     70.0,
+     125.0
+    ],
+    "right_pointer": [
+     320.0,
+     125.0
+    ],
+    "output_pointer": [
+     140.0,
+     240
+    ],
+    "element_to_move": [
+     300,
+     130
+    ],
+    "comparison_highlight": [
+     250.0,
+     90.0
+    ]
+   },
+   "defaults": [
+    "left_array_box",
+    "right_array_box",
+    "output_array_box",
+    "left_pointer",
+    "right_pointer",
+    "output_pointer"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      10,
+      60
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "left_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      110,
+      60
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "left_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      210,
+      60
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "left_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      320,
+      60
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "right_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      420,
+      60
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "right_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      10,
+      200
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "output_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      110,
+      200
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "output_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      210,
+      200
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "output_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      310,
+      200
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "output_array_box"
+    },
+    {
+     "op": "rect",
+     "at": [
+      410,
+      200
+     ],
+     "size": [
+      100,
+      40
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": false,
+     "w": 1.5,
+     "part": "output_array_box"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       60,
+       110
+      ],
+      [
+       70,
+       130
+      ],
+      [
+       50,
+       130
+      ]
+     ],
+     "role": "highlight",
+     "fill": true,
+     "part": "left_pointer"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       370,
+       110
+      ],
+      [
+       380,
+       130
+      ],
+      [
+       360,
+       130
+      ]
+     ],
+     "role": "highlight",
+     "fill": true,
+     "part": "right_pointer"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       60,
+       250
+      ],
+      [
+       70,
+       270
+      ],
+      [
+       50,
+       270
+      ]
+     ],
+     "role": "highlight",
+     "fill": true,
+     "part": "output_pointer"
+    },
+    {
+     "op": "circle",
+     "at": [
+      60,
+      80
+     ],
+     "r": 15,
+     "role": "abstract",
+     "fill": true,
+     "part": "element_3"
+    },
+    {
+     "op": "circle",
+     "at": [
+      160,
+      80
+     ],
+     "r": 15,
+     "role": "abstract",
+     "fill": true,
+     "part": "element_7"
+    },
+    {
+     "op": "circle",
+     "at": [
+      260,
+      80
+     ],
+     "r": 15,
+     "role": "abstract",
+     "fill": true,
+     "part": "element_12"
+    },
+    {
+     "op": "circle",
+     "at": [
+      370,
+      80
+     ],
+     "r": 15,
+     "role": "abstract",
+     "fill": true,
+     "part": "element_2"
+    },
+    {
+     "op": "circle",
+     "at": [
+      470,
+      80
+     ],
+     "r": 15,
+     "role": "abstract",
+     "fill": true,
+     "part": "element_5"
+    },
+    {
+     "op": "rect",
+     "at": [
+      300,
+      70
+     ],
+     "size": [
+      140,
+      60
+     ],
+     "rx": 8,
+     "role": "process",
+     "fill": false,
+     "w": 2,
+     "part": "comparison_highlight"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "left_pointer",
+      "type": "slide",
+      "offset": 0.5,
+      "by": [
+       100.0,
+       0.0
+      ],
+      "states": [
+       "move_l3"
+      ]
+     },
+     {
+      "part": "right_pointer",
+      "type": "slide",
+      "offset": 0.5,
+      "by": [
+       100.0,
+       0.0
+      ],
+      "states": [
+       "move_r2"
+      ]
+     },
+     {
+      "part": "output_pointer",
+      "type": "slide",
+      "offset": 0.5,
+      "by": [
+       100.0,
+       0.0
+      ],
+      "states": [
+       "move_r2",
+       "move_l3"
+      ]
+     },
+     {
+      "part": "element_3",
+      "type": "travel",
+      "path": [
+       [
+        60.0,
+        80.0
+       ],
+       [
+        60.0,
+        150.0
+       ],
+       [
+        160.0,
+        150.0
+       ],
+       [
+        160.0,
+        220.0
+       ]
+      ],
+      "states": [
+       "move_l3"
+      ]
+     },
+     {
+      "part": "element_7",
+      "type": "travel",
+      "path": [
+       [
+        160.0,
+        80.0
+       ],
+       [
+        160.0,
+        150.0
+       ],
+       [
+        260.0,
+        150.0
+       ],
+       [
+        260.0,
+        220.0
+       ]
+      ]
+     },
+     {
+      "part": "element_12",
+      "type": "travel",
+      "path": [
+       [
+        260.0,
+        80.0
+       ],
+       [
+        260.0,
+        150.0
+       ],
+       [
+        660.0,
+        150.0
+       ],
+       [
+        660.0,
+        220.0
+       ]
+      ]
+     },
+     {
+      "part": "element_2",
+      "type": "travel",
+      "path": [
+       [
+        370.0,
+        80.0
+       ],
+       [
+        370.0,
+        150.0
+       ],
+       [
+        60.0,
+        150.0
+       ],
+       [
+        60.0,
+        220.0
+       ]
+      ],
+      "states": [
+       "move_r2"
+      ]
+     },
+     {
+      "part": "element_5",
+      "type": "travel",
+      "path": [
+       [
+        470.0,
+        80.0
+       ],
+       [
+        470.0,
+        150.0
+       ],
+       [
+        260.0,
+        150.0
+       ],
+       [
+        260.0,
+        220.0
+       ]
+      ]
+     },
+     {
+      "part": "comparison_highlight",
+      "type": "highlight",
+      "states": [
+       "compare"
+      ]
+     }
+    ],
+    "period": 8.0,
+    "states": [
+     {
+      "name": "initial"
+     },
+     {
+      "name": "compare"
+     },
+     {
+      "name": "move_r2"
+     },
+     {
+      "name": "move_l3"
+     }
+    ]
+   }
+  },
+  "glyph_wanted": "merge_sort_algorithm",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

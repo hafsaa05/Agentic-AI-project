@@ -1,0 +1,25 @@
+{
+  "name": "cone",
+  "width": 260,
+  "height": 260,
+  "aliases": ["circular cone", "volume of a cone", "right circular cone"],
+  "defaults": ["apex", "height", "radius", "slant_height", "base", "curved_surface", "right_angle"],
+  "anchors": {
+    "apex": [130, 46],
+    "height": [130, 120],
+    "radius": [170, 196],
+    "slant_height": [172, 124],
+    "base": [130, 214],
+    "curved_surface": [80, 140],
+    "right_angle": [136, 191]
+  },
+  "shapes": [
+    {"op": "ellipse", "at": [130, 196], "r": [80, 26], "role": "structure", "fill": true, "w": 2},
+    {"op": "line", "from": [130, 44], "to": [50, 196], "role": "ink", "w": 2.3},
+    {"op": "line", "from": [130, 44], "to": [210, 196], "role": "ink", "w": 2.3},
+    {"op": "line", "from": [130, 44], "to": [130, 196], "role": "muted", "w": 1.6, "dash": true},
+    {"op": "poly", "points": [[130, 184], [142, 184], [142, 196], [130, 196]], "role": "muted", "w": 1.4},
+    {"op": "arrow", "from": [130, 196], "to": [210, 196], "role": "highlight", "w": 2},
+    {"op": "dot", "at": [130, 44], "r": 4, "role": "ink"}
+  ]
+}

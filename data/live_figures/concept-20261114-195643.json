@@ -1,0 +1,495 @@
+{
+ "id": "concept-20261114-195643",
+ "topic": "causes of world war 1",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:56:43",
+ "caption": "Causes of World War 1",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Causes of World War 1",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Causes of World War 1",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "National leaders",
+     "at": [
+      2.7,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Military",
+     "at": [
+      8.3,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Imperial powers",
+     "at": [
+      8.3,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c5",
+     "text": "Public",
+     "at": [
+      2.7,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "build armies and navies",
+     "at": [
+      3.55,
+      1.2
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n7",
+     "text": "demand colonies",
+     "at": [
+      5.95,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n8",
+     "text": "nationalist fervor",
+     "at": [
+      1.4,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c9",
+     "text": "Militarism",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c10",
+     "text": "Alliances",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Imperialism",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c12",
+     "text": "Nationalism",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c2",
+     "to": "c3",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c4",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c5",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c9",
+     "to": "c10",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c10",
+     "to": "c11",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c11",
+     "to": "c12",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "A mix of long‑term tensions and a sudden spark pushed Europe into a global war.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: National leaders, Military, Imperial powers and Public.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Arms race fuels fear.",
+     "move": {
+      "n6": [
+       5.5,
+       1.2
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n6": "active"
+     },
+     "show": [
+      "n6"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Rivalries increase tension.",
+     "move": {
+      "n7": [
+       4.0,
+       4.45
+      ]
+     },
+     "mark": {
+      "c2": "active",
+      "c3": "plain",
+      "c4": "done",
+      "n7": "active",
+      "n6": "dim"
+     },
+     "show": [
+      "n7"
+     ],
+     "link": [
+      [
+       "c4",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c4",
+       "c2",
+       "active"
+      ],
+      [
+       "c2",
+       "c3",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Populace pushes for prestige.",
+     "move": {
+      "n8": [
+       1.4,
+       4.45
+      ]
+     },
+     "mark": {
+      "c4": "plain",
+      "c2": "active",
+      "c5": "done",
+      "n8": "active",
+      "n7": "dim"
+     },
+     "show": [
+      "n8"
+     ],
+     "link": [
+      [
+       "c5",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c5",
+       "c2",
+       "active"
+      ],
+      [
+       "c2",
+       "c3",
+       "done"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Militarism: nations stockpile weapons.",
+     "mark": {
+      "c9": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c9"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "n6",
+      "n7",
+      "n8"
+     ],
+     "unlink": [
+      [
+       "c2",
+       "c3"
+      ],
+      [
+       "c4",
+       "c2"
+      ],
+      [
+       "c5",
+       "c2"
+      ]
+     ]
+    },
+    {
+     "say": "Then Alliances: secret treaties bind countries.",
+     "mark": {
+      "c10": "active",
+      "c9": "done"
+     },
+     "show": [
+      "c10"
+     ],
+     "link": [
+      [
+       "c9",
+       "c10"
+      ]
+     ],
+     "tint": [
+      [
+       "c9",
+       "c10",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Imperialism: scramble for overseas empires.",
+     "mark": {
+      "c11": "active",
+      "c10": "done"
+     },
+     "show": [
+      "c11"
+     ],
+     "link": [
+      [
+       "c10",
+       "c11"
+      ]
+     ],
+     "tint": [
+      [
+       "c10",
+       "c11",
+       "active"
+      ],
+      [
+       "c9",
+       "c10",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Nationalism: ethnic groups seek self‑rule.",
+     "mark": {
+      "c12": "done",
+      "c11": "done"
+     },
+     "show": [
+      "c12"
+     ],
+     "link": [
+      [
+       "c11",
+       "c12"
+      ]
+     ],
+     "tint": [
+      [
+       "c11",
+       "c12",
+       "active"
+      ],
+      [
+       "c10",
+       "c11",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Causes of World War 1"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

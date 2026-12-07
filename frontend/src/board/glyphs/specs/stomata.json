@@ -1,0 +1,37 @@
+{
+  "name": "stomata",
+  "width": 420,
+  "height": 260,
+  "aliases": ["stoma", "guard cells", "stomatal pore", "gaseous exchange in leaves"],
+  "defaults": ["epidermal_cell", "guard_cell", "nucleus", "chloroplast", "cell_wall", "stomatal_pore", "water_vapour", "air_space"],
+  "anchors": {
+    "epidermal_cell": [72, 130],
+    "guard_cell": [180, 88],
+    "nucleus": [212, 88],
+    "chloroplast": [244, 88],
+    "cell_wall": [160, 113],
+    "stomatal_pore": [212, 130],
+    "water_vapour": [198, 68],
+    "carbon_dioxide": [233, 93],
+    "air_space": [212, 208]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [72, 130], "r": [52, 62, 52, 56], "role": "muted", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [348, 130], "r": [52, 56, 52, 62], "role": "muted", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [212, 208], "r": [22, 50, 26, 50], "role": "water", "w": 2},
+    {"op": "blob", "points": [[132, 112], [180, 80], [240, 76], [292, 102], [284, 116], [240, 96], [180, 104], [140, 126]], "role": "plant", "fill": true, "w": 2.4},
+    {"op": "blob", "points": [[132, 148], [180, 180], [240, 184], [292, 158], [284, 144], [240, 164], [180, 156], [140, 134]], "role": "plant", "fill": true, "w": 2.4},
+    {"op": "curve", "points": [[140, 126], [180, 104], [240, 96], [284, 116]], "role": "ink", "w": 3.2},
+    {"op": "curve", "points": [[140, 134], [180, 156], [240, 164], [284, 144]], "role": "ink", "w": 3.2},
+    {"op": "ellipse", "at": [176, 90], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [244, 88], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [276, 100], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [176, 170], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [244, 172], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [276, 158], "r": [11, 7], "role": "plant", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [212, 88], "r": 8, "role": "abstract", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [212, 172], "r": 8, "role": "abstract", "fill": true, "w": 1.8},
+    {"op": "arrow", "from": [206, 130], "to": [192, 54], "role": "water", "w": 2},
+    {"op": "arrow", "from": [226, 54], "to": [240, 132], "role": "muted", "w": 2}
+  ]
+}

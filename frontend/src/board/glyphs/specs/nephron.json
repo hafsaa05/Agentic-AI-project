@@ -1,0 +1,27 @@
+{
+  "name": "nephron",
+  "width": 360,
+  "height": 240,
+  "aliases": ["kidney nephron", "renal tubule", "bowmans capsule", "urine formation"],
+  "defaults": ["afferent_arteriole", "glomerulus", "bowmans_capsule", "efferent_arteriole", "proximal_tubule", "loop_of_henle", "distal_tubule", "collecting_duct"],
+  "anchors": {
+    "afferent_arteriole": [32, 52],
+    "glomerulus": [70, 70],
+    "bowmans_capsule": [70, 42],
+    "efferent_arteriole": [104, 48],
+    "proximal_tubule": [90, 130],
+    "loop_of_henle": [178, 200],
+    "distal_tubule": [232, 118],
+    "collecting_duct": [296, 186]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[26, 50], [54, 62]], "width": 9, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "tube", "points": [[86, 58], [112, 42]], "width": 8, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [70, 70], "r": 32, "role": "water", "w": 2.4},
+    {"op": "circle", "at": [70, 70], "r": 20, "role": "heat", "fill": true, "w": 2},
+    {"op": "tube", "points": [[70, 102], [92, 118], [76, 134], [100, 146], [84, 160], [112, 168], [140, 150]], "width": 12, "role": "process", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[140, 150], [160, 180], [170, 208], [186, 206], [196, 176], [206, 148]], "width": 12, "role": "water", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[206, 148], [230, 132], [218, 116], [244, 110], [262, 124]], "width": 12, "role": "process", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[262, 124], [292, 160], [300, 204]], "width": 16, "role": "structure", "fill": true, "w": 2}
+  ]
+}

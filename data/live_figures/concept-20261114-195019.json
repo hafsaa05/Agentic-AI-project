@@ -1,0 +1,606 @@
+{
+ "id": "concept-20261114-195019",
+ "topic": "causes of world war 1",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:50:19",
+ "caption": "Causes of World War I",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Causes of World War I",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Causes of World War I",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Nations",
+     "at": [
+      5.5,
+      1.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Militarism",
+     "at": [
+      9.1,
+      4.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Alliances",
+     "at": [
+      7.7,
+      7.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c5",
+     "text": "Imperialism",
+     "at": [
+      3.3,
+      7.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c6",
+     "text": "Nationalism",
+     "at": [
+      1.9,
+      4.2
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n7",
+     "text": "arms race",
+     "at": [
+      8.55,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n8",
+     "text": "binding commitments",
+     "at": [
+      9.1,
+      6.8
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n9",
+     "text": "colonial competition",
+     "at": [
+      1.95,
+      6.8
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n10",
+     "text": "self‑determination",
+     "at": [
+      2.45,
+      1.9
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Build arms",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c12",
+     "text": "Form pacts",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c13",
+     "text": "Seek colonies",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c14",
+     "text": "Stoke pride",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c3",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c4",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c5",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c6",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c11",
+     "to": "c12",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c12",
+     "to": "c13",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c13",
+     "to": "c14",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c14",
+     "to": "c11",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "Four main forces created tension in Europe, leading to the Great War.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: Nations, Militarism, Alliances, Imperialism and Nationalism.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Powers build huge armies and navies.",
+     "move": {
+      "n7": [
+       7.3,
+       2.15
+      ]
+     },
+     "mark": {
+      "c3": "done",
+      "c2": "active",
+      "n7": "active"
+     },
+     "show": [
+      "n7"
+     ],
+     "link": [
+      [
+       "c3",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c3",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Treaties pull countries into each other's conflicts.",
+     "move": {
+      "n8": [
+       8.35,
+       4.9
+      ]
+     },
+     "mark": {
+      "c3": "plain",
+      "c2": "active",
+      "c4": "done",
+      "n8": "active",
+      "n7": "dim"
+     },
+     "show": [
+      "n8"
+     ],
+     "link": [
+      [
+       "c4",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c4",
+       "c2",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Rivalries over overseas empires increase friction.",
+     "move": {
+      "n9": [
+       2.7,
+       4.9
+      ]
+     },
+     "mark": {
+      "c4": "plain",
+      "c2": "active",
+      "c5": "done",
+      "n9": "active",
+      "n8": "dim"
+     },
+     "show": [
+      "n9"
+     ],
+     "link": [
+      [
+       "c5",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c5",
+       "c2",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Ethnic groups and states pursue independence.",
+     "move": {
+      "n10": [
+       3.7,
+       1.05
+      ]
+     },
+     "mark": {
+      "c5": "plain",
+      "c2": "active",
+      "c6": "done",
+      "n10": "active",
+      "n9": "dim"
+     },
+     "show": [
+      "n10"
+     ],
+     "link": [
+      [
+       "c6",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c6",
+       "c2",
+       "active"
+      ],
+      [
+       "c3",
+       "c2",
+       "done"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ],
+      [
+       "c5",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Build arms: militarism raises fear and aggression.",
+     "mark": {
+      "c11": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c11"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "n7",
+      "n8",
+      "n9",
+      "n10"
+     ],
+     "unlink": [
+      [
+       "c3",
+       "c2"
+      ],
+      [
+       "c4",
+       "c2"
+      ],
+      [
+       "c5",
+       "c2"
+      ],
+      [
+       "c6",
+       "c2"
+      ]
+     ]
+    },
+    {
+     "say": "Then Form pacts: alliances create a domino effect.",
+     "mark": {
+      "c12": "active",
+      "c11": "done"
+     },
+     "show": [
+      "c12"
+     ],
+     "link": [
+      [
+       "c11",
+       "c12"
+      ]
+     ],
+     "tint": [
+      [
+       "c11",
+       "c12",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Seek colonies: imperialism spreads rivalry worldwide.",
+     "mark": {
+      "c13": "active",
+      "c12": "done"
+     },
+     "show": [
+      "c13"
+     ],
+     "link": [
+      [
+       "c12",
+       "c13"
+      ]
+     ],
+     "tint": [
+      [
+       "c12",
+       "c13",
+       "active"
+      ],
+      [
+       "c11",
+       "c12",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Stoke pride: nationalism fuels hostile ambitions.",
+     "mark": {
+      "c14": "active",
+      "c13": "done"
+     },
+     "show": [
+      "c14"
+     ],
+     "link": [
+      [
+       "c13",
+       "c14"
+      ]
+     ],
+     "tint": [
+      [
+       "c13",
+       "c14",
+       "active"
+      ],
+      [
+       "c12",
+       "c13",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then back to Build arms: the loop runs again, a little better each time round.",
+     "mark": {
+      "c14": "done",
+      "c11": "active"
+     },
+     "link": [
+      [
+       "c14",
+       "c11"
+      ]
+     ],
+     "tint": [
+      [
+       "c14",
+       "c11",
+       "active"
+      ],
+      [
+       "c13",
+       "c14",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Causes of World War I"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

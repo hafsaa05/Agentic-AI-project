@@ -1,0 +1,31 @@
+{
+  "name": "em_spectrum",
+  "width": 560,
+  "height": 200,
+  "aliases": ["electromagnetic spectrum", "spectrum of light", "radio to gamma"],
+  "defaults": ["radio_waves", "microwaves", "infrared", "visible_light", "ultraviolet", "x_rays", "gamma_rays", "wavelength"],
+  "anchors": {
+    "radio_waves": [74, 110],
+    "microwaves": [142, 110],
+    "infrared": [210, 110],
+    "visible_light": [278, 110],
+    "ultraviolet": [346, 110],
+    "x_rays": [414, 110],
+    "gamma_rays": [482, 110],
+    "wavelength": [280, 160],
+    "frequency": [280, 60]
+  },
+  "shapes": [
+    {"op": "rect", "at": [40, 90], "size": [68, 40], "rx": 0, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [108, 90], "size": [68, 40], "rx": 0, "role": "process", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [176, 90], "size": [68, 40], "rx": 0, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [244, 90], "size": [68, 40], "rx": 0, "role": "highlight", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [312, 90], "size": [68, 40], "rx": 0, "role": "abstract", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [380, 90], "size": [68, 40], "rx": 0, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [448, 90], "size": [68, 40], "rx": 0, "role": "energy", "fill": true, "w": 1.8},
+    {"op": "arrow", "from": [40, 162], "to": [516, 162], "role": "ink", "w": 2},
+    {"op": "arrow", "from": [516, 60], "to": [40, 60], "role": "ink", "w": 2},
+    {"op": "zigzag", "from": 46, "to": 102, "y": 76, "amp": 7, "teeth": 2, "role": "muted", "w": 2},
+    {"op": "zigzag", "from": 452, "to": 510, "y": 76, "amp": 7, "teeth": 9, "role": "energy", "w": 2}
+  ]
+}

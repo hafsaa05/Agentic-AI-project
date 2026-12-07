@@ -1,0 +1,26 @@
+{
+  "name": "blood_cells",
+  "width": 300,
+  "height": 200,
+  "aliases": ["blood", "red blood cell", "white blood cell", "platelets", "components of blood"],
+  "defaults": ["plasma", "red_blood_cell", "biconcave_disc", "white_blood_cell", "nucleus", "cytoplasm", "platelet"],
+  "anchors": {
+    "plasma": [40, 176],
+    "red_blood_cell": [78, 62],
+    "biconcave_disc": [78, 86],
+    "white_blood_cell": [190, 48],
+    "nucleus": [186, 74],
+    "cytoplasm": [216, 100],
+    "platelet": [248, 148]
+  },
+  "shapes": [
+    {"op": "rect", "at": [16, 16], "size": [268, 168], "rx": 16, "role": "water", "fill": true, "w": 1.8},
+    {"op": "ellipse", "at": [78, 86], "r": [42, 30], "role": "heat", "fill": true, "w": 2.1},
+    {"op": "ellipse", "at": [78, 86], "r": [18, 12], "role": "heat", "w": 1.6},
+    {"op": "ellipse", "at": [70, 150], "r": [36, 12], "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [190, 80], "r": 40, "role": "muted", "fill": true, "w": 2.1},
+    {"op": "lobe", "at": [186, 74], "r": [18, 22, 18, 22], "role": "abstract", "fill": true, "w": 1.9},
+    {"op": "poly", "points": [[232, 138], [256, 132], [264, 152], [240, 162]], "role": "biology", "fill": true, "w": 1.7},
+    {"op": "poly", "points": [[150, 146], [172, 140], [180, 158], [156, 164]], "role": "biology", "fill": true, "w": 1.7}
+  ]
+}

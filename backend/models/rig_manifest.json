@@ -1,0 +1,33 @@
+{
+  "four_stroke_engine": {
+    "states": [
+      "intake",
+      "compression",
+      "power",
+      "exhaust"
+    ],
+    "aliases": {
+      "suction": "intake",
+      "induction": "intake",
+      "inlet": "intake",
+      "squeeze": "compression",
+      "combustion": "power",
+      "ignition": "power",
+      "expansion": "power",
+      "bang": "power",
+      "working": "power",
+      "blow": "exhaust",
+      "outlet": "exhaust"
+    }
+  },
+  "heart": {
+    "states": [
+      "diastole",
+      "systole"
+    ],
+    "aliases": {
+      "filling": "diastole",
+      "pumping": "systole"
+    }
+  }
+}

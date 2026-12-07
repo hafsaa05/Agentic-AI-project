@@ -1,0 +1,36 @@
+{
+  "name": "ribosome",
+  "width": 400,
+  "height": 220,
+  "aliases": ["ribosomes", "ribosome structure", "ribosomal subunits", "70s ribosome"],
+  "defaults": ["polypeptide", "large_subunit", "trna", "mrna", "e_site", "p_site", "a_site", "small_subunit"],
+  "anchors": {
+    "large_subunit": [200, 80],
+    "small_subunit": [200, 180],
+    "mrna": [300, 142],
+    "codon": [222, 143],
+    "trna": [177, 80],
+    "e_site": [136, 124],
+    "p_site": [177, 124],
+    "a_site": [219, 124],
+    "anticodon": [219, 136],
+    "polypeptide": [104, 28]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [200, 92], "r": [56, 92, 36, 92], "role": "process", "fill": true, "w": 2.4},
+    {"op": "lobe", "at": [200, 170], "r": [22, 88, 32, 88], "role": "water", "fill": true, "w": 2.4},
+    {"op": "curve", "points": [[54, 146], [130, 138], [200, 144], [270, 138], [346, 146]], "role": "abstract", "w": 3},
+    {"op": "line", "from": [150, 132], "to": [150, 152], "role": "muted", "w": 1.6},
+    {"op": "line", "from": [186, 133], "to": [186, 153], "role": "muted", "w": 1.6},
+    {"op": "line", "from": [222, 133], "to": [222, 153], "role": "muted", "w": 1.6},
+    {"op": "poly", "points": [[128, 54], [146, 54], [146, 120], [137, 138], [128, 120]], "role": "muted", "fill": true, "w": 2},
+    {"op": "poly", "points": [[168, 54], [186, 54], [186, 120], [177, 138], [168, 120]], "role": "heat", "fill": true, "w": 2},
+    {"op": "poly", "points": [[210, 54], [228, 54], [228, 120], [219, 138], [210, 120]], "role": "energy", "fill": true, "w": 2},
+    {"op": "dot", "at": [177, 136], "r": 4, "role": "ink"},
+    {"op": "dot", "at": [219, 136], "r": 4, "role": "ink"},
+    {"op": "circle", "at": [152, 48], "r": 13, "role": "plant", "fill": true, "w": 2},
+    {"op": "circle", "at": [128, 36], "r": 13, "role": "plant", "fill": true, "w": 2},
+    {"op": "circle", "at": [104, 28], "r": 13, "role": "plant", "fill": true, "w": 2},
+    {"op": "circle", "at": [80, 26], "r": 13, "role": "plant", "fill": true, "w": 2}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "sphere",
+  "width": 260,
+  "height": 260,
+  "aliases": ["surface area of a sphere", "volume of a sphere", "ball geometry"],
+  "defaults": ["surface", "centre", "radius", "diameter", "equator", "meridian", "great_circle"],
+  "anchors": {
+    "surface": [130, 42],
+    "centre": [130, 130],
+    "radius": [180, 130],
+    "diameter": [80, 130],
+    "equator": [130, 152],
+    "meridian": [102, 60],
+    "great_circle": [130, 218],
+    "curved_surface": [52, 100]
+  },
+  "shapes": [
+    {"op": "circle", "at": [130, 130], "r": 92, "role": "structure", "fill": true, "w": 2.3},
+    {"op": "ellipse", "at": [130, 130], "r": [92, 26], "role": "muted", "w": 1.7},
+    {"op": "ellipse", "at": [130, 130], "r": [30, 92], "role": "muted", "w": 1.7},
+    {"op": "line", "from": [38, 130], "to": [222, 130], "role": "muted", "w": 1.5, "dash": true},
+    {"op": "arrow", "from": [130, 130], "to": [222, 130], "role": "highlight", "w": 2.2},
+    {"op": "dot", "at": [130, 130], "r": 4, "role": "ink"}
+  ]
+}

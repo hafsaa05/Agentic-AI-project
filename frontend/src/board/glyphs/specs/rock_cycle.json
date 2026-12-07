@@ -1,0 +1,28 @@
+{
+  "name": "rock_cycle",
+  "width": 400,
+  "height": 300,
+  "aliases": ["the rock cycle", "rock types", "igneous sedimentary metamorphic"],
+  "defaults": ["magma", "igneous_rock", "sedimentary_rock", "metamorphic_rock", "weathering", "heat_and_pressure", "melting", "cooling"],
+  "anchors": {
+    "magma": [200, 60],
+    "cooling": [145, 68],
+    "igneous_rock": [90, 90],
+    "weathering": [200, 90],
+    "sedimentary_rock": [310, 90],
+    "heat_and_pressure": [255, 166],
+    "metamorphic_rock": [200, 240],
+    "melting": [205, 150]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [200, 60], "r": [24, 44, 24, 44], "role": "energy", "fill": true, "w": 2.1},
+    {"op": "lobe", "at": [90, 90], "r": [34, 52, 34, 52], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [310, 90], "r": [34, 52, 34, 52], "role": "structure", "fill": true, "w": 2.2},
+    {"op": "lobe", "at": [200, 240], "r": [34, 52, 34, 52], "role": "process", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [148, 90], "to": [252, 90], "role": "muted", "w": 2},
+    {"op": "arrow", "from": [280, 132], "to": [230, 200], "role": "muted", "w": 2},
+    {"op": "arrow", "from": [160, 200], "to": [116, 134], "role": "muted", "w": 2},
+    {"op": "arrow", "from": [166, 64], "to": [124, 72], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [206, 204], "to": [204, 88], "role": "heat", "w": 2}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "total_internal_reflection",
+  "width": 400,
+  "height": 260,
+  "aliases": ["critical angle", "internal reflection", "light in an optical fibre", "tir"],
+  "defaults": ["glass_block", "boundary", "normal", "incident_ray", "refracted_ray", "critical_angle", "reflected_ray", "total_internal_reflection"],
+  "anchors": {
+    "glass_block": [200, 200],
+    "boundary": [200, 130],
+    "normal": [140, 80],
+    "incident_ray": [110, 163],
+    "refracted_ray": [163, 101],
+    "critical_angle": [213, 168],
+    "reflected_ray": [284, 163],
+    "total_internal_reflection": [300, 180]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 130], "size": [340, 100], "rx": 0, "role": "water", "fill": true, "w": 1.8},
+    {"op": "line", "from": [30, 130], "to": [370, 130], "role": "ink", "w": 2.6},
+    {"op": "line", "from": [140, 70], "to": [140, 190], "role": "muted", "w": 1.4, "dash": true},
+    {"op": "line", "from": [250, 70], "to": [250, 190], "role": "muted", "w": 1.4, "dash": true},
+    {"op": "line", "from": [80, 196], "to": [140, 130], "role": "energy", "w": 2},
+    {"op": "line", "from": [140, 130], "to": [186, 72], "role": "energy", "w": 2},
+    {"op": "line", "from": [176, 206], "to": [250, 130], "role": "highlight", "w": 2},
+    {"op": "line", "from": [250, 130], "to": [330, 124], "role": "highlight", "w": 2},
+    {"op": "line", "from": [250, 130], "to": [318, 196], "role": "heat", "w": 2}
+  ]
+}

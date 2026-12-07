@@ -1,0 +1,360 @@
+{
+ "id": "linear_equation-20261114-195905",
+ "topic": "solving linear equations like 2x + 3 = 11",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:59:05",
+ "caption": "Solve 2x + 3 = 11",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 408.0,
+  "caption": "Solve 2x + 3 = 11",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_linear_equation",
+   "cols": 5,
+   "rows": 6,
+   "items": [
+    {
+     "id": "t1",
+     "text": "2x",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t2",
+     "text": "+ 3",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t3",
+     "text": "=",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "t4",
+     "text": "11",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "t5",
+     "text": "+ 3",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t6",
+     "text": "2x",
+     "at": [
+      1.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t7",
+     "text": "=",
+     "at": [
+      2.0,
+      1.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t8",
+     "text": "11",
+     "at": [
+      3.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t9",
+     "text": "2x",
+     "at": [
+      1.0,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t10",
+     "text": "=",
+     "at": [
+      2.0,
+      2.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t11",
+     "text": "8",
+     "at": [
+      3.0,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t12",
+     "text": "2x",
+     "at": [
+      1.0,
+      2.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t13",
+     "text": "x",
+     "at": [
+      1.0,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t14",
+     "text": "=",
+     "at": [
+      2.0,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t15",
+     "text": "8",
+     "at": [
+      3.0,
+      3.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t16",
+     "text": "x",
+     "at": [
+      1.0,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t17",
+     "text": "=",
+     "at": [
+      2.0,
+      4.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "t18",
+     "text": "4",
+     "at": [
+      3.0,
+      4.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "t19",
+     "text": "Check: 2×4 + 3 = 11 ✓",
+     "at": [
+      2.0,
+      5.0
+     ],
+     "kind": "note",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "Goal: get x alone on one side. Whatever is done to one side is done to the other."
+    },
+    {
+     "say": "Subtract 3 from both sides: + 3 crosses over as − 3.",
+     "move": {
+      "t5": [
+       4.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "t1": "dim",
+      "t2": "dim",
+      "t3": "dim",
+      "t4": "dim",
+      "t5": "active"
+     },
+     "set": {
+      "t5": "− 3"
+     },
+     "show": [
+      "t6",
+      "t7",
+      "t8",
+      "t5",
+      "t5"
+     ]
+    },
+    {
+     "say": "Work it out: 11 − 3 = 8.",
+     "mark": {
+      "t1": "dim",
+      "t2": "dim",
+      "t3": "dim",
+      "t4": "dim",
+      "t6": "dim",
+      "t7": "dim",
+      "t8": "dim",
+      "t5": "dim",
+      "t11": "compare"
+     },
+     "show": [
+      "t9",
+      "t10",
+      "t11"
+     ]
+    },
+    {
+     "say": "x is multiplied by 2, so divide both sides by 2.",
+     "move": {
+      "t12": [
+       4.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "t1": "dim",
+      "t2": "dim",
+      "t3": "dim",
+      "t4": "dim",
+      "t6": "dim",
+      "t7": "dim",
+      "t8": "dim",
+      "t5": "dim",
+      "t9": "dim",
+      "t10": "dim",
+      "t11": "dim",
+      "t12": "active"
+     },
+     "set": {
+      "t12": "÷ 2"
+     },
+     "show": [
+      "t13",
+      "t14",
+      "t15",
+      "t12",
+      "t12"
+     ]
+    },
+    {
+     "say": "Work it out: 8 ÷ 2 = 4. So x = 4.",
+     "mark": {
+      "t1": "dim",
+      "t2": "dim",
+      "t3": "dim",
+      "t4": "dim",
+      "t6": "dim",
+      "t7": "dim",
+      "t8": "dim",
+      "t5": "dim",
+      "t9": "dim",
+      "t10": "dim",
+      "t11": "dim",
+      "t13": "dim",
+      "t14": "dim",
+      "t15": "dim",
+      "t12": "dim",
+      "t16": "done",
+      "t17": "done",
+      "t18": "done"
+     },
+     "show": [
+      "t16",
+      "t17",
+      "t18"
+     ]
+    },
+    {
+     "say": "Check: put x = 4 back into the first line. Both sides agree.",
+     "mark": {
+      "t19": "done"
+     },
+     "show": [
+      "t19"
+     ]
+    }
+   ],
+   "caption": "Solve 2x + 3 = 11"
+  },
+  "glyph_wanted": "solving_a_linear_equation",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

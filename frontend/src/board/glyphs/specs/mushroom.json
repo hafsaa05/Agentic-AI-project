@@ -1,0 +1,33 @@
+{
+  "name": "mushroom",
+  "width": 300,
+  "height": 280,
+  "aliases": ["fungus", "toadstool", "fungal fruiting body", "structure of a mushroom"],
+  "defaults": ["cap", "gills", "annulus", "stipe", "volva", "mycelium", "spore", "hypha"],
+  "anchors": {
+    "cap": [150, 60],
+    "gills": [150, 132],
+    "annulus": [150, 152],
+    "stipe": [150, 190],
+    "volva": [150, 240],
+    "mycelium": [150, 266],
+    "hypha": [180, 262],
+    "spore": [66, 158]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[150, 126], [150, 232]], "width": 34, "role": "structure", "fill": true, "w": 2.1},
+    {"op": "lobe", "at": [150, 238], "r": [10, 34, 16, 34], "role": "structure", "fill": true, "w": 2},
+    {"op": "lobe", "at": [150, 96], "r": [52, 92, 26, 92], "role": "heat", "fill": true, "w": 2.3},
+    {"op": "line", "from": [78, 118], "to": [86, 134], "role": "muted", "w": 2},
+    {"op": "line", "from": [104, 124], "to": [108, 140], "role": "muted", "w": 2},
+    {"op": "line", "from": [150, 126], "to": [150, 142], "role": "muted", "w": 2},
+    {"op": "line", "from": [196, 124], "to": [192, 140], "role": "muted", "w": 2},
+    {"op": "line", "from": [222, 118], "to": [214, 134], "role": "muted", "w": 2},
+    {"op": "ellipse", "at": [150, 152], "r": [28, 8], "role": "muted", "fill": true, "w": 1.8},
+    {"op": "line", "from": [150, 254], "to": [110, 268], "role": "plant", "w": 2},
+    {"op": "line", "from": [150, 254], "to": [190, 268], "role": "plant", "w": 2},
+    {"op": "line", "from": [150, 254], "to": [150, 272], "role": "plant", "w": 2},
+    {"op": "dot", "at": [66, 158], "r": 4, "role": "muted"},
+    {"op": "dot", "at": [236, 160], "r": 4, "role": "muted"}
+  ]
+}

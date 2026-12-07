@@ -1,0 +1,266 @@
+{
+ "id": "stack_push_pop-20261113-015441",
+ "topic": "stack push and pop operations",
+ "source": "studio",
+ "saved_at": "2026-11-13T01:54:41",
+ "caption": "Stack: push 5, 8, 3, pop, push 7, pop, pop",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 340.0,
+  "height": 292.0,
+  "caption": "Stack: push 5, 8, 3, pop, push 7, pop, pop",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_stack_push_pop",
+   "cols": 5,
+   "rows": 4,
+   "items": [
+    {
+     "id": "title",
+     "text": "Stack (last in, first out)",
+     "at": [
+      3.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "top",
+     "text": "← top",
+     "at": [
+      1.0,
+      3.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "s0",
+     "text": "5",
+     "at": [
+      3.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "s1",
+     "text": "8",
+     "at": [
+      3.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "s2",
+     "text": "3",
+     "at": [
+      3.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    },
+    {
+     "id": "s4",
+     "text": "7",
+     "at": [
+      3.0,
+      1.0
+     ],
+     "kind": "cell",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "push(5): 5 goes on top of the stack.",
+     "move": {
+      "s0": [
+       0.0,
+       3.0
+      ],
+      "top": [
+       1.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "s0": "active"
+     },
+     "show": [
+      "s0",
+      "top"
+     ]
+    },
+    {
+     "say": "push(8): 8 goes on top of the stack.",
+     "move": {
+      "s1": [
+       0.0,
+       2.0
+      ],
+      "top": [
+       1.0,
+       2.0
+      ]
+     },
+     "mark": {
+      "s1": "active",
+      "s0": "plain"
+     },
+     "show": [
+      "s1",
+      "top"
+     ]
+    },
+    {
+     "say": "push(3): 3 goes on top of the stack.",
+     "move": {
+      "s2": [
+       0.0,
+       1.0
+      ],
+      "top": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "s2": "active",
+      "s0": "plain",
+      "s1": "plain"
+     },
+     "show": [
+      "s2",
+      "top"
+     ]
+    },
+    {
+     "say": "pop(): the top value, 3, leaves first; 8 is the top again.",
+     "move": {
+      "s2": [
+       3.0,
+       1.0
+      ],
+      "top": [
+       1.0,
+       2.0
+      ]
+     },
+     "mark": {
+      "s2": "wrong",
+      "s1": "active"
+     }
+    },
+    {
+     "say": "push(7): 7 goes on top of the stack.",
+     "move": {
+      "s4": [
+       0.0,
+       1.0
+      ],
+      "top": [
+       1.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "s4": "active",
+      "s0": "plain",
+      "s1": "plain"
+     },
+     "show": [
+      "s4",
+      "top"
+     ],
+     "hide": [
+      "s2"
+     ]
+    },
+    {
+     "say": "pop(): the top value, 7, leaves first; 8 is the top again.",
+     "move": {
+      "s4": [
+       3.0,
+       1.0
+      ],
+      "top": [
+       1.0,
+       2.0
+      ]
+     },
+     "mark": {
+      "s4": "wrong",
+      "s1": "active"
+     }
+    },
+    {
+     "say": "pop(): the top value, 8, leaves first; 5 is the top again.",
+     "move": {
+      "s1": [
+       3.0,
+       1.0
+      ],
+      "top": [
+       1.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "s1": "wrong",
+      "s0": "active"
+     },
+     "hide": [
+      "s4"
+     ]
+    },
+    {
+     "say": "Last in, first out. Left on the stack: 5.",
+     "mark": {
+      "s0": "done"
+     },
+     "hide": [
+      "s1"
+     ]
+    }
+   ],
+   "caption": "Stack: push 5, 8, 3, pop, push 7, pop, pop"
+  },
+  "glyph_wanted": "stack_push_and_pop",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

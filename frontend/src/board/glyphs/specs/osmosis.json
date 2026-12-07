@@ -1,0 +1,35 @@
+{
+  "name": "osmosis",
+  "width": 380,
+  "height": 240,
+  "aliases": ["osmosis experiment", "partially permeable membrane", "water potential", "diffusion of water"],
+  "defaults": ["container", "partially_permeable_membrane", "dilute_solution", "concentrated_solution", "solute", "water_molecule", "osmosis", "water_movement"],
+  "anchors": {
+    "container": [50, 60],
+    "partially_permeable_membrane": [190, 60],
+    "dilute_solution": [100, 96],
+    "concentrated_solution": [270, 80],
+    "solute": [250, 140],
+    "water_molecule": [80, 110],
+    "osmosis": [187, 120],
+    "water_movement": [187, 170]
+  },
+  "shapes": [
+    {"op": "rect", "at": [40, 50], "size": [300, 160], "rx": 8, "role": "muted", "w": 2.2},
+    {"op": "rect", "at": [46, 90], "size": [140, 116], "rx": 4, "role": "water", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [194, 70], "size": [140, 136], "rx": 4, "role": "water", "fill": true, "w": 1.6},
+    {"op": "rect", "at": [186, 50], "size": [8, 160], "rx": 0, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "dot", "at": [220, 110], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [250, 140], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [280, 100], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [304, 152], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [240, 180], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [290, 190], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [90, 150], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [140, 180], "r": 7, "role": "biology"},
+    {"op": "dot", "at": [80, 110], "r": 4, "role": "abstract"},
+    {"op": "dot", "at": [120, 120], "r": 4, "role": "abstract"},
+    {"op": "arrow", "from": [160, 120], "to": [214, 120], "role": "water", "w": 2},
+    {"op": "arrow", "from": [160, 170], "to": [214, 170], "role": "water", "w": 2}
+  ]
+}

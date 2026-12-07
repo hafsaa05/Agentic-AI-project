@@ -1,0 +1,553 @@
+{
+ "id": "solar_system_orbits-20261112-184106",
+ "topic": "what is a solar system",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:41:06",
+ "caption": "Planets orbit the Sun at different distances",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 420.0,
+  "height": 300.0,
+  "caption": "Planets orbit the Sun at different distances",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sun",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "sun"
+   },
+   {
+    "text": "Mercury",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "mercury"
+   },
+   {
+    "text": "Venus",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "venus"
+   },
+   {
+    "text": "Earth",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "earth"
+   },
+   {
+    "text": "Mars",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "mars"
+   },
+   {
+    "text": "Orbit Path",
+    "x": 210.0,
+    "y": 150.0,
+    "part": "orbit_path"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_solar_system_orbits",
+   "width": 420,
+   "height": 300,
+   "anchors": {
+    "sun": [
+     210.0,
+     150.0
+    ],
+    "mercury": [
+     210.0,
+     122.0
+    ],
+    "venus": [
+     210.0,
+     109
+    ],
+    "earth": [
+     210.0,
+     75.0
+    ],
+    "mars": [
+     210.0,
+     42.0
+    ],
+    "orbit_path": [
+     210.0,
+     32.0
+    ]
+   },
+   "defaults": [
+    "sun",
+    "mercury",
+    "venus",
+    "earth",
+    "mars",
+    "orbit_path"
+   ],
+   "shapes": [
+    {
+     "op": "ellipse",
+     "at": [
+      210,
+      150
+     ],
+     "r": [
+      170,
+      110
+     ],
+     "role": "muted",
+     "w": 1
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      210,
+      150
+     ],
+     "r": [
+      135,
+      87
+     ],
+     "role": "muted",
+     "w": 1
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      210,
+      150
+     ],
+     "r": [
+      98,
+      63
+     ],
+     "role": "muted",
+     "w": 1
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      210,
+      150
+     ],
+     "r": [
+      58,
+      37
+     ],
+     "role": "muted",
+     "w": 1
+    },
+    {
+     "op": "circle",
+     "at": [
+      210,
+      150
+     ],
+     "r": 32,
+     "role": "energy",
+     "fill": true,
+     "part": "sun_glow"
+    },
+    {
+     "op": "circle",
+     "at": [
+      210,
+      150
+     ],
+     "r": 24,
+     "role": "heat",
+     "fill": true
+    },
+    {
+     "op": "dot",
+     "at": [
+      210,
+      113
+     ],
+     "r": 4,
+     "role": "structure",
+     "part": "mercury_planet"
+    },
+    {
+     "op": "circle",
+     "at": [
+      210,
+      87
+     ],
+     "r": 6,
+     "role": "process",
+     "fill": true,
+     "part": "venus_planet"
+    },
+    {
+     "op": "circle",
+     "at": [
+      210,
+      63
+     ],
+     "r": 7,
+     "role": "water",
+     "fill": true,
+     "part": "earth_planet"
+    },
+    {
+     "op": "circle",
+     "at": [
+      210,
+      40
+     ],
+     "r": 5,
+     "role": "highlight",
+     "fill": true,
+     "part": "mars_planet"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "sun_glow",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       210.0,
+       150.0
+      ]
+     },
+     {
+      "part": "mercury_planet",
+      "type": "travel",
+      "cycles": 4.0,
+      "path": [
+       [
+        210.0,
+        113.0
+       ],
+       [
+        232.2,
+        115.8
+       ],
+       [
+        251.0,
+        123.8
+       ],
+       [
+        263.6,
+        135.8
+       ],
+       [
+        268.0,
+        150.0
+       ],
+       [
+        263.6,
+        164.2
+       ],
+       [
+        251.0,
+        176.2
+       ],
+       [
+        232.2,
+        184.2
+       ],
+       [
+        210.0,
+        187.0
+       ],
+       [
+        187.8,
+        184.2
+       ],
+       [
+        169.0,
+        176.2
+       ],
+       [
+        156.4,
+        164.2
+       ],
+       [
+        152.0,
+        150.0
+       ],
+       [
+        156.4,
+        135.8
+       ],
+       [
+        169.0,
+        123.8
+       ],
+       [
+        187.8,
+        115.8
+       ],
+       [
+        210.0,
+        113.0
+       ]
+      ]
+     },
+     {
+      "part": "venus_planet",
+      "type": "travel",
+      "cycles": 3.0,
+      "path": [
+       [
+        210.0,
+        87.0
+       ],
+       [
+        247.5,
+        91.8
+       ],
+       [
+        279.3,
+        105.5
+       ],
+       [
+        300.5,
+        125.9
+       ],
+       [
+        308.0,
+        150.0
+       ],
+       [
+        300.5,
+        174.1
+       ],
+       [
+        279.3,
+        194.5
+       ],
+       [
+        247.5,
+        208.2
+       ],
+       [
+        210.0,
+        213.0
+       ],
+       [
+        172.5,
+        208.2
+       ],
+       [
+        140.7,
+        194.5
+       ],
+       [
+        119.5,
+        174.1
+       ],
+       [
+        112.0,
+        150.0
+       ],
+       [
+        119.5,
+        125.9
+       ],
+       [
+        140.7,
+        105.5
+       ],
+       [
+        172.5,
+        91.8
+       ],
+       [
+        210.0,
+        87.0
+       ]
+      ]
+     },
+     {
+      "part": "earth_planet",
+      "type": "travel",
+      "cycles": 2.0,
+      "path": [
+       [
+        210.0,
+        63.0
+       ],
+       [
+        261.7,
+        69.6
+       ],
+       [
+        305.5,
+        88.5
+       ],
+       [
+        334.7,
+        116.7
+       ],
+       [
+        345.0,
+        150.0
+       ],
+       [
+        334.7,
+        183.3
+       ],
+       [
+        305.5,
+        211.5
+       ],
+       [
+        261.7,
+        230.4
+       ],
+       [
+        210.0,
+        237.0
+       ],
+       [
+        158.3,
+        230.4
+       ],
+       [
+        114.5,
+        211.5
+       ],
+       [
+        85.3,
+        183.3
+       ],
+       [
+        75.0,
+        150.0
+       ],
+       [
+        85.3,
+        116.7
+       ],
+       [
+        114.5,
+        88.5
+       ],
+       [
+        158.3,
+        69.6
+       ],
+       [
+        210.0,
+        63.0
+       ]
+      ]
+     },
+     {
+      "part": "mars_planet",
+      "type": "travel",
+      "cycles": 1.0,
+      "path": [
+       [
+        210.0,
+        40.0
+       ],
+       [
+        275.1,
+        48.4
+       ],
+       [
+        330.2,
+        72.2
+       ],
+       [
+        367.1,
+        107.9
+       ],
+       [
+        380.0,
+        150.0
+       ],
+       [
+        367.1,
+        192.1
+       ],
+       [
+        330.2,
+        227.8
+       ],
+       [
+        275.1,
+        251.6
+       ],
+       [
+        210.0,
+        260.0
+       ],
+       [
+        144.9,
+        251.6
+       ],
+       [
+        89.8,
+        227.8
+       ],
+       [
+        52.9,
+        192.1
+       ],
+       [
+        40.0,
+        150.0
+       ],
+       [
+        52.9,
+        107.9
+       ],
+       [
+        89.8,
+        72.2
+       ],
+       [
+        144.9,
+        48.4
+       ],
+       [
+        210.0,
+        40.0
+       ]
+      ]
+     }
+    ],
+    "period": 8.0
+   }
+  },
+  "glyph_wanted": "planetary_orbits_around_sun",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

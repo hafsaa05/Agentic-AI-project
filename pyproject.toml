@@ -1,0 +1,56 @@
+[project]
+name = "clarimind"
+version = "0.1.0"
+description = "AI Whiteboard Tutor — learn anything with visual explanations"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "google-adk>=1.2.0",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "slowapi>=0.1.9",
+    "httpx>=0.27.0",
+    "better-profanity>=0.7.0",
+    "langfuse>=3.0.0",
+    "motor>=3.3.0",
+    "bcrypt>=4.0.0",
+    "python-jose[cryptography]>=3.3.0",
+    "email-validator>=2.0.0",
+    "anthropic>=1.2.0",
+    # backend/live_render.py: the proof picture the drawing model reviews.
+    # Optional at run time (the review is skipped without it).
+    "pillow>=10.1.0",
+    # backend/mcp_server.py: Sir Jee as an MCP server (stdio + /mcp over HTTP).
+    # 2.x API; see docs/MCP_PLAN.md.
+    "mcp>=2.3.0,<3",
+    # backend/a2a_agents: the research, lesson and narration agents. main.py
+    # imports backend.a2a_agents.hops at start-up, so the app does not boot
+    # without it even when A2A_ENABLED=false.
+    "a2a-sdk[http-server]>=1.4.0,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    # backend/glyph_synth.py rasterises each drawing attempt so the vision
+    # critic sees what a student would see. Without it the whole synthesis
+    # pipeline fails at the render stage on a fresh checkout.
+    "playwright>=1.40.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+# `backend` is imported as a package, so the repo root has to be importable. The
+# venv does not install this project, so without it a bare `pytest` / `uv run
+# pytest` collects nothing but ModuleNotFoundError and only `python -m pytest`
+# (which adds the cwd itself) works.
+pythonpath = ["."]
+# Async tests are opt-in per test via @pytest.mark.asyncio, so the sync suite
+# keeps running unchanged.
+asyncio_mode = "strict"

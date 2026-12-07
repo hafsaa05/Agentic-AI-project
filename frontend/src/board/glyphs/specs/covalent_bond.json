@@ -1,0 +1,29 @@
+{
+  "name": "covalent_bond",
+  "width": 320,
+  "height": 220,
+  "aliases": ["covalent bonding", "shared electron pair", "sharing electrons", "molecular bond"],
+  "defaults": ["nucleus", "electron_shell", "shared_pair", "covalent_bond", "overlap", "unpaired_electron", "second_atom"],
+  "anchors": {
+    "nucleus": [120, 110],
+    "electron_shell": [70, 110],
+    "shared_pair": [160, 98],
+    "covalent_bond": [160, 122],
+    "overlap": [160, 150],
+    "unpaired_electron": [120, 48],
+    "second_atom": [200, 110],
+    "molecule": [160, 168]
+  },
+  "shapes": [
+    {"op": "circle", "at": [120, 110], "r": 62, "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [200, 110], "r": 62, "role": "muted", "w": 1.8},
+    {"op": "circle", "at": [120, 110], "r": 20, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [200, 110], "r": 20, "role": "heat", "fill": true, "w": 2},
+    {"op": "dot", "at": [160, 98], "r": 6, "role": "abstract"},
+    {"op": "dot", "at": [160, 122], "r": 6, "role": "abstract"},
+    {"op": "dot", "at": [120, 48], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [200, 48], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [70, 140], "r": 5, "role": "abstract"},
+    {"op": "dot", "at": [250, 140], "r": 5, "role": "abstract"}
+  ]
+}

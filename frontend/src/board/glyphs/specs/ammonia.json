@@ -1,0 +1,27 @@
+{
+  "name": "ammonia",
+  "width": 240,
+  "height": 220,
+  "aliases": ["nh3", "ammonia molecule", "trigonal pyramidal"],
+  "defaults": ["nitrogen", "hydrogen", "covalent_bond", "lone_pair", "bond_angle", "pyramidal_shape"],
+  "anchors": {
+    "nitrogen": [120, 86],
+    "lone_pair": [120, 44],
+    "covalent_bond": [88, 120],
+    "bond_angle": [120, 126],
+    "hydrogen": [56, 150],
+    "pyramidal_shape": [184, 150]
+  },
+  "shapes": [
+    {"op": "line", "from": [120, 86], "to": [56, 150], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [120, 86], "to": [120, 168], "role": "ink", "w": 2.4},
+    {"op": "line", "from": [120, 86], "to": [184, 150], "role": "ink", "w": 2.4},
+    {"op": "circle", "at": [120, 86], "r": 30, "role": "abstract", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [56, 150], "r": 22, "role": "water", "fill": true, "w": 2},
+    {"op": "circle", "at": [120, 168], "r": 22, "role": "water", "fill": true, "w": 2},
+    {"op": "circle", "at": [184, 150], "r": 22, "role": "water", "fill": true, "w": 2},
+    {"op": "dot", "at": [110, 44], "r": 5, "role": "heat"},
+    {"op": "dot", "at": [130, 44], "r": 5, "role": "heat"},
+    {"op": "arc", "at": [120, 86], "r": 44, "deg": [145, 215], "role": "muted", "w": 1.4}
+  ]
+}

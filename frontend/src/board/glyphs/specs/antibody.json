@@ -1,0 +1,30 @@
+{
+  "name": "antibody",
+  "width": 360,
+  "height": 270,
+  "aliases": ["immunoglobulin", "antibody structure", "y shaped antibody", "immunoglobulin g"],
+  "defaults": ["antigen", "antigen_binding_site", "variable_region", "light_chain", "heavy_chain", "disulphide_bond", "hinge_region", "constant_region"],
+  "anchors": {
+    "antigen": [276, 50],
+    "antigen_binding_site": [100, 60],
+    "variable_region": [122, 98],
+    "light_chain": [246, 86],
+    "heavy_chain": [232, 120],
+    "disulphide_bond": [180, 182],
+    "hinge_region": [180, 160],
+    "constant_region": [156, 150]
+  },
+  "shapes": [
+    {"op": "tube", "points": [[180, 246], [180, 168]], "width": 26, "role": "process", "fill": true, "w": 2.2},
+    {"op": "tube", "points": [[180, 176], [128, 120], [104, 74]], "width": 24, "role": "process", "fill": true, "w": 2.2},
+    {"op": "tube", "points": [[180, 176], [232, 120], [256, 74]], "width": 24, "role": "process", "fill": true, "w": 2.2},
+    {"op": "tube", "points": [[146, 120], [102, 74]], "width": 18, "role": "water", "fill": true, "w": 2},
+    {"op": "tube", "points": [[214, 120], [258, 74]], "width": 18, "role": "water", "fill": true, "w": 2},
+    {"op": "line", "from": [168, 168], "to": [192, 168], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [170, 182], "to": [194, 182], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [142, 120], "to": [158, 134], "role": "heat", "w": 2.2},
+    {"op": "line", "from": [218, 120], "to": [202, 134], "role": "heat", "w": 2.2},
+    {"op": "poly", "points": [[80, 56], [106, 42], [114, 66]], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[280, 56], [254, 42], [246, 66]], "role": "heat", "fill": true, "w": 2.2}
+  ]
+}

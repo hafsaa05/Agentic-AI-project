@@ -1,0 +1,31 @@
+{
+  "name": "photosynthesis",
+  "width": 320,
+  "height": 260,
+  "aliases": ["photosynthesis equation", "how plants make food", "light reaction overview"],
+  "defaults": ["sunlight", "light_energy", "leaf", "carbon_dioxide", "water", "oxygen", "glucose", "stem"],
+  "anchors": {
+    "sunlight": [60, 50],
+    "light_energy": [113, 99],
+    "leaf": [180, 176],
+    "carbon_dioxide": [254, 129],
+    "water": [153, 229],
+    "oxygen": [258, 198],
+    "glucose": [96, 236],
+    "stem": [180, 232]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [180, 176], "r": [44, 72, 44, 72], "role": "plant", "fill": true, "w": 2.3},
+    {"op": "tube", "points": [[180, 218], [180, 244]], "width": 12, "role": "plant", "fill": true, "w": 2},
+    {"op": "circle", "at": [60, 50], "r": 26, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "line", "from": [60, 16], "to": [60, 6], "role": "energy", "w": 2},
+    {"op": "line", "from": [26, 50], "to": [14, 50], "role": "energy", "w": 2},
+    {"op": "line", "from": [36, 26], "to": [28, 18], "role": "energy", "w": 2},
+    {"op": "line", "from": [36, 74], "to": [28, 82], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [86, 66], "to": [140, 132], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [278, 110], "to": [230, 148], "role": "muted", "w": 2},
+    {"op": "arrow", "from": [140, 244], "to": [166, 214], "role": "water", "w": 2},
+    {"op": "arrow", "from": [232, 190], "to": [284, 206], "role": "plant", "w": 2},
+    {"op": "circle", "at": [96, 236], "r": 14, "role": "energy", "fill": true, "w": 1.9}
+  ]
+}

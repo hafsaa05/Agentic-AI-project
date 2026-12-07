@@ -1,0 +1,38 @@
+{
+  "name": "triglyceride",
+  "width": 420,
+  "height": 240,
+  "aliases": ["lipid molecule", "fat molecule", "glycerol and fatty acids", "triacylglycerol"],
+  "defaults": ["glycerol", "ester_bond", "fatty_acid", "saturated_chain", "hydrocarbon_tail", "double_bond", "unsaturated_chain", "water"],
+  "anchors": {
+    "glycerol": [56, 120],
+    "ester_bond": [100, 120],
+    "fatty_acid": [250, 60],
+    "saturated_chain": [250, 120],
+    "hydrocarbon_tail": [180, 180],
+    "double_bond": [266, 170],
+    "unsaturated_chain": [340, 156],
+    "water": [150, 214]
+  },
+  "shapes": [
+    {"op": "circle", "at": [56, 60], "r": 18, "role": "ink", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [56, 120], "r": 18, "role": "ink", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [56, 180], "r": 18, "role": "ink", "fill": true, "w": 2.2},
+    {"op": "line", "from": [56, 78], "to": [56, 102], "role": "ink", "w": 2},
+    {"op": "line", "from": [56, 138], "to": [56, 162], "role": "ink", "w": 2},
+    {"op": "line", "from": [74, 60], "to": [87, 60], "role": "ink", "w": 2},
+    {"op": "line", "from": [74, 120], "to": [87, 120], "role": "ink", "w": 2},
+    {"op": "line", "from": [74, 180], "to": [87, 180], "role": "ink", "w": 2},
+    {"op": "circle", "at": [100, 60], "r": 13, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [100, 120], "r": 13, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [100, 180], "r": 13, "role": "heat", "fill": true, "w": 2},
+    {"op": "zigzag", "from": 113, "to": 385, "y": 60, "amp": 14, "teeth": 7, "role": "structure", "w": 2.4},
+    {"op": "zigzag", "from": 113, "to": 385, "y": 120, "amp": 14, "teeth": 7, "role": "structure", "w": 2.4},
+    {"op": "zigzag", "from": 113, "to": 249, "y": 180, "amp": 14, "teeth": 4, "role": "structure", "w": 2.4},
+    {"op": "line", "from": [249, 180], "to": [280, 152], "role": "heat", "w": 2.4},
+    {"op": "line", "from": [253, 187], "to": [284, 159], "role": "heat", "w": 2.4},
+    {"op": "zigzag", "from": 284, "to": 390, "y": 156, "amp": 12, "teeth": 3, "role": "structure", "w": 2.4},
+    {"op": "arrow", "from": [124, 198], "to": [140, 206], "role": "water", "w": 1.8},
+    {"op": "circle", "at": [150, 214], "r": 14, "role": "water", "fill": true, "w": 2}
+  ]
+}

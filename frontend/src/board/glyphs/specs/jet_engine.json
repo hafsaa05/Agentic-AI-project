@@ -1,0 +1,33 @@
+{
+  "name": "jet_engine",
+  "width": 460,
+  "height": 220,
+  "aliases": ["turbofan", "gas turbine engine", "aircraft engine", "turbojet"],
+  "defaults": ["intake", "fan", "compressor", "combustion_chamber", "turbine", "exhaust_nozzle", "nacelle", "thrust"],
+  "anchors": {
+    "intake": [38, 110],
+    "fan": [77, 110],
+    "compressor": [178, 110],
+    "combustion_chamber": [258, 110],
+    "turbine": [326, 110],
+    "exhaust_nozzle": [420, 110],
+    "nacelle": [230, 64],
+    "thrust": [438, 110]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[60, 58], [300, 66], [400, 86], [420, 110], [400, 134], [300, 154], [60, 162]], "role": "structure", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[130, 86], [330, 96], [360, 110], [330, 124], [130, 134]], "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [70, 66], "size": [14, 88], "rx": 3, "role": "process", "fill": true, "w": 2},
+    {"op": "line", "from": [150, 92], "to": [150, 128], "role": "water", "w": 3},
+    {"op": "line", "from": [168, 92], "to": [168, 128], "role": "water", "w": 3},
+    {"op": "line", "from": [186, 94], "to": [186, 126], "role": "water", "w": 3},
+    {"op": "line", "from": [204, 96], "to": [204, 124], "role": "water", "w": 3},
+    {"op": "lobe", "at": [258, 110], "r": [20, 34, 20, 34], "role": "heat", "fill": true, "w": 2},
+    {"op": "line", "from": [310, 96], "to": [310, 124], "role": "process", "w": 3},
+    {"op": "line", "from": [326, 96], "to": [326, 124], "role": "process", "w": 3},
+    {"op": "line", "from": [342, 98], "to": [342, 122], "role": "process", "w": 3},
+    {"op": "poly", "points": [[400, 86], [440, 96], [440, 124], [400, 134]], "role": "heat", "fill": true, "w": 2},
+    {"op": "arrow", "from": [20, 110], "to": [56, 110], "role": "water", "w": 2},
+    {"op": "arrow", "from": [424, 110], "to": [452, 110], "role": "heat", "w": 2}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "transcription",
+  "width": 480,
+  "height": 280,
+  "aliases": ["mrna synthesis", "rna polymerase", "dna to mrna", "making messenger rna"],
+  "defaults": ["dna_double_helix", "base_pair", "transcription_bubble", "rna_polymerase", "coding_strand", "template_strand", "mrna", "rna_nucleotide", "direction"],
+  "anchors": {
+    "dna_double_helix": [60, 116],
+    "base_pair": [84, 116],
+    "transcription_bubble": [190, 60],
+    "rna_polymerase": [190, 116],
+    "coding_strand": [340, 86],
+    "template_strand": [340, 142],
+    "mrna": [200, 228],
+    "rna_nucleotide": [330, 226],
+    "direction": [288, 52]
+  },
+  "shapes": [
+    {"op": "curve", "points": [[20, 96], [80, 90], [130, 100]], "role": "ink", "w": 2.6},
+    {"op": "curve", "points": [[20, 136], [80, 142], [130, 132]], "role": "ink", "w": 2.6},
+    {"op": "line", "from": [36, 95], "to": [36, 137], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [60, 92], "to": [60, 140], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [84, 91], "to": [84, 141], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [108, 94], "to": [108, 138], "role": "muted", "w": 1.5},
+    {"op": "curve", "points": [[130, 100], [176, 82], [240, 82], [290, 94], [360, 92], [430, 98]], "role": "ink", "w": 2.6},
+    {"op": "curve", "points": [[130, 132], [176, 150], [240, 150], [290, 138], [360, 140], [430, 134]], "role": "ink", "w": 2.6},
+    {"op": "line", "from": [340, 92], "to": [340, 140], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [366, 92], "to": [366, 140], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [392, 93], "to": [392, 139], "role": "muted", "w": 1.5},
+    {"op": "line", "from": [418, 95], "to": [418, 137], "role": "muted", "w": 1.5},
+    {"op": "lobe", "at": [190, 116], "r": [56, 60, 56, 60], "role": "process", "fill": true, "w": 2.4},
+    {"op": "curve", "points": [[236, 158], [250, 190], [228, 218], [186, 232], [140, 236]], "role": "heat", "w": 2.8},
+    {"op": "circle", "at": [300, 206], "r": 12, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [330, 226], "r": 12, "role": "heat", "fill": true, "w": 2},
+    {"op": "circle", "at": [356, 200], "r": 12, "role": "heat", "fill": true, "w": 2},
+    {"op": "arrow", "from": [288, 200], "to": [262, 180], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [256, 52], "to": [320, 52], "role": "abstract", "w": 2.4}
+  ]
+}

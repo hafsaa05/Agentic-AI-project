@@ -1,0 +1,26 @@
+{
+  "name": "amoeba",
+  "width": 300,
+  "height": 220,
+  "aliases": ["amoeba proteus", "protozoan", "single celled organism", "pseudopodia"],
+  "defaults": ["cell_membrane", "cytoplasm", "nucleus", "contractile_vacuole", "food_vacuole", "pseudopodium", "ectoplasm"],
+  "anchors": {
+    "cell_membrane": [150, 42],
+    "cytoplasm": [150, 162],
+    "nucleus": [150, 108],
+    "contractile_vacuole": [202, 122],
+    "food_vacuole": [108, 132],
+    "pseudopodium": [70, 88],
+    "ectoplasm": [226, 66]
+  },
+  "shapes": [
+    {"op": "blob", "points": [[150, 40], [186, 50], [214, 40], [236, 66], [218, 92], [250, 108], [244, 140], [212, 152], [194, 180], [160, 180], [128, 194], [104, 172], [74, 176], [58, 150], [78, 124], [50, 104], [64, 76], [100, 68], [120, 46]], "role": "biology", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [150, 108], "r": 22, "role": "abstract", "fill": true, "w": 2},
+    {"op": "dot", "at": [150, 108], "r": 6, "role": "abstract"},
+    {"op": "circle", "at": [202, 122], "r": 16, "role": "water", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [108, 132], "r": 14, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "dot", "at": [178, 96], "r": 4, "role": "muted"},
+    {"op": "dot", "at": [128, 158], "r": 4, "role": "muted"},
+    {"op": "dot", "at": [96, 108], "r": 4, "role": "muted"}
+  ]
+}

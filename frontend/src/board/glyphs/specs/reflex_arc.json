@@ -1,0 +1,28 @@
+{
+  "name": "reflex_arc",
+  "width": 360,
+  "height": 220,
+  "aliases": ["reflex action", "spinal reflex", "withdrawal reflex", "reflex pathway"],
+  "defaults": ["stimulus", "receptor", "sensory_neuron", "spinal_cord", "relay_neuron", "motor_neuron", "effector_muscle", "grey_matter"],
+  "anchors": {
+    "stimulus": [58, 140],
+    "receptor": [96, 168],
+    "sensory_neuron": [170, 150],
+    "spinal_cord": [286, 56],
+    "grey_matter": [300, 110],
+    "relay_neuron": [276, 110],
+    "motor_neuron": [180, 82],
+    "effector_muscle": [80, 86]
+  },
+  "shapes": [
+    {"op": "rect", "at": [24, 150], "size": [70, 44], "rx": 8, "role": "muted", "fill": true, "w": 2},
+    {"op": "zigzag", "from": 30, "to": 88, "y": 140, "amp": 8, "teeth": 3, "role": "heat", "w": 2.2},
+    {"op": "ellipse", "at": [286, 110], "r": [46, 58], "role": "structure", "fill": true, "w": 2.2},
+    {"op": "poly", "points": [[262, 74], [302, 86], [314, 110], [302, 134], [262, 146], [252, 110]], "role": "biology", "fill": true, "w": 2},
+    {"op": "tube", "points": [[100, 168], [180, 150], [240, 128]], "width": 9, "role": "water", "fill": true, "w": 1.8},
+    {"op": "dot", "at": [96, 168], "r": 6, "role": "heat"},
+    {"op": "dot", "at": [276, 110], "r": 7, "role": "abstract"},
+    {"op": "tube", "points": [[248, 96], [180, 82], [130, 86]], "width": 9, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "lobe", "at": [80, 86], "r": [22, 52, 22, 52], "role": "heat", "fill": true, "w": 2.1}
+  ]
+}

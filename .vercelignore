@@ -1,0 +1,16 @@
+# The sir-jee Vercel project builds frontend/ only. Keep secrets and everything
+# else in the repo out of the upload.
+.env
+.env.*
+!.env.example
+backend/
+deploy/
+promo-video/
+logs/
+docs/
+scripts/
+.venv/
+*.png
+!frontend/**/*.png
+frontend/node_modules/
+frontend/dist/

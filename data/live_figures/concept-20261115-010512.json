@@ -1,0 +1,190 @@
+{
+ "id": "concept-20261115-010512",
+ "topic": "the French revolution",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-15T01:05:12",
+ "caption": "French Revolution",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 408.0,
+  "caption": "French Revolution",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 6,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "French Revolution",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Third Estate (Commoners)",
+     "at": [
+      2.6,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "National Assembly",
+     "at": [
+      8.4,
+      4.5
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n4",
+     "text": "declares itself",
+     "at": [
+      3.45,
+      5.3
+     ],
+     "kind": "note",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c2",
+     "to": "c3",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "A radical social and political upheaval in France (1789‑1799) that ended the monarchy and feudal privileges.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: Third Estate (Commoners) and National Assembly.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Claims representation of the nation.",
+     "move": {
+      "n4": [
+       5.5,
+       5.3
+      ]
+     },
+     "mark": {
+      "c2": "done",
+      "c3": "active",
+      "n4": "active"
+     },
+     "show": [
+      "n4"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ]
+     ]
+    }
+   ],
+   "caption": "French Revolution"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

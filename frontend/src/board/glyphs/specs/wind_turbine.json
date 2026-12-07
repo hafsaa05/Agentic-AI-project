@@ -1,0 +1,28 @@
+{
+  "name": "wind_turbine",
+  "width": 300,
+  "height": 340,
+  "aliases": ["wind power", "wind generator", "windmill turbine", "renewable energy turbine"],
+  "defaults": ["blade", "hub", "rotor", "nacelle", "tower", "base", "wind"],
+  "anchors": {
+    "blade": [144, 30],
+    "hub": [136, 91],
+    "rotor": [180, 120],
+    "nacelle": [178, 96],
+    "generator": [178, 84],
+    "tower": [150, 200],
+    "base": [150, 304],
+    "wind": [55, 60]
+  },
+  "shapes": [
+    {"op": "poly", "points": [[136, 300], [164, 300], [158, 96], [142, 96]], "role": "structure", "fill": true, "w": 2.2},
+    {"op": "rect", "at": [116, 296], "size": [68, 16], "rx": 3, "role": "muted", "fill": true, "w": 2},
+    {"op": "rect", "at": [136, 78], "size": [56, 26], "rx": 6, "role": "muted", "fill": true, "w": 2.1},
+    {"op": "tube", "points": [[136, 86], [144, 14]], "width": 14, "role": "process", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[142, 96], [208, 134]], "width": 14, "role": "process", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[130, 96], [64, 134]], "width": 14, "role": "process", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [136, 91], "r": 12, "role": "structure", "fill": true, "w": 2},
+    {"op": "arrow", "from": [30, 60], "to": [80, 60], "role": "water", "w": 1.8},
+    {"op": "arrow", "from": [30, 200], "to": [80, 200], "role": "water", "w": 1.8}
+  ]
+}

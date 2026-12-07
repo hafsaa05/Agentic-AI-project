@@ -1,0 +1,32 @@
+{
+  "name": "greenhouse_effect",
+  "width": 400,
+  "height": 280,
+  "aliases": ["global warming", "greenhouse gases", "trapped heat", "climate change diagram"],
+  "defaults": ["sun", "incoming_solar_radiation", "atmosphere", "greenhouse_gases", "reflected_radiation", "infrared_radiation", "trapped_heat", "earth_surface"],
+  "anchors": {
+    "sun": [56, 50],
+    "incoming_solar_radiation": [116, 136],
+    "atmosphere": [200, 90],
+    "greenhouse_gases": [210, 104],
+    "reflected_radiation": [205, 146],
+    "infrared_radiation": [276, 163],
+    "trapped_heat": [320, 168],
+    "earth_surface": [200, 242]
+  },
+  "shapes": [
+    {"op": "rect", "at": [20, 80], "size": [360, 50], "rx": 14, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [20, 220], "size": [360, 44], "rx": 6, "role": "plant", "fill": true, "w": 1.9},
+    {"op": "circle", "at": [56, 50], "r": 26, "role": "energy", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [82, 66], "to": [150, 206], "role": "energy", "w": 2},
+    {"op": "arrow", "from": [180, 206], "to": [230, 86], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [230, 80], "to": [246, 40], "role": "muted", "w": 1.6},
+    {"op": "arrow", "from": [252, 120], "to": [300, 206], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [300, 206], "to": [340, 130], "role": "heat", "w": 2},
+    {"op": "dot", "at": [80, 104], "r": 5, "role": "process"},
+    {"op": "dot", "at": [140, 104], "r": 5, "role": "process"},
+    {"op": "dot", "at": [210, 104], "r": 5, "role": "process"},
+    {"op": "dot", "at": [290, 104], "r": 5, "role": "process"},
+    {"op": "dot", "at": [350, 104], "r": 5, "role": "process"}
+  ]
+}

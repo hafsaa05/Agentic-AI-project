@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Sir Jee — Promo</title>
+    <script src="assets/js/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Sora"; src: url("assets/fonts/Sora.ttf") format("truetype"); font-weight: 100 800; }
+      @font-face { font-family: "Jakarta"; src: url("assets/fonts/Jakarta.ttf") format("truetype"); font-weight: 200 800; }
+      @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf") format("truetype"); font-weight: 400 700; }
+      @font-face { font-family: "JBMono"; src: url("assets/fonts/JBMono.ttf") format("truetype"); font-weight: 100 800; }
+      @font-face { font-family: "Fraunces"; src: url("assets/fonts/FrauncesItalic.ttf") format("truetype"); font-weight: 100 900; font-style: italic; }
+      @font-face { font-family: "Nastaliq"; src: url("assets/fonts/Nastaliq.ttf") format("truetype"); font-weight: 400 700; }
+
+      :root {
+        --paper: #f6eee2;
+        --raised: #fffdfa;
+        --sunk: #ece0cd;
+        --rule: #e7dac6;
+        --ink: #1c1815;
+        --ink-body: #5b5348;
+        --muted: #6b6155;
+        --faint: #b4a996;
+        --chalk: #2b211a;
+        --chalk-dark: #17110c;
+        --orange: #e17c34;
+        --orange-dark: #b35a1b;
+        --orange-soft: rgba(225, 124, 52, 0.16);
+        --gold: #f2a93b;
+        --red: #dc4b3e;
+        --blue: #3f7fd6;
+        --teal: #2f8a7c;
+        --green: #2f8a4a;
+        --cream-on-dark: #f6eee2;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--paper); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--paper); font-family: "Jakarta", sans-serif; color: var(--ink); }
+
+      .scene { position: absolute; inset: 0; overflow: hidden; }
+      .cam { position: absolute; inset: 0; }
+      .fill { position: absolute; inset: 0; }
+      .mono { font-family: "JBMono", monospace; }
+      .light-bg { background: radial-gradient(ellipse 70% 60% at 72% 30%, rgba(225, 124, 52, 0.16) 0%, rgba(225, 124, 52, 0) 60%), radial-gradient(ellipse 90% 80% at 40% 50%, #fffaf2 0%, var(--paper) 60%, #efe1cc 100%); }
+      .dark-bg { background: radial-gradient(ellipse 70% 60% at 50% 45%, #3a2b20 0%, #221a14 55%, #17110c 100%); }
+      .dots { background-image: radial-gradient(rgba(43, 33, 26, 0.1) 1.4px, transparent 1.6px); background-size: 40px 40px; }
+      .dots-d { background-image: radial-gradient(rgba(246, 238, 226, 0.08) 1.4px, transparent 1.6px); background-size: 40px 40px; }
+
+      svg { overflow: visible; }
+      .stroke { fill: none; stroke: var(--chalk); stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: "Caveat", cursive; font-size: 36px; fill: var(--chalk); font-weight: 700; }
+      .pen-halo { fill: var(--orange); opacity: 0.35; filter: blur(6px); }
+      .pen-core { fill: var(--orange); }
+
+      /* ---------- app replica: smart board ---------- */
+      .board { position: absolute; border-radius: 30px; background: var(--chalk); padding: 14px; box-shadow: 0 50px 120px rgba(43, 33, 26, 0.28), 0 10px 30px rgba(43, 33, 26, 0.18); }
+      .board-in { position: relative; width: 100%; height: 100%; border-radius: 20px; overflow: hidden; background-color: var(--raised);
+        background-image: linear-gradient(rgba(225, 124, 52, 0.11) 1px, transparent 1px), linear-gradient(90deg, rgba(225, 124, 52, 0.11) 1px, transparent 1px); background-size: 34px 34px; }
+      .b-head { position: absolute; left: 18px; top: 16px; display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 18px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 6px 20px rgba(43, 33, 26, 0.08); z-index: 6; }
+      .b-back { font-size: 18px; color: var(--muted); padding: 6px 12px; border: 1px solid var(--rule); border-radius: 10px; }
+      .b-logo { width: 30px; height: 30px; border-radius: 8px; background: var(--chalk); display: flex; align-items: center; justify-content: center; }
+      .b-logo i { width: 12px; height: 12px; border-radius: 50%; background: var(--orange); display: block; }
+      .b-title { font-family: "Sora"; font-weight: 700; font-size: 22px; color: var(--ink); white-space: nowrap; }
+      .b-live { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: rgba(225, 124, 52, 0.1); border: 1px solid rgba(225, 124, 52, 0.4); font-family: "JBMono"; font-size: 14px; letter-spacing: 0.16em; color: var(--orange-dark); }
+      .b-live i { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); display: block; }
+      .b-speed { position: absolute; right: 18px; top: 16px; display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-radius: 18px; background: var(--raised); border: 1px solid var(--rule); z-index: 6; font-family: "JBMono"; font-size: 15px; color: var(--muted); }
+      .b-speed span { padding: 5px 10px; border: 1px solid var(--rule); border-radius: 8px; }
+      .b-speed span.on { background: #efe6d8; color: var(--ink); }
+      .b-cap { position: absolute; left: 50%; top: 92px; width: 1000px; margin-left: -500px; min-height: 92px; display: flex; align-items: center; gap: 16px; padding: 14px 22px; border-radius: 22px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 14px 40px rgba(43, 33, 26, 0.12); z-index: 6; }
+      .b-cap .av { width: 48px; height: 48px; border-radius: 50%; overflow: hidden; flex: none; border: 2px solid var(--orange); background: #f4e6d2; }
+      .b-cap .av img { width: 100%; height: 100%; object-fit: cover; }
+      .b-cap .tx { position: relative; flex: 1; height: 64px; }
+      .b-cap .tx .q { position: absolute; left: 0; top: 0; font-family: "Caveat"; font-weight: 600; font-size: 32px; line-height: 1; color: var(--ink); white-space: nowrap; }
+      .b-cap .tx .sub { position: absolute; left: 0; bottom: 0; font-family: "JBMono"; font-size: 13px; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+      .b-cap .tx .sub b { color: var(--orange-dark); font-weight: 600; }
+      .b-ctrl { position: absolute; left: 50%; bottom: 18px; margin-left: -120px; width: 240px; display: flex; gap: 10px; align-items: center; justify-content: center; padding: 10px; border-radius: 22px; background: var(--raised); border: 1px solid var(--rule); z-index: 6; }
+      .b-ctrl .pp { padding: 12px 26px; border-radius: 14px; background: var(--chalk); color: #fff; font-family: "Sora"; font-weight: 700; font-size: 18px; white-space: nowrap; }
+      .b-ctrl .rp { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--rule); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 20px; }
+      .b-chat { position: absolute; left: 18px; bottom: 18px; padding: 12px 22px; border-radius: 16px; background: var(--raised); border: 1px solid var(--rule); font-size: 18px; color: var(--muted); z-index: 6; }
+      .b-mic { position: absolute; right: 18px; bottom: 18px; padding: 12px 20px; border-radius: 16px; background: var(--raised); border: 1px solid rgba(225, 124, 52, 0.4); font-size: 17px; color: var(--orange-dark); font-weight: 600; z-index: 6; }
+
+      /* ---------- S1 lesson hook ---------- */
+      #s1-board { left: 56px; top: 64px; width: 1350px; height: 930px; }
+      #s1-title { position: absolute; left: 70px; top: 230px; font-family: "Sora"; font-weight: 800; font-size: 54px; letter-spacing: -0.03em; color: var(--ink); white-space: nowrap; }
+      #s1-ul { position: absolute; left: 66px; top: 296px; width: 560px; height: 30px; }
+      #s1-notes { position: absolute; left: 76px; top: 360px; width: 520px; }
+      .note { font-family: "Caveat"; font-weight: 700; font-size: 40px; line-height: 1.25; color: var(--ink); margin-bottom: 26px; white-space: nowrap; }
+      .note b { font-weight: 700; }
+      .note .bl { color: var(--blue); }
+      .note .rd { color: var(--red); }
+      #s1-art { position: absolute; left: 600px; top: 205px; width: 640px; height: 640px; }
+      #s1-teacher { position: absolute; left: 1340px; bottom: -6px; width: 600px; height: 826px; }
+      #s1-teacher img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 30px 40px rgba(43, 33, 26, 0.3)); }
+      #s1-talk { position: absolute; left: 1490px; top: 120px; display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-radius: 999px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 12px 30px rgba(43, 33, 26, 0.14); font-family: "Sora"; font-weight: 700; font-size: 20px; color: var(--ink); white-space: nowrap; }
+      #s1-talk .bars { display: flex; gap: 4px; align-items: center; height: 24px; }
+      #s1-talk .bars i { width: 4px; height: 24px; border-radius: 2px; background: var(--orange); display: block; }
+
+      /* ---------- S2 reveal (dark accent) ---------- */
+      .slam { position: absolute; left: 0; right: 0; display: flex; justify-content: center; gap: 30px; font-family: "Sora"; font-weight: 800; letter-spacing: -0.045em; color: var(--cream-on-dark); }
+      .slam span { display: inline-block; }
+      .slam .o { color: var(--orange); }
+      #s2-l1 { top: 300px; font-size: 128px; }
+      #s2-l2 { top: 330px; font-size: 150px; }
+      #s2-live { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Sora"; font-weight: 800; font-size: 420px; letter-spacing: -0.07em; color: var(--cream-on-dark); text-shadow: 0 20px 60px rgba(23, 17, 12, 0.35); }
+      #s2-thumb { position: absolute; right: 120px; bottom: 120px; width: 420px; height: 290px; border-radius: 18px; background: var(--chalk); padding: 8px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); }
+      #s2-thumb .board-in { background-size: 18px 18px; }
+
+      /* ---------- S3 brand ---------- */
+      #s3-urdu { position: absolute; left: 0; right: 0; top: 50px; text-align: center; font-family: "Nastaliq"; direction: rtl; font-size: 420px; line-height: 1.7; color: rgba(225, 124, 52, 0.12); }
+      #s3-left { position: absolute; left: 170px; top: 220px; width: 1100px; }
+      #s3-eyebrow { display: inline-flex; gap: 14px; align-items: center; padding: 12px 24px; border-radius: 999px; background: rgba(225, 124, 52, 0.12); border: 1px solid rgba(225, 124, 52, 0.35); font-family: "JBMono"; font-size: 20px; letter-spacing: 0.2em; color: var(--orange-dark); text-transform: uppercase; }
+      #s3-title { font-family: "Sora"; font-weight: 800; font-size: 250px; letter-spacing: -0.06em; line-height: 0.95; color: var(--ink); margin-top: 22px; white-space: nowrap; }
+      #s3-sub { font-family: "Sora"; font-weight: 700; font-size: 78px; letter-spacing: -0.035em; color: var(--ink); margin-top: 10px; display: flex; gap: 22px; white-space: nowrap; }
+      #s3-hl { position: relative; display: inline-block; color: var(--orange); }
+      #s3-hl-rot { position: absolute; left: -6px; right: -6px; bottom: 6px; height: 34px; transform: rotate(-1.4deg); }
+      #s3-hl-bar { display: block; width: 100%; height: 100%; border-radius: 4px; background: rgba(225, 124, 52, 0.28); transform-origin: 0 50%; }
+      #s3-hl-t { position: relative; }
+      #s3-chips { display: flex; gap: 16px; margin-top: 46px; flex-wrap: wrap; width: 1000px; }
+      .chip { display: inline-flex; align-items: center; gap: 12px; padding: 16px 28px; border-radius: 999px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 10px 30px rgba(43, 33, 26, 0.1); font-family: "Jakarta"; font-weight: 700; font-size: 28px; color: var(--ink); }
+      .chip i { width: 12px; height: 12px; border-radius: 50%; background: var(--orange); display: inline-block; }
+      #s3-av-wrap { position: absolute; right: 120px; bottom: 0; width: 600px; height: 830px; }
+      #s3-av { width: 100%; height: 100%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 30px 50px rgba(43, 33, 26, 0.3)); }
+      #s3-halo { position: absolute; right: 60px; bottom: -120px; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(circle, rgba(225, 124, 52, 0.3), rgba(225, 124, 52, 0) 65%); }
+
+      /* ---------- S4 problem ---------- */
+      #s4-strip { position: absolute; left: 0; top: 0; height: 100%; width: 5760px; display: flex; }
+      .pain { position: relative; width: 1920px; height: 100%; display: flex; align-items: center; justify-content: center; }
+      .card { position: relative; width: 1360px; height: 680px; border-radius: 40px; padding: 72px 84px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 40px 100px rgba(43, 33, 26, 0.16); overflow: hidden; }
+      .card .tag { display: inline-flex; align-items: center; gap: 12px; font-family: "JBMono"; font-size: 18px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); }
+      .card .tag i { width: 10px; height: 10px; border-radius: 50%; background: var(--red); display: inline-block; }
+      .card h3 { font-family: "Sora"; font-weight: 800; font-size: 74px; letter-spacing: -0.035em; line-height: 1.02; color: var(--ink); margin-top: 26px; max-width: 680px; }
+      .card p { font-size: 30px; line-height: 1.4; color: var(--ink-body); margin-top: 22px; max-width: 620px; }
+      .card .viz { position: absolute; right: 70px; top: 70px; bottom: 70px; width: 470px; }
+      .num { white-space: nowrap; font-family: "Sora"; font-weight: 800; font-size: 70px; color: var(--red); letter-spacing: -0.04em; }
+      .bars { position: absolute; left: 0; right: 0; bottom: 0; height: 320px; display: flex; align-items: flex-end; gap: 34px; padding: 0 20px; }
+      .bar { flex: 1; border-radius: 14px 14px 4px 4px; background: linear-gradient(180deg, var(--red), rgba(220, 75, 62, 0.3)); transform-origin: 50% 100%; position: relative; }
+      .bar span { position: absolute; top: -44px; left: 0; right: 0; text-align: center; font-family: "JBMono"; font-size: 20px; color: var(--ink-body); }
+      .dotgrid { display: grid; grid-template-columns: repeat(15, 22px); gap: 9px; position: absolute; right: 0; top: 50%; margin-top: -235px; }
+      .dotgrid i { width: 22px; height: 22px; border-radius: 50%; background: rgba(43, 33, 26, 0.18); display: block; }
+      .dotgrid i.me { background: var(--orange); box-shadow: 0 0 14px var(--orange); }
+      .wall { position: absolute; inset: 0; overflow: hidden; border-radius: 18px; background: #f7f1e8; mask-image: linear-gradient(180deg, transparent, #000 15%, #000 85%, transparent); -webkit-mask-image: linear-gradient(180deg, transparent, #000 15%, #000 85%, transparent); }
+      .wall-in { position: absolute; left: 24px; right: 24px; top: 0; }
+      .wall-in i { display: block; height: 14px; border-radius: 7px; background: rgba(43, 33, 26, 0.16); margin: 0 0 16px 0; }
+
+      /* ---------- S5 how ---------- */
+      #s5-title { position: absolute; left: 0; right: 0; top: 150px; text-align: center; font-family: "Sora"; font-weight: 800; font-size: 76px; letter-spacing: -0.04em; color: var(--ink); }
+      #s5-title em { font-family: "Fraunces"; font-style: italic; font-weight: 500; color: var(--orange); }
+      #s5-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+      .node { position: absolute; width: 470px; border-radius: 34px; padding: 34px 36px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 30px 70px rgba(43, 33, 26, 0.14); }
+      .node.dk { background: var(--chalk); border-color: var(--chalk); }
+      .node .n { font-family: "JBMono"; font-size: 18px; letter-spacing: 0.22em; color: var(--orange-dark); }
+      .node h4 { font-family: "Sora"; font-weight: 800; font-size: 44px; letter-spacing: -0.03em; color: var(--ink); margin-top: 12px; line-height: 1.05; }
+      .node.dk h4 { color: var(--cream-on-dark); }
+      .node.dk .n { color: var(--orange); }
+      .node .inp { margin-top: 22px; padding: 18px 20px; border-radius: 16px; background: #fff; border: 2px solid rgba(225, 124, 52, 0.55); font-family: "JBMono"; font-size: 19px; color: var(--ink); white-space: nowrap; overflow: hidden; height: 64px; }
+      .caret { display: inline-block; width: 11px; height: 24px; background: var(--orange); vertical-align: -5px; margin-left: 3px; }
+      .agent { display: flex; align-items: center; gap: 14px; margin-top: 14px; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.07); font-size: 24px; font-weight: 700; color: var(--cream-on-dark); }
+      .agent i { width: 34px; height: 34px; border-radius: 10px; background: rgba(225, 124, 52, 0.22); border: 1px solid rgba(225, 124, 52, 0.7); display: inline-block; }
+      .agent b { margin-left: auto; font-family: "JBMono"; font-size: 15px; color: var(--orange); font-weight: 500; letter-spacing: 0.1em; }
+      .mini-board { margin-top: 20px; height: 150px; border-radius: 16px; position: relative; overflow: hidden; border: 6px solid var(--chalk); background-color: var(--raised); background-image: linear-gradient(rgba(225, 124, 52, 0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(225, 124, 52, 0.12) 1px, transparent 1px); background-size: 18px 18px; }
+
+      /* ---------- S6 live board ---------- */
+      #s6-board { left: 90px; top: 70px; width: 1740px; height: 940px; }
+      #s6-strip { position: absolute; left: 0; top: 200px; height: 600px; width: 5136px; display: flex; }
+      .panel { position: relative; width: 1712px; height: 600px; flex: none; }
+      .panel svg { position: absolute; left: 0; top: 0; width: 1712px; height: 600px; }
+      #s6-stat { position: absolute; right: 40px; top: 200px; z-index: 6; font-family: "JBMono"; font-size: 15px; letter-spacing: 0.14em; color: var(--muted); text-align: right; white-space: pre; line-height: 26px; }
+
+      /* ---------- S7 features ---------- */
+      #s7-head { position: absolute; left: 150px; top: 120px; font-family: "Sora"; font-weight: 800; font-size: 72px; letter-spacing: -0.04em; color: var(--ink); }
+      #s7-head em { font-family: "Fraunces"; font-style: italic; font-weight: 500; color: var(--orange); }
+      #s7-grid { position: absolute; left: 150px; top: 250px; width: 1620px; height: 700px; display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 26px; }
+      .fcard { position: relative; border-radius: 32px; background: var(--raised); border: 1px solid var(--rule); box-shadow: 0 24px 60px rgba(43, 33, 26, 0.1); padding: 36px 40px; overflow: hidden; }
+      .fcard.dk { background: var(--chalk); border-color: var(--chalk); }
+      .fcard .k { font-family: "JBMono"; font-size: 16px; letter-spacing: 0.22em; color: var(--orange-dark); text-transform: uppercase; }
+      .fcard h5 { font-family: "Sora"; font-weight: 800; font-size: 40px; letter-spacing: -0.03em; line-height: 1.08; color: var(--ink); margin-top: 12px; }
+      .fcard.dk h5 { color: var(--cream-on-dark); }
+      .fcard.dk .k { color: var(--orange); }
+      .wave { position: absolute; left: 40px; right: 40px; bottom: 40px; height: 130px; display: flex; align-items: center; gap: 7px; }
+      .wave i { flex: 1; height: 100%; border-radius: 6px; background: var(--orange); display: block; transform-origin: 50% 50%; }
+      .ring { position: absolute; right: 40px; bottom: 34px; width: 190px; height: 190px; }
+      .ringnum { position: absolute; right: 40px; bottom: 34px; width: 190px; height: 190px; display: flex; align-items: center; justify-content: center; font-family: "Sora"; font-weight: 800; font-size: 52px; color: var(--ink); letter-spacing: -0.03em; }
+      .lang { position: absolute; left: 40px; right: 40px; bottom: 36px; height: 120px; }
+      .lang div { position: absolute; left: 0; right: 0; bottom: 0; }
+      .lang .en { font-family: "Fraunces"; font-style: italic; font-size: 54px; color: var(--cream-on-dark); }
+      .lang .ur { font-family: "Nastaliq"; font-size: 54px; color: var(--orange); direction: rtl; text-align: left; line-height: 2.2; }
+      .clock { position: absolute; right: 40px; bottom: 34px; width: 170px; height: 170px; }
+      .exams { position: absolute; left: 40px; right: 40px; bottom: 36px; display: flex; flex-wrap: wrap; gap: 10px; }
+      .exams span { padding: 10px 18px; border-radius: 999px; border: 1px solid var(--rule); font-family: "JBMono"; font-size: 18px; font-weight: 600; color: var(--ink); background: #fff; }
+      .cert { position: absolute; right: 36px; bottom: 30px; width: 250px; height: 170px; border-radius: 14px; background: #fff8ee; border: 2px solid #e7c9a2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+      .cert b { font-family: "Fraunces"; font-style: italic; font-size: 30px; color: var(--ink); font-weight: 600; }
+      .cert span { font-family: "JBMono"; font-size: 13px; letter-spacing: 0.2em; color: var(--muted); }
+      .seal { width: 46px; height: 46px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 6px rgba(225, 124, 52, 0.2); }
+
+      /* ---------- S8 price (dark accent) ---------- */
+      #s8-head { position: absolute; left: 160px; top: 190px; font-family: "Sora"; font-weight: 800; font-size: 84px; letter-spacing: -0.045em; line-height: 1.02; color: var(--cream-on-dark); width: 1600px; }
+      #s8-head em { font-family: "Fraunces"; font-style: italic; font-weight: 500; color: var(--orange); }
+      .crow { position: absolute; left: 160px; width: 1600px; height: 150px; }
+      .crow .lab { font-family: "Jakarta"; font-weight: 700; font-size: 32px; color: var(--cream-on-dark); }
+      .crow .lab small { font-family: "JBMono"; font-size: 17px; letter-spacing: 0.18em; color: rgba(246, 238, 226, 0.5); margin-left: 16px; font-weight: 500; }
+      .crow .track { position: absolute; left: 0; top: 56px; width: 1200px; height: 64px; border-radius: 16px; background: rgba(246, 238, 226, 0.08); }
+      .crow .fillb { position: absolute; left: 0; top: 0; height: 100%; border-radius: 16px; transform-origin: 0 50%; }
+      .crow .val { position: absolute; left: 1240px; top: 52px; font-family: "Sora"; font-weight: 800; font-size: 60px; letter-spacing: -0.035em; white-space: nowrap; }
+
+      /* ---------- S9 flurry ---------- */
+      .fl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+      .fl b { font-family: "Sora"; font-weight: 800; font-size: 300px; letter-spacing: -0.06em; line-height: 1; display: block; }
+      .fl.paper { background: var(--paper); color: var(--ink); }
+      .fl.dark { background: var(--chalk); color: var(--cream-on-dark); }
+      .fl.org { background: var(--orange); color: var(--chalk-dark); }
+      .fl .ur { font-family: "Nastaliq"; font-size: 250px; font-weight: 700; line-height: 2; letter-spacing: 0; }
+
+      /* ---------- S10 lockup ---------- */
+      #s10-lock { position: absolute; left: 0; right: 0; top: 220px; display: flex; flex-direction: column; align-items: center; }
+      #s10-mark { display: flex; align-items: center; gap: 40px; }
+      #s10-face { width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid var(--orange); box-shadow: 0 20px 60px rgba(225, 124, 52, 0.35); background: #f4e6d2; }
+      #s10-face img { width: 100%; height: 100%; object-fit: cover; }
+      #s10-word { font-family: "Sora"; font-weight: 800; font-size: 210px; letter-spacing: -0.06em; color: var(--ink); line-height: 1; white-space: nowrap; }
+      #s10-word .o { color: var(--orange); }
+      #s10-rule { width: 980px; height: 4px; margin-top: 34px; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--orange), transparent); transform-origin: 50% 50%; }
+      #s10-tag { margin-top: 30px; font-family: "Fraunces"; font-style: italic; font-weight: 500; font-size: 48px; color: var(--ink-body); }
+      #s10-row { display: flex; gap: 26px; margin-top: 56px; align-items: center; }
+      #s10-url { display: flex; align-items: center; gap: 18px; height: 92px; padding: 0 36px; border-radius: 999px; background: #fff; border: 1px solid var(--rule); box-shadow: 0 16px 40px rgba(43, 33, 26, 0.12); width: 640px; }
+      #s10-url .lock { width: 22px; height: 26px; position: relative; flex: none; }
+      #s10-url-t { font-family: "JBMono"; font-size: 36px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; }
+      #s10-cta { height: 92px; padding: 0 44px; border-radius: 999px; background: var(--chalk); color: #fff; display: flex; align-items: center; gap: 16px; font-family: "Sora"; font-weight: 800; font-size: 34px; letter-spacing: -0.02em; box-shadow: 0 20px 50px rgba(43, 33, 26, 0.3); white-space: nowrap; }
+      #s10-cta span { color: var(--orange); }
+      #s10-note { margin-top: 22px; font-family: "JBMono"; font-size: 18px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+      #s10-credit { position: absolute; left: 0; right: 0; bottom: 118px; display: flex; justify-content: center; align-items: center; gap: 18px; font-family: "Jakarta"; font-size: 34px; color: var(--ink-body); }
+      #s10-credit b { color: var(--ink); font-weight: 800; font-family: "Sora"; letter-spacing: -0.01em; }
+      #s10-credit i { width: 40px; height: 3px; background: var(--orange); display: inline-block; border-radius: 2px; }
+
+      /* ---------- HUD + overlays ---------- */
+      #hud { position: absolute; inset: 0; z-index: 90; color: rgba(28, 24, 21, 0.7); pointer-events: none; }
+      #hud.dark { color: rgba(246, 238, 226, 0.8); }
+      #hud .mono { font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em; font-size: 15px; }
+      .cm { position: absolute; width: 28px; height: 28px; border-color: currentColor; border-style: solid; border-width: 0; }
+      .cm.tl { left: 34px; top: 34px; border-left-width: 2px; border-top-width: 2px; }
+      .cm.tr { right: 34px; top: 34px; border-right-width: 2px; border-top-width: 2px; }
+      .cm.bl { left: 34px; bottom: 34px; border-left-width: 2px; border-bottom-width: 2px; }
+      .cm.br { right: 34px; bottom: 34px; border-right-width: 2px; border-bottom-width: 2px; }
+      .hud-tl, .hud-tr { position: absolute; top: 56px; white-space: pre; }
+      .hud-tl { left: 76px; }
+      .hud-tr { right: 76px; }
+      #rec { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--orange); margin-right: 12px; vertical-align: 1px; }
+      #hbar { position: absolute; left: 660px; bottom: 62px; width: 600px; height: 4px; background: rgba(28, 24, 21, 0.12); border-radius: 2px; }
+      #hud.dark #hbar { background: rgba(246, 238, 226, 0.18); }
+      #hfill { position: absolute; left: 0; top: 0; height: 100%; width: 0; background: var(--orange); border-radius: 2px; }
+      #hdot { position: absolute; top: 2px; left: 0; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-radius: 50%; background: var(--orange); }
+      .hud-bl { position: absolute; left: 76px; bottom: 54px; white-space: pre; }
+      .hud-br { position: absolute; right: 76px; bottom: 54px; white-space: pre; }
+
+      #streak { position: absolute; top: 0; left: 0; width: 700px; height: 100%; z-index: 80; opacity: 0;
+        background: linear-gradient(90deg, transparent 0%, rgba(255, 190, 130, 0) 20%, rgba(255, 214, 170, 0.9) 50%, rgba(255, 190, 130, 0) 80%, transparent 100%); filter: blur(18px); }
+      #flash { position: absolute; inset: 0; z-index: 81; background: #fff8ee; opacity: 0; }
+      #vignette { position: absolute; inset: 0; z-index: 82; pointer-events: none; background: radial-gradient(ellipse 80% 75% at 50% 50%, transparent 60%, rgba(120, 80, 40, 0.18) 100%); }
+      #grain { position: absolute; inset: -100px; z-index: 83; opacity: 0.05; mix-blend-mode: multiply; pointer-events: none;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="64.6875" data-width="1920" data-height="1080" data-fps="30">
+      <!-- ============ S1 · THE LESSON (B0–B38) — app replica, tutor teaches the heart in Urdu ============ -->
+      <section id="s1" class="clip scene light-bg" data-start="0" data-duration="17.8125" data-track-index="1">
+        <div id="s1-cam" class="cam">
+          <div id="s1-board" class="board">
+            <div class="board-in">
+              <div class="b-head"><span class="b-back">← Back</span><span class="b-logo"><i></i></span><span class="b-title">How the Heart Pumps Blood</span><span class="b-live"><i></i>LIVE</span><span class="b-live" style="font-family: Jakarta; letter-spacing: 0.04em; font-weight: 700">Urdu · <span style="font-family: Nastaliq; font-size: 15px">اردو</span></span></div>
+              <div class="b-speed">Speed <span>0.5x</span><span class="on">1x</span><span>1.5x</span><span>2x</span></div>
+              <div class="b-cap" id="s1-cap">
+                <div class="av"><img src="assets/img/sirjee-face.png" alt="" /></div>
+                <div class="tx">
+                  <div class="q s1q">"Aaiye dekhte hain, aap ka dil khoon kaise pump karta hai."</div>
+                  <div class="q s1q">"Asal mein yeh do pump hain, jo saath saath kaam karte hain."</div>
+                  <div class="q s1q">"Daayan hissa istemaal shuda, neela khoon phephron tak bhejta hai."</div>
+                  <div class="q s1q">"Aur baayan hissa taaza, laal khoon poore jism mein pump karta hai."</div>
+                  <div class="sub">Dil · The heart · <b>voice narrating in Urdu</b></div>
+                </div>
+              </div>
+              <div id="s1-title">The Heart: Two Pumps</div>
+              <svg id="s1-ul" viewBox="0 0 560 30"><path id="s1-ulp" class="stroke" d="M4 18 C 140 8, 320 24, 556 12" style="stroke: #e17c34" stroke-width="6" /></svg>
+              <div id="s1-notes">
+                <div class="note s1n"><b>①</b> Do pump, aik deewar</div>
+                <div class="note s1n"><b>②</b> Daayan hissa <span class="bl">→ phephre</span></div>
+                <div class="note s1n"><b>③</b> Baayan hissa <span class="rd">→ poora jism</span></div>
+              </div>
+              <div id="s1-art">
+                <svg id="heart" viewBox="0 0 800 800" width="640" height="640">
+                  <g id="heart-beat">
+                    <path id="hf-r1" d="M330 260 C250 270 215 360 240 410 C300 400 380 405 440 420 L440 330 C400 280 370 262 330 260 Z" fill="rgba(63,127,214,0.28)" opacity="0" />
+                    <path id="hf-r2" d="M240 410 C255 560 360 650 440 700 L440 420 C380 405 300 400 240 410 Z" fill="rgba(63,127,214,0.22)" opacity="0" />
+                    <path id="hf-l1" d="M545 265 C600 280 630 350 625 410 C570 400 500 405 440 420 L440 330 C480 290 510 270 545 265 Z" fill="rgba(220,75,62,0.28)" opacity="0" />
+                    <path id="hf-l2" d="M625 410 C610 560 520 640 440 700 L440 420 C500 405 570 400 625 410 Z" fill="rgba(220,75,62,0.22)" opacity="0" />
+                    <path class="stroke ho" d="M330 260 C250 270 215 360 235 450 C255 560 360 650 440 700" />
+                    <path class="stroke ho" d="M440 700 C520 640 610 560 620 440 C630 350 600 280 545 265" />
+                    <path class="stroke ho" d="M330 260 C390 250 420 300 440 330 C470 295 505 268 545 265" />
+                    <path class="stroke hw" d="M440 330 C445 450 440 560 440 690" />
+                    <path class="stroke hw" d="M240 410 C300 400 380 405 440 420" />
+                    <path class="stroke hw" d="M440 420 C500 405 570 400 625 410" />
+                    <path class="stroke hw" d="M305 405 L330 445 L355 405" stroke-width="3.5" />
+                    <path class="stroke hw" d="M510 405 L535 445 L560 405" stroke-width="3.5" />
+                    <path class="stroke hr" d="M285 262 L285 100" style="stroke: #2d5fa8" />
+                    <path class="stroke hr" d="M325 256 L325 100" style="stroke: #2d5fa8" />
+                    <path class="stroke hr" d="M400 340 C395 280 380 230 330 205 L225 200" style="stroke: #2d5fa8" />
+                    <path class="stroke hr" d="M440 345 C435 280 410 245 340 245 L225 244" style="stroke: #2d5fa8" />
+                    <path class="stroke hl2" d="M600 300 L715 280" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M606 335 L718 345" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M455 330 C450 200 480 120 560 120 C630 120 660 170 660 240 L660 330" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M495 330 C492 220 515 160 560 160 C605 160 622 190 622 240 L622 330" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M518 128 L505 58" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M560 120 L560 48" style="stroke: #b5352b" />
+                    <path class="stroke hl2" d="M602 126 L618 56" style="stroke: #b5352b" />
+                    <path id="flow-blue" d="M305 100 L305 350 L330 425 L340 580 L420 340 L380 240 L225 222" fill="none" stroke="#3f7fd6" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 22" opacity="0" />
+                    <path id="flow-red" d="M715 310 L560 340 L535 425 L520 580 L475 330 L475 200 L560 140 L641 180 L641 330" fill="none" stroke="#dc4b3e" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 22" opacity="0" />
+                  </g>
+                  <g class="hlab" id="lab-rp"><text class="lbl" x="250" y="770" style="fill: #2d5fa8">daayan pump</text></g>
+                  <g class="hlab" id="lab-lp"><text class="lbl" x="480" y="770" style="fill: #b5352b">baayan pump</text></g>
+                  <g class="hlab" id="lab-lungs"><path class="stroke" d="M215 220 L120 220" stroke-width="3" style="stroke: #2d5fa8" /><text class="lbl" x="-60" y="232" style="fill: #2d5fa8">phephron tak</text></g>
+                  <g class="hlab" id="lab-body"><path class="stroke" d="M560 40 L640 0" stroke-width="3" style="stroke: #b5352b" /><text class="lbl" x="640" y="10" style="fill: #b5352b">poore jism tak</text></g>
+                  <g id="pen1"><circle class="pen-halo" r="15" /><circle class="pen-core" r="6" /></g>
+                </svg>
+              </div>
+              <div class="b-ctrl"><span class="pp">❚❚ Pause</span><span class="rp">↺</span></div>
+              <div class="b-chat">💬 Chat</div>
+              <div class="b-mic">🎤 Ask Sir Jee anything</div>
+            </div>
+          </div>
+          <div id="s1-teacher"><img src="assets/img/sirjee-point.png" alt="Sir Jee" /></div>
+          <div id="s1-talk"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span>Sir Jee is teaching</div>
+          <div id="s1-veil" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,17,12,0) 30%, rgba(23,17,12,0.82) 100%); opacity: 0"></div>
+          <div id="s1-slam" class="slam" style="top: 800px; font-size: 120px"><span>No</span><span>human</span><span>drew</span><span>that.</span></div>
+        </div>
+      </section>
+
+      <!-- ============ S2 · REVEAL (B38–B45) — dark accent ============ -->
+      <section id="s2" class="clip scene dark-bg" data-start="17.8125" data-duration="3.28125" data-track-index="1">
+        <div class="fill dots-d"></div>
+        <div id="s2-cam" class="cam">
+          <div id="s2-thumb"><div class="board-in"><svg viewBox="0 0 800 800" width="270" height="270" style="position: absolute; left: 70px; top: 8px"><path class="stroke s2h" d="M330 260 C250 270 215 360 235 450 C255 560 360 650 440 700" stroke-width="9" /><path class="stroke s2h" d="M440 700 C520 640 610 560 620 440 C630 350 600 280 545 265" stroke-width="9" /><path class="stroke s2h" d="M330 260 C390 250 420 300 440 330 C470 295 505 268 545 265" stroke-width="9" /><path class="stroke s2h" d="M455 330 C450 200 480 120 560 120 C630 120 660 170 660 240 L660 330" stroke-width="9" style="stroke: #b5352b" /></svg></div></div>
+          <div id="s2-l2" class="slam"><span>Your</span><span class="o">AI</span><span class="o">tutor</span><span>did.</span></div>
+          <div id="s2-live">LIVE.</div>
+        </div>
+      </section>
+
+      <!-- ============ S3 · MEET SIR JEE (B45–B54) ============ -->
+      <section id="s3" class="clip scene light-bg" data-start="21.09375" data-duration="4.21875" data-track-index="1">
+        <div class="fill dots"></div>
+        <div id="s3-cam" class="cam">
+          <div id="s3-urdu">سر جی</div>
+          <div id="s3-halo"></div>
+          <div id="s3-av-wrap"><img id="s3-av" src="assets/img/sirjee-point.png" alt="Sir Jee" /></div>
+          <div id="s3-left">
+            <div id="s3-eyebrow">For MDCAT &amp; ECAT aspirants</div>
+            <div id="s3-title">Sir Jee.</div>
+            <div id="s3-sub"><span>Your</span><span id="s3-hl"><span id="s3-hl-rot"><span id="s3-hl-bar"></span></span><span id="s3-hl-t">AI Tutor.</span></span></div>
+            <div id="s3-chips">
+              <span class="chip"><i></i>Draws live</span>
+              <span class="chip"><i></i>Talks back</span>
+              <span class="chip"><i></i>Urdu + English</span>
+              <span class="chip"><i></i>Quizzes you</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S4 · THE PROBLEM (B54–B68) ============ -->
+      <section id="s4" class="clip scene light-bg" data-start="25.3125" data-duration="6.5625" data-track-index="1">
+        <div class="fill dots"></div>
+        <div id="s4-cam" class="cam">
+          <div id="s4-strip" data-layout-allow-overflow>
+            <div class="pain">
+              <div class="card">
+                <div class="tag"><i></i>Problem 01 · Private tutors</div>
+                <h3>Great tutors cost a fortune.</h3>
+                <p>Rs 15,000 – 50,000+ a month. Out of reach for most families.</p>
+                <div class="viz">
+                  <div class="num"><span id="c1-num">Rs 0</span></div>
+                  <div class="mono" style="font-size: 20px; color: var(--muted); letter-spacing: 0.2em; margin-top: 6px">PER MONTH</div>
+                  <div class="bars"><div class="bar c1b" style="height: 30%"><span>15k</span></div><div class="bar c1b" style="height: 60%"><span>30k</span></div><div class="bar c1b" style="height: 100%"><span>50k+</span></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="pain">
+              <div class="card">
+                <div class="tag"><i></i>Problem 02 · Academies</div>
+                <h3>One teacher. Three hundred students.</h3>
+                <p>Fall behind once, and the class never waits for you.</p>
+                <div class="viz"><div id="c2-grid" class="dotgrid"></div></div>
+              </div>
+            </div>
+            <div class="pain">
+              <div class="card">
+                <div class="tag"><i></i>Problem 03 · Chatbots</div>
+                <h3>Walls of text. Forgotten by morning.</h3>
+                <p>Plain words don't stick the night before a test.</p>
+                <div class="viz"><div class="wall"><div id="c3-wall" class="wall-in"></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S5 · HOW IT WORKS (B68–B76) ============ -->
+      <section id="s5" class="clip scene light-bg" data-start="31.875" data-duration="3.75" data-track-index="1">
+        <div class="fill dots"></div>
+        <div id="s5-cam" class="cam">
+          <div id="s5-title">Type a topic. <em>Watch it come alive.</em></div>
+          <svg id="s5-svg" viewBox="0 0 1920 1080">
+            <path id="s5-p1" class="stroke" d="M640 640 C690 640 690 640 735 640" style="stroke: #e17c34" stroke-width="5" />
+            <path id="s5-p2" class="stroke" d="M1205 640 C1250 640 1250 640 1295 640" style="stroke: #e17c34" stroke-width="5" />
+            <circle id="s5-e1" r="10" fill="#e17c34" cx="640" cy="640" opacity="0" />
+            <circle id="s5-e2" r="10" fill="#e17c34" cx="1205" cy="640" opacity="0" />
+          </svg>
+          <div class="node" id="s5-n1" style="left: 160px; top: 440px">
+            <div class="n">01 · YOU</div>
+            <h4>Type any topic</h4>
+            <div class="inp"><span id="s5-typed"></span><span class="caret"></span></div>
+          </div>
+          <div class="node dk" id="s5-n2" style="left: 735px; top: 380px">
+            <div class="n">02 · 3 AI AGENTS</div>
+            <h4>Research, plan &amp; draw</h4>
+            <div class="agent s5a"><i></i>Research<b>SEARCH</b></div>
+            <div class="agent s5a"><i></i>Lesson<b>DRAW</b></div>
+            <div class="agent s5a"><i></i>Quiz<b>MCQ</b></div>
+          </div>
+          <div class="node" id="s5-n3" style="left: 1295px; top: 410px">
+            <div class="n">03 · SIR JEE</div>
+            <h4>Draws, talks &amp; quizzes</h4>
+            <div class="mini-board">
+              <svg viewBox="0 0 400 150" width="386" height="138">
+                <path id="s5-mini2" class="stroke" d="M20 120 L380 120" stroke-width="2.5" style="stroke: rgba(43,33,26,0.5)" />
+                <path id="s5-mini" class="stroke" d="M30 120 Q 140 -20 250 120" stroke-width="3.5" style="stroke: #e17c34" />
+                <text id="s5-mini-t" class="lbl" x="270" y="60" style="font-size: 30px">45°!</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S6 · LIVE BOARD MONTAGE (B76–B100) ============ -->
+      <section id="s6" class="clip scene light-bg" data-start="35.625" data-duration="11.25" data-track-index="1">
+        <div id="s6-cam" class="cam">
+          <div id="s6-board" class="board">
+            <div class="board-in">
+              <div class="b-head"><span class="b-back">← Back</span><span class="b-logo"><i></i></span><span class="b-title" style="position: relative; width: 420px; height: 28px"><span class="tp" style="position: absolute; left: 0; top: 0">Projectile Motion</span><span class="tp" style="position: absolute; left: 0; top: 0">Four-Stroke Engine</span><span class="tp" style="position: absolute; left: 0; top: 0">Atomic Spectra</span></span><span class="b-live"><i></i>LIVE</span></div>
+              <div class="b-speed">Speed <span>0.5x</span><span class="on">1x</span><span>1.5x</span><span>2x</span></div>
+              <div class="b-cap">
+                <div class="av"><img src="assets/img/sirjee-face.png" alt="" /></div>
+                <div class="tx">
+                  <div class="q cp">"Same speed, different angles — 45° flies the farthest."</div>
+                  <div class="q cp">"Intake, compress, ignite, exhaust — two turns of the crank."</div>
+                  <div class="q cp">"Fall from n = 3 to n = 2 — out flies a red 656 nm photon."</div>
+                  <div class="sub"><span id="s6-sub">ECAT Physics</span> · <b>voice narrating</b></div>
+                </div>
+              </div>
+              <div id="s6-stat"></div>
+              <div id="s6-strip" data-layout-allow-overflow>
+                <div class="panel">
+                  <svg viewBox="0 0 1712 600">
+                    <g transform="translate(330 0)">
+                      <path class="stroke d1" d="M80 520 L900 520" stroke-width="3.5" />
+                      <path class="stroke d1" d="M80 520 L80 70" stroke-width="3.5" />
+                      <path class="stroke d1" d="M890 510 L905 520 L890 530" stroke-width="3.5" />
+                      <path class="stroke d1" d="M70 82 L80 66 L90 82" stroke-width="3.5" />
+                      <path class="stroke d1" d="M80 520 Q 383 345 686 520" style="stroke: rgba(43, 33, 26, 0.55)" />
+                      <path class="stroke d1" d="M80 520 Q 383 -5 686 520" style="stroke: rgba(43, 33, 26, 0.55)" />
+                      <path class="stroke d1" d="M80 520 Q 430 170 780 520" style="stroke: #e17c34" stroke-width="6" />
+                      <path class="stroke d1" d="M80 520 L205 395" style="stroke: #2f8a7c" stroke-width="4.5" />
+                      <path class="stroke d1" d="M192 393 L205 395 L203 408" style="stroke: #2f8a7c" stroke-width="4.5" />
+                      <path class="stroke d1" d="M150 520 A 70 70 0 0 0 129.5 470.5" style="stroke: #2f8a7c" stroke-width="3.5" />
+                      <path class="stroke d1" d="M80 560 L780 560" style="stroke: #3f7fd6" stroke-width="3.5" />
+                      <path class="stroke d1" d="M80 548 L80 572 M780 548 L780 572" style="stroke: #3f7fd6" stroke-width="3.5" />
+                    </g>
+                    <g transform="translate(330 0)">
+                      <text class="lbl d1l" x="160" y="490" style="fill: #2f8a7c">θ</text>
+                      <text class="lbl d1l" x="560" y="420">30°</text>
+                      <text class="lbl d1l" x="420" y="230">60°</text>
+                      <text class="lbl d1l" x="560" y="300" style="fill: #cc6a24; font-size: 42px">45° → max range</text>
+                      <text class="lbl d1l" x="200" y="380" style="fill: #2f8a7c">v</text>
+                      <text class="lbl d1l" x="380" y="600" style="fill: #3f7fd6">R max</text>
+                    </g>
+                    <text id="d1-formula" class="lbl" x="1270" y="140" style="font-size: 60px">R = v² sin 2θ / g</text>
+                    <circle id="d1-ball" r="14" fill="#e17c34" cx="410" cy="520" opacity="0" />
+                  </svg>
+                </div>
+                <div class="panel">
+                  <svg viewBox="0 0 1712 600">
+                    <g transform="translate(470 -60) scale(1.08)">
+                      <rect id="eng-gas" x="302" y="172" width="196" height="20" fill="#3f7fd6" opacity="0" />
+                      <path class="stroke d2" d="M300 470 L300 170 L500 170 L500 470" stroke-width="5.5" />
+                      <path class="stroke d2" d="M330 170 L250 90 L190 90 M370 170 L290 90" stroke-width="4" />
+                      <path class="stroke d2" d="M470 170 L550 90 L610 90 M430 170 L510 90" stroke-width="4" />
+                      <path class="stroke d2" d="M400 170 L400 120 M385 120 L415 120" stroke-width="4" style="stroke: #e17c34" />
+                      <circle class="stroke d2" cx="400" cy="540" r="118" stroke-width="3" style="stroke: rgba(43, 33, 26, 0.45)" />
+                      <g id="eng-valve-i"><path class="stroke" d="M350 110 L350 166 M330 168 L370 168" stroke-width="5" style="stroke: #3f7fd6" /></g>
+                      <g id="eng-valve-e"><path class="stroke" d="M450 110 L450 166 M430 168 L470 168" stroke-width="5" style="stroke: #dc4b3e" /></g>
+                      <g id="eng-piston">
+                        <rect x="306" y="0" width="188" height="100" rx="8" fill="#efe3d1" stroke="#2b211a" stroke-width="4.5" />
+                        <path d="M306 22 L494 22 M306 36 L494 36" stroke="rgba(43,33,26,0.45)" stroke-width="2.5" />
+                      </g>
+                      <path id="eng-rod" class="stroke" d="M400 240 L400 540" stroke-width="11" style="stroke: #857a6b" />
+                      <circle id="eng-crankpin" cx="400" cy="470" r="14" fill="#e17c34" />
+                      <circle cx="400" cy="540" r="20" fill="#2b211a" />
+                      <g id="eng-spark" opacity="0"><circle cx="400" cy="185" r="36" fill="#f2a93b" style="filter: blur(8px)" /><path d="M400 160 L400 210 M375 185 L425 185 M383 168 L417 202 M417 168 L383 202" stroke="#cc6a24" stroke-width="4" /></g>
+                      <path id="eng-flow-i" d="M200 90 L250 90 L335 175" fill="none" stroke="#3f7fd6" stroke-width="6" stroke-dasharray="2 18" stroke-linecap="round" opacity="0" />
+                      <path id="eng-flow-e" d="M465 175 L550 90 L610 90" fill="none" stroke="#857a6b" stroke-width="6" stroke-dasharray="2 18" stroke-linecap="round" opacity="0" />
+                    </g>
+                    <g transform="translate(1200 150)">
+                      <text class="lbl eng-st" x="0" y="0" style="font-size: 54px">1 · Intake</text>
+                      <text class="lbl eng-st" x="0" y="80" style="font-size: 54px">2 · Compression</text>
+                      <text class="lbl eng-st" x="0" y="160" style="font-size: 54px">3 · Power</text>
+                      <text class="lbl eng-st" x="0" y="240" style="font-size: 54px">4 · Exhaust</text>
+                      <rect id="eng-sel" x="-24" y="-50" width="440" height="68" rx="14" fill="none" stroke="#e17c34" stroke-width="3.5" />
+                    </g>
+                    <g transform="translate(110 200)">
+                      <text class="lbl" x="0" y="0" style="font-size: 32px; fill: #857a6b">crank angle</text>
+                      <text id="eng-deg" class="lbl" x="0" y="66" style="font-size: 66px; fill: #cc6a24">0°</text>
+                    </g>
+                  </svg>
+                </div>
+                <div class="panel">
+                  <svg viewBox="0 0 1712 600">
+                    <g transform="translate(260 -20)">
+                      <circle class="stroke d4" cx="400" cy="330" r="95" stroke-width="3" style="stroke: rgba(43, 33, 26, 0.5)" />
+                      <circle class="stroke d4" cx="400" cy="330" r="175" stroke-width="3" style="stroke: rgba(43, 33, 26, 0.5)" />
+                      <circle class="stroke d4" cx="400" cy="330" r="255" stroke-width="3" style="stroke: rgba(43, 33, 26, 0.5)" />
+                      <g id="nuc"></g>
+                      <circle id="el1" r="11" fill="#2f8a7c" />
+                      <circle id="el2" r="11" fill="#2f8a7c" />
+                      <circle id="el3" r="13" fill="#e17c34" />
+                      <path id="photon" class="stroke" d="" style="stroke: #dc4b3e" stroke-width="5" />
+                      <text class="lbl d4l" x="412" y="250" style="font-size: 28px; fill: #857a6b">n=1</text>
+                      <text class="lbl d4l" x="412" y="170" style="font-size: 28px; fill: #857a6b">n=2</text>
+                      <text class="lbl d4l" x="412" y="90" style="font-size: 28px; fill: #857a6b">n=3</text>
+                      <text id="d4-hf" class="lbl" x="700" y="90" style="font-size: 46px; fill: #dc4b3e">photon · E = hf</text>
+                    </g>
+                    <g transform="translate(1120 110)">
+                      <path class="stroke d4" d="M0 420 L420 420" stroke-width="3.5" />
+                      <path class="stroke d4" d="M0 200 L420 200" stroke-width="3.5" />
+                      <path class="stroke d4" d="M0 110 L420 110" stroke-width="3.5" />
+                      <path class="stroke d4" d="M0 40 L420 40" stroke-width="2.5" stroke-dasharray="8 10" />
+                      <text class="lbl d4l" x="440" y="430" style="font-size: 30px">n=1</text>
+                      <text class="lbl d4l" x="440" y="210" style="font-size: 30px">n=2</text>
+                      <text class="lbl d4l" x="440" y="120" style="font-size: 30px">n=3</text>
+                      <text class="lbl d4l" x="440" y="50" style="font-size: 30px">∞</text>
+                      <path id="d4-jump" class="stroke" d="M210 110 L210 192 M198 178 L210 196 L222 178" style="stroke: #dc4b3e" stroke-width="5.5" />
+                      <text id="d4-nm" class="lbl" x="240" y="168" style="font-size: 42px; fill: #dc4b3e">656 nm</text>
+                      <text class="lbl d4l" x="0" y="490" style="font-size: 32px; fill: #857a6b">Hydrogen · Balmer series</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div class="b-ctrl"><span class="pp">❚❚ Pause</span><span class="rp">↺</span></div>
+              <div class="b-chat">💬 Chat</div>
+              <div class="b-mic">🎤 Ask Sir Jee anything</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S7 · FEATURES (B100–B113) ============ -->
+      <section id="s7" class="clip scene light-bg" data-start="46.875" data-duration="6.09375" data-track-index="1">
+        <div class="fill dots"></div>
+        <div id="s7-cam" class="cam">
+          <div id="s7-head">A real teacher. <em>In your pocket.</em></div>
+          <div id="s7-grid">
+            <div class="fcard dk f7"><div class="k">Two-way voice</div><h5>Ask questions. Interrupt any time.</h5><div id="s7-wave" class="wave"></div></div>
+            <div class="fcard f7"><div class="k">Quiz · score</div><h5>Know exactly where you stand.</h5><svg class="ring" viewBox="0 0 190 190"><circle cx="95" cy="95" r="78" fill="none" stroke="#efe3d1" stroke-width="18" /><circle id="s7-ring" cx="95" cy="95" r="78" fill="none" stroke="#e17c34" stroke-width="18" stroke-linecap="round" transform="rotate(-90 95 95)" stroke-dasharray="490 490" stroke-dashoffset="490" /></svg><div class="ringnum"><span id="s7-score">0%</span></div></div>
+            <div class="fcard dk f7"><div class="k">Urdu · English · both</div><h5>Learns the way you think.</h5><div class="lang"><div class="en" id="s7-en">Photosynthesis</div><div class="ur" id="s7-ur">ضیائی تالیف</div></div></div>
+            <div class="fcard f7"><div class="k">Syllabus-native</div><h5>Built for the entry test.</h5><div class="exams"><span>PMDC MDCAT</span><span>NUMS</span><span>HEC ECAT</span><span>UET</span><span>NUST</span><span>GIKI</span></div></div>
+            <div class="fcard f7"><div class="k">Always on</div><h5>24/7. At your own pace.</h5><svg class="clock" viewBox="0 0 170 170"><circle cx="85" cy="85" r="76" fill="#fff" stroke="#1c1815" stroke-width="5" /><path id="s7-hh" d="M85 85 L85 45" stroke="#1c1815" stroke-width="7" stroke-linecap="round" /><path id="s7-mh" d="M85 85 L85 25" stroke="#e17c34" stroke-width="5" stroke-linecap="round" /><circle cx="85" cy="85" r="7" fill="#1c1815" /></svg></div>
+            <div class="fcard f7"><div class="k">Earn it</div><h5>Score high. Get certified.</h5><div class="cert"><div class="seal"></div><b>Certificate</b><span>LESSON COMPLETE</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S8 · PRICE (B113–B118) — dark accent ============ -->
+      <section id="s8" class="clip scene dark-bg" data-start="52.96875" data-duration="2.34375" data-track-index="1">
+        <div class="fill dots-d"></div>
+        <div id="s8-cam" class="cam">
+          <div id="s8-head">Elite tutoring. <em>Free to start.</em></div>
+          <div class="crow" style="top: 500px">
+            <div class="lab">Private MDCAT / ECAT tutor<small>PER MONTH</small></div>
+            <div class="track"><div id="s8-b1" class="fillb" style="width: 1200px; background: linear-gradient(90deg, rgba(220,75,62,0.35), #dc4b3e)"></div></div>
+            <div class="val" style="color: #ef6a5c"><span id="s8-v1">Rs 0</span></div>
+          </div>
+          <div class="crow" style="top: 700px">
+            <div class="lab">Sir Jee<small>TO START</small></div>
+            <div class="track"><div id="s8-b2" class="fillb" style="width: 70px; background: #e17c34; box-shadow: 0 0 30px #e17c34"></div></div>
+            <div class="val" style="color: #e17c34" id="s8-v2">Free</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ S9 · FLURRY (B118–B122) ============ -->
+      <section id="s9" class="clip scene" data-start="55.3125" data-duration="1.875" data-track-index="1">
+        <div class="fl paper fz" data-layout-allow-overlap><b>DRAWS.</b></div>
+        <div class="fl org fz" data-layout-allow-overlap><b>TALKS.</b></div>
+        <div class="fl dark fz" data-layout-allow-overlap><b>TEACHES.</b></div>
+        <div class="fl paper fz" data-layout-allow-overlap><b class="ur">اردو</b></div>
+        <div class="fl org fz" data-layout-allow-overlap><b>ENGLISH.</b></div>
+        <div class="fl dark fz" data-layout-allow-overlap><b>24/7.</b></div>
+        <div class="fl paper fz" data-layout-allow-overlap><b>FREE.</b></div>
+        <div class="fl org fz" data-layout-allow-overlap><b>SIR JEE.</b></div>
+      </section>
+
+      <!-- ============ S10 · LOCKUP (B122–B138) ============ -->
+      <section id="s10" class="clip scene light-bg" data-start="57.1875" data-duration="7.5" data-track-index="1">
+        <div class="fill dots"></div>
+        <svg id="s10-sketch" viewBox="0 0 1920 1080" style="position: absolute; inset: 0; width: 1920px; height: 1080px; opacity: 0.16">
+          <g transform="translate(-120 230) scale(0.8)">
+            <path class="stroke s10s" d="M330 260 C250 270 215 360 235 450 C255 560 360 650 440 700" />
+            <path class="stroke s10s" d="M440 700 C520 640 610 560 620 440 C630 350 600 280 545 265" />
+            <path class="stroke s10s" d="M330 260 C390 250 420 300 440 330 C470 295 505 268 545 265" />
+            <path class="stroke s10s" d="M455 330 C450 200 480 120 560 120 C630 120 660 170 660 240 L660 330" />
+            <path class="stroke s10s" d="M440 330 C445 450 440 560 440 690" />
+          </g>
+          <g transform="translate(1440 560)">
+            <circle class="stroke s10s" cx="120" cy="120" r="70" />
+            <circle class="stroke s10s" cx="120" cy="120" r="140" />
+            <circle class="stroke s10s" cx="120" cy="120" r="210" />
+          </g>
+          <path class="stroke s10s" d="M1380 300 Q 1560 40 1740 300" />
+        </svg>
+        <div id="s10-cam" class="cam">
+          <div id="s10-lock">
+            <div id="s10-mark">
+              <div id="s10-face"><img src="assets/img/sirjee-face.png" alt="" /></div>
+              <div id="s10-word">Sir Jee<span class="o">.</span></div>
+            </div>
+            <div id="s10-rule"></div>
+            <div id="s10-tag">Your AI tutor that draws, talks &amp; teaches.</div>
+            <div id="s10-row">
+              <div id="s10-url">
+                <svg class="lock" viewBox="0 0 22 26"><rect x="1" y="11" width="20" height="14" rx="3" fill="#e17c34" /><path d="M5 11 V7 a6 6 0 0 1 12 0 V11" fill="none" stroke="#e17c34" stroke-width="3" /></svg>
+                <span id="s10-url-t"></span><span id="s10-caret" class="caret" style="height: 38px; width: 13px"></span>
+              </div>
+              <div id="s10-cta">Start learning free <span>→</span></div>
+            </div>
+            <div id="s10-note">No credit card · MDCAT &amp; ECAT · Urdu + English</div>
+          </div>
+          <div id="s10-credit"><i></i><span>Built by</span><b>Abdul Rahman Azam</b><span>&amp;</span><b>Mufeez Hanif</b><i></i></div>
+        </div>
+      </section>
+
+      <!-- ============ persistent overlays ============ -->
+      <div id="streak"></div>
+      <div id="flash"></div>
+      <div id="vignette"></div>
+      <div id="grain"></div>
+      <div id="hud">
+        <i class="cm tl"></i><i class="cm tr"></i><i class="cm bl"></i><i class="cm br"></i>
+        <div class="hud-tl mono">SIR JEE  /  AI TUTOR</div>
+        <div class="hud-tr mono"><i id="rec"></i>SIRJEE.VERCEL.APP</div>
+        <div class="hud-bl mono" id="ptime">TC 00:00:00:00</div>
+        <div id="hbar"><i id="hfill"></i><i id="hdot"></i></div>
+        <div class="hud-br mono"><span id="chlab">01 · THE LESSON</span></div>
+      </div>
+
+      <audio id="bgm" src="assets/audio/master.wav" data-start="0" data-duration="64.6875" data-track-index="10" data-volume="1"></audio>
+    </div>
+
+    <script>
+      (function () {
+        const P = 0.46875;
+        const B = (n) => n * P;
+        const END = B(138);
+        const FPS = 30;
+        const $ = (s) => document.querySelector(s);
+        const $$ = (s) => Array.from(document.querySelectorAll(s));
+        const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+        const lerp = (a, b, k) => a + (b - a) * k;
+        const hash = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+        const eout = (p) => 1 - Math.pow(1 - p, 3);
+        const NS = "http://www.w3.org/2000/svg";
+        const svgEl = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+        // Voiceover windows (seconds) — must match scripts/voice-track.mjs
+        const VO = [[0.25, 3.14], [3.3, 6.75], [6.95, 11.83], [12.05, 17.23], [17.35, 18.88], [18.65, 20.42], [20.6, 21.08], [21.25, 25.06], [25.4, 31.25], [32.05, 35.11], [35.78, 36.54], [39.47, 40.4], [43.22, 46.85], [47.0, 52.93], [53.15, 55.19], [57.6, 61.66]];
+        const speaking = (t) => VO.some(([a, b]) => t >= a && t < b);
+
+        // ---------- generated content ----------
+        const grid = $("#c2-grid");
+        for (let i = 0; i < 225; i++) { const d = document.createElement("i"); if (i === 112) d.className = "me"; grid.appendChild(d); }
+        const wall = $("#c3-wall");
+        for (let i = 0; i < 70; i++) { const d = document.createElement("i"); d.style.width = 55 + hash(i) * 45 + "%"; wall.appendChild(d); }
+        const wv = $("#s7-wave");
+        for (let i = 0; i < 34; i++) wv.appendChild(document.createElement("i"));
+        const nuc = $("#nuc");
+        [[0, 0, 1], [22, 6, 0], [-20, 10, 1], [6, -22, 0], [-8, 24, 1], [18, -16, 1], [-22, -12, 0]].forEach(([dx, dy, pr]) => {
+          svgEl("circle", { cx: 400 + dx, cy: 330 + dy, r: 17, fill: pr ? "#e17c34" : "#efe3d1", stroke: "#2b211a", "stroke-width": 2.5 }, nuc);
+        });
+
+        // ---------- draw-on engine (pure function of t) ----------
+        const draws = [];
+        const pens = { p1: { el: $("#pen1"), active: null } };
+        function drawSeq(els, t0, dur, pen) {
+          const list = (typeof els === "string" ? $$(els) : els.map((e) => (typeof e === "string" ? $(e) : e))).filter(Boolean);
+          const lens = list.map((e) => e.getTotalLength());
+          const total = lens.reduce((a, b) => a + b, 0) || 1;
+          let acc = 0;
+          list.forEach((e, i) => {
+            const L = lens[i];
+            e.style.strokeDasharray = `${L} ${L}`;
+            e.style.strokeDashoffset = L;
+            draws.push({ el: e, L, t0: t0 + (acc / total) * dur, dur: Math.max(0.02, (L / total) * dur), pen });
+            acc += L;
+          });
+        }
+        function drawFrame(t) {
+          for (const k in pens) pens[k].active = null;
+          for (const d of draws) {
+            const p = clamp((t - d.t0) / d.dur);
+            d.el.style.strokeDashoffset = d.L * (1 - p);
+            if (d.pen && p > 0 && p < 1) pens[d.pen].active = d.el.getPointAtLength(d.L * p);
+          }
+          for (const k in pens) {
+            const pen = pens[k];
+            if (pen.active) { pen.el.setAttribute("transform", `translate(${pen.active.x} ${pen.active.y})`); pen.el.style.opacity = 1; }
+            else pen.el.style.opacity = 0;
+          }
+        }
+
+        const tl = gsap.timeline({ paused: true });
+
+        // ===== S1 THE LESSON — every stroke follows the tutor's sentence =====
+        // camera: open tight on the pen, pull back to reveal the app + teacher
+        tl.fromTo("#s1-cam", { scale: 1.38, transformOrigin: "380px 520px" }, { scale: 1, duration: 2.0, ease: "power3.inOut", transformOrigin: "380px 520px" }, 2.3);
+        tl.to("#s1-board", { scale: 1.03, duration: 12.8, ease: "none", transformOrigin: "50% 50%" }, 4.3);
+        tl.fromTo("#s1-teacher", { x: 260, opacity: 0 }, { x: 0, opacity: 1, duration: 0.9, ease: "back.out(1.3)" }, 3.0);
+        tl.fromTo("#s1-talk", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)", transformOrigin: "0% 50%" }, 3.6);
+        // the teacher gestures with each sentence
+        [3.3, 6.95, 12.05].forEach((t0) => {
+          tl.fromTo("#s1-teacher", { rotation: 0 }, { rotation: -2.2, duration: 0.35, ease: "power2.out", transformOrigin: "50% 100%", immediateRender: false }, t0);
+          tl.to("#s1-teacher", { rotation: 0, duration: 0.6, ease: "power2.inOut" }, t0 + 0.35);
+        });
+        // caption bubble lines
+        const s1q = $$(".s1q");
+        [[0.25, 3.2], [3.3, 6.85], [6.95, 11.95], [12.05, 17.3]].forEach(([a, b], i) => {
+          tl.fromTo(s1q[i], { clipPath: "inset(0 100% 0 0)", opacity: 1 }, { clipPath: "inset(0 0% 0 0)", duration: Math.min(2.4, (b - a) * 0.75), ease: "none" }, a);
+          if (i < 3) tl.to(s1q[i], { opacity: 0, duration: 0.12 }, b - 0.12);
+        });
+        // title + underline
+        tl.fromTo("#s1-title", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.7, ease: "power1.out" }, 0.0);
+        drawSeq(["#s1-ulp"], 0.65, 0.4);
+        // l01: outline
+        drawSeq(".ho", 0.5, 2.5, "p1");
+        // l02: two pumps — wall + valves + pump labels
+        drawSeq(".hw", 3.7, 2.0, "p1");
+        tl.fromTo("#lab-rp", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 5.4);
+        tl.fromTo("#lab-lp", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 5.8);
+        const notes = $$(".s1n");
+        tl.fromTo(notes[0], { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, 4.4);
+        // l03: right side, blue, to the lungs
+        tl.fromTo(["#hf-r1", "#hf-r2"], { opacity: 0 }, { opacity: 1, duration: 0.5, stagger: 0.25 }, 7.2);
+        drawSeq(".hr", 7.6, 1.9, "p1");
+        tl.fromTo("#flow-blue", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 9.0);
+        tl.fromTo("#flow-blue", { strokeDashoffset: 0 }, { strokeDashoffset: -460, duration: 8.8, ease: "none", immediateRender: false }, 9.0);
+        tl.fromTo("#lab-lungs", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(2)" }, 9.6);
+        tl.fromTo(notes[1], { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, 8.4);
+        // l04: left side, red, to the body
+        tl.fromTo(["#hf-l1", "#hf-l2"], { opacity: 0 }, { opacity: 1, duration: 0.5, stagger: 0.25 }, 12.35);
+        drawSeq(".hl2", 12.7, 2.2, "p1");
+        tl.fromTo("#flow-red", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 14.4);
+        tl.fromTo("#flow-red", { strokeDashoffset: 0 }, { strokeDashoffset: -330, duration: 3.4, ease: "none", immediateRender: false }, 14.4);
+        tl.fromTo("#lab-body", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(2)" }, 14.9);
+        tl.fromTo(notes[2], { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, 13.7);
+        // a gentle pulse once the heart is complete
+        [15.47, 16.41].forEach((t0) => {
+          tl.fromTo("#heart-beat", { scale: 1 }, { scale: 1.03, duration: 0.08, ease: "power2.out", transformOrigin: "440px 450px", immediateRender: false }, t0);
+          tl.to("#heart-beat", { scale: 1, duration: 0.25, ease: "power2.in" }, t0 + 0.08);
+        });
+        // exit: push into the heart
+        tl.fromTo("#s1-veil", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 17.2);
+        $$("#s1-slam span").forEach((e, i) => tl.fromTo(e, { y: 80, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2.2)" }, [17.33, 17.48, 17.62, 17.78][i] - 0.05));
+        tl.to("#s1-cam", { scale: 2.4, opacity: 0, filter: "blur(18px)", duration: 0.24, ease: "power2.in", transformOrigin: "980px 560px" }, B(38) - 0.2);
+
+        // ===== S2 REVEAL (dark accent) =====
+        tl.fromTo("#s2-thumb", { y: 80, opacity: 0, rotation: 6 }, { y: 0, opacity: 1, rotation: -3, duration: 0.5, ease: "back.out(1.6)" }, B(38) + 0.05);
+        drawSeq(".s2h", B(38) + 0.1, 1.0);
+        const s2b = [18.65, 18.9, 19.15, 19.5];
+        $$("#s2-l2 span").forEach((e, i) => tl.fromTo(e, { y: 80, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, s2b[i] - 0.05));
+        tl.to(["#s2-l2", "#s2-thumb"], { opacity: 0, filter: "blur(12px)", duration: 0.1 }, B(43.5));
+        tl.fromTo("#s2-live", { scale: 2.6, opacity: 0, filter: "blur(20px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out" }, B(44));
+        tl.to("#s2-cam", { scale: 1.3, opacity: 0, filter: "blur(24px)", duration: 0.24, ease: "power2.in" }, B(45) - 0.24);
+
+        // ===== S3 MEET SIR JEE =====
+        tl.fromTo("#s3-cam", { scale: 1.15 }, { scale: 1, duration: 1.2, ease: "expo.out" }, B(45));
+        tl.fromTo("#s3-title", { y: 120, opacity: 0, scale: 1.4, filter: "blur(20px)" }, { y: 0, opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", transformOrigin: "0% 100%" }, 21.6);
+        tl.fromTo("#s3-eyebrow", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, B(45) + 0.1);
+        tl.fromTo("#s3-sub span", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, stagger: 0.12, ease: "back.out(1.8)" }, 22.4);
+        tl.fromTo("#s3-hl-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 23.0);
+        tl.fromTo("#s3-chips .chip", { y: 50, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.3, stagger: P / 2, ease: "back.out(2.2)" }, B(49));
+        tl.fromTo("#s3-av-wrap", { y: 700, rotation: 8 }, { y: 0, rotation: 0, duration: 0.7, ease: "back.out(1.4)" }, B(45) + 0.1);
+        tl.fromTo("#s3-halo", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "power2.out" }, B(45) + 0.1);
+        tl.fromTo("#s3-urdu", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 1.2, ease: "power2.out" }, B(45));
+        tl.to("#s3-cam", { x: -300, filter: "blur(30px)", opacity: 0, duration: 0.3, ease: "power2.in" }, B(54) - 0.3);
+
+        // ===== S4 THE PROBLEM — camera pans card to card =====
+        tl.fromTo("#s4-cam", { scale: 1.1, filter: "blur(20px)" }, { scale: 1, filter: "blur(0px)", duration: 0.45, ease: "power3.out" }, B(54));
+        [58, 62].forEach((b, i) => {
+          tl.fromTo("#s4-strip", { x: -1920 * i }, { x: -1920 * (i + 1), duration: 0.38, ease: "expo.inOut", immediateRender: false }, B(b) - 0.19);
+          tl.fromTo("#s4-strip", { filter: "blur(0px)" }, { filter: "blur(14px)", duration: 0.19, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, B(b) - 0.19);
+        });
+        tl.fromTo(".pain .card", { rotationY: -14, transformPerspective: 1600 }, { rotationY: 0, duration: 0.9, ease: "power3.out", stagger: 4 * P }, B(54));
+        const c1 = { v: 0 };
+        tl.fromTo(c1, { v: 0 }, { v: 50000, duration: 1.1, ease: "power2.out", onUpdate: () => { $("#c1-num").textContent = "Rs " + Math.round(c1.v).toLocaleString("en-US") + (c1.v > 49990 ? "+" : ""); } }, B(54.5));
+        tl.fromTo(".c1b", { scaleY: 0 }, { scaleY: 1, duration: 0.5, stagger: 0.14, ease: "back.out(1.6)" }, B(54.6));
+        tl.fromTo("#c2-grid i", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, stagger: { each: 0.0035, from: "center" }, ease: "back.out(2)" }, B(58));
+        tl.fromTo("#c2-grid i.me", { y: 0, x: 0 }, { y: 260, x: -90, duration: 0.8, ease: "power2.in", immediateRender: false }, B(59.4));
+        tl.fromTo("#c3-wall", { y: 0 }, { y: -900, duration: 2.6, ease: "power1.in" }, B(62));
+        tl.fromTo("#c3-wall", { filter: "blur(0px)" }, { filter: "blur(5px)", duration: 1.6, ease: "power1.in", immediateRender: false }, B(63.5));
+        tl.to("#s4-cam", { y: -150, filter: "blur(28px)", opacity: 0, duration: 0.3, ease: "power2.in" }, B(68) - 0.3);
+
+        // ===== S5 HOW IT WORKS =====
+        tl.fromTo("#s5-title", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, B(68));
+        tl.fromTo(["#s5-n1", "#s5-n2", "#s5-n3"], { y: 80, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, stagger: P * 1.5, ease: "back.out(1.7)" }, B(68.4));
+        const s5q = "how does the heart pump blood?";
+        const s5o = { n: 0 };
+        tl.fromTo(s5o, { n: 0 }, { n: s5q.length, duration: 1.1, ease: "none", onUpdate: () => { $("#s5-typed").textContent = s5q.slice(0, Math.round(s5o.n)); } }, B(68.8));
+        tl.fromTo(".s5a", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, stagger: P / 2, ease: "power3.out" }, B(71.2));
+        drawSeq(["#s5-p1"], B(70.8), 0.3);
+        drawSeq(["#s5-p2"], B(73), 0.3);
+        tl.fromTo("#s5-e1", { attr: { cx: 640 }, opacity: 1 }, { attr: { cx: 735 }, duration: 0.3, ease: "power2.in", immediateRender: false }, B(70.8));
+        tl.to("#s5-e1", { opacity: 0, duration: 0.05 }, B(70.8) + 0.3);
+        tl.fromTo("#s5-e2", { attr: { cx: 1205 }, opacity: 1 }, { attr: { cx: 1295 }, duration: 0.3, ease: "power2.in", immediateRender: false }, B(73));
+        tl.to("#s5-e2", { opacity: 0, duration: 0.05 }, B(73) + 0.3);
+        drawSeq(["#s5-mini2", "#s5-mini"], B(73.4), 0.8);
+        tl.fromTo("#s5-mini-t", { opacity: 0 }, { opacity: 1, duration: 0.2 }, B(74.8));
+        tl.to("#s5-cam", { scale: 1.6, opacity: 0, filter: "blur(20px)", duration: 0.32, ease: "power2.in", transformOrigin: "1530px 640px" }, B(76) - 0.32);
+
+        // ===== S6 LIVE BOARD MONTAGE =====
+        tl.fromTo("#s6-cam", { scale: 0.7, opacity: 0, filter: "blur(20px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, B(76));
+        tl.fromTo("#s6-board", { scale: 1 }, { scale: 1.03, duration: B(100) - B(76), ease: "none" }, B(76));
+        const DSTART = [76, 84, 92];
+        const SUBS = ["ECAT Physics", "ECAT Physics", "MDCAT Chemistry"];
+        $$(".tp").forEach((e, i) => {
+          tl.fromTo(e, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, B(DSTART[i]) + 0.05);
+          if (i < 2) tl.to(e, { y: -26, opacity: 0, duration: 0.2, ease: "power2.in" }, B(DSTART[i + 1]) - 0.2);
+        });
+        $$(".cp").forEach((e, i) => {
+          tl.fromTo(e, { clipPath: "inset(0 100% 0 0)", opacity: 1 }, { clipPath: "inset(0 0% 0 0)", duration: 1.8, ease: "none" }, B(DSTART[i] + 1));
+          if (i < 2) tl.to(e, { opacity: 0, duration: 0.15 }, B(DSTART[i + 1]) - 0.15);
+        });
+        [84, 92].forEach((b, i) => {
+          tl.fromTo("#s6-strip", { x: -1712 * i }, { x: -1712 * (i + 1), duration: 0.42, ease: "expo.inOut", immediateRender: false }, B(b) - 0.21);
+          tl.fromTo("#s6-strip", { filter: "blur(0px)" }, { filter: "blur(16px)", duration: 0.21, yoyo: true, repeat: 1, ease: "power2.in", immediateRender: false }, B(b) - 0.21);
+        });
+        drawSeq($$(".d1").slice(0, 4), B(76.3), 0.5);
+        drawSeq($$(".d1").slice(4, 7), B(77.2), 1.2);
+        drawSeq($$(".d1").slice(7), B(79), 0.7);
+        tl.fromTo(".d1l", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.22, stagger: 0.14, ease: "back.out(2.5)", transformOrigin: "50% 50%" }, B(78.6));
+        tl.fromTo("#d1-formula", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.8, ease: "none" }, B(80.4));
+        drawSeq($$(".d2"), B(84.2), 1.0);
+        drawSeq($$(".d4"), B(92.2), 1.0);
+        tl.fromTo("#nuc circle", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, stagger: 0.04, ease: "back.out(3)" }, B(92.1));
+        tl.fromTo(".d4l", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.05 }, B(93.4));
+        drawSeq(["#d4-jump"], B(96), 0.3);
+        tl.fromTo(["#d4-nm", "#d4-hf"], { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.1, ease: "back.out(2.5)" }, B(96.4));
+        tl.to("#s6-cam", { y: -160, filter: "blur(30px)", opacity: 0, duration: 0.3, ease: "power2.in" }, B(100) - 0.3);
+
+        // ===== S7 FEATURES =====
+        tl.fromTo("#s7-head", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, B(100));
+        tl.fromTo(".f7", { y: 120, opacity: 0, rotationX: -25, transformPerspective: 1400 }, { y: 0, opacity: 1, rotationX: 0, duration: 0.45, stagger: P / 2, ease: "back.out(1.5)" }, B(100.25));
+        const sc = { v: 0 };
+        tl.fromTo(sc, { v: 0 }, { v: 92, duration: 1.0, ease: "power2.out", onUpdate: () => { $("#s7-score").textContent = Math.round(sc.v) + "%"; } }, 49.0);
+        tl.fromTo("#s7-ring", { attr: { "stroke-dashoffset": 490 } }, { attr: { "stroke-dashoffset": 490 * 0.08 }, duration: 1.0, ease: "power2.out" }, 49.0);
+        tl.fromTo("#s7-ur", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 51.2);
+        tl.fromTo("#s7-en", { opacity: 1, y: 0 }, { opacity: 0, y: -30, duration: 0.3, ease: "power3.in", immediateRender: false }, 51.1);
+        tl.fromTo("#s7-mh", { rotation: 0, svgOrigin: "85 85" }, { rotation: 720, duration: 4, ease: "power1.inOut", svgOrigin: "85 85" }, B(102));
+        tl.fromTo("#s7-hh", { rotation: 0, svgOrigin: "85 85" }, { rotation: 60, duration: 4, ease: "power1.inOut", svgOrigin: "85 85" }, B(102));
+        tl.fromTo("#s7-cam", { scale: 1 }, { scale: 1.04, duration: 5.8, ease: "none" }, B(100));
+        tl.to("#s7-cam", { x: 300, filter: "blur(30px)", opacity: 0, duration: 0.3, ease: "power2.in" }, B(113) - 0.3);
+
+        // ===== S8 PRICE =====
+        tl.fromTo("#s8-head", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, B(113));
+        tl.fromTo(".crow", { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, stagger: 0.2, ease: "power3.out" }, B(113.4));
+        tl.fromTo("#s8-b1", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, B(113.6));
+        const s8 = { v: 0 };
+        tl.fromTo(s8, { v: 0 }, { v: 50000, duration: 0.7, ease: "power3.out", onUpdate: () => { $("#s8-v1").textContent = "Rs " + Math.round(s8.v).toLocaleString("en-US") + (s8.v > 49990 ? "+" : ""); } }, B(113.6));
+        tl.fromTo("#s8-b2", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "back.out(3)" }, 54.2);
+        tl.fromTo("#s8-v2", { scale: 0.3, opacity: 0, transformOrigin: "0% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 54.2);
+
+        // ===== S9 FLURRY =====
+        const FL = [118, 118.5, 119, 119.5, 120, 120.5, 121, 121.5];
+        const fz = $$(".fz");
+        fz.forEach((e, i) => { tl.fromTo(e.querySelector("b"), { scale: 1.35 }, { scale: 1, duration: B(0.5), ease: "expo.out" }, B(FL[i])); });
+
+        // ===== S10 LOCKUP =====
+        drawSeq(".s10s", B(122), 2.4);
+        tl.fromTo("#s10-sketch", { rotation: -3, scale: 1.06 }, { rotation: 2, scale: 1, duration: B(138) - B(122), ease: "sine.inOut" }, B(122));
+        tl.fromTo("#s10-word", { opacity: 0, filter: "blur(30px)", scale: 1.25 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.6, ease: "expo.out" }, B(122));
+        tl.fromTo("#s10-face", { scale: 0, rotation: -120 }, { scale: 1, rotation: 0, duration: 0.6, ease: "back.out(2)" }, B(122.5));
+        tl.fromTo("#s10-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, B(123.5));
+        tl.fromTo("#s10-tag", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, B(124));
+        tl.fromTo("#s10-row", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 58.6);
+        const url = "sirjee.vercel.app";
+        const uo = { n: 0 };
+        tl.fromTo(uo, { n: 0 }, { n: url.length, duration: 1.3, ease: "none", onUpdate: () => { $("#s10-url-t").textContent = url.slice(0, Math.round(uo.n)); } }, 59.9);
+        tl.fromTo("#s10-cta", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, 61.3);
+        tl.fromTo("#s10-note", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 61.8);
+        tl.fromTo("#s10-credit", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 62.2);
+        tl.fromTo("#s10-cta", { scale: 1 }, { scale: 1.06, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, B(134));
+        tl.fromTo("#s10-cam", { scale: 1.06 }, { scale: 1, duration: B(138) - B(122), ease: "power1.out" }, B(122));
+
+        // ---------- per-frame driver ----------
+        const CH = [[0, "01 · THE LESSON"], [B(38), "02 · DRAWN BY AI"], [B(45), "03 · MEET SIR JEE"], [B(54), "04 · THE PROBLEM"], [B(68), "05 · HOW IT WORKS"], [B(76), "06 · ANY SUBJECT"], [B(100), "07 · FEATURES"], [B(113), "08 · THE PRICE"], [B(118), "09 · EVERYTHING"], [B(122), "10 · START FREE"]];
+        const GLY = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#/";
+        const darkRanges = [[B(38), B(45)], [B(113), B(118)]];
+        FL.forEach((b, i) => { if (fz[i].classList.contains("dark")) darkRanges.push([B(b), B(FL[i + 1] || 122)]); });
+        const hudHidden = [[0, B(38)], [B(76), B(100)]]; // the app UI speaks for itself
+        const CUTS = [38, 45, 54, 58, 62, 68, 76, 84, 92, 100, 113];
+        const FLASH = [44, 118, 122];
+        const FLASH_COL = { 44: "#e17c34", 118: "#fff8ee", 122: "#fff8ee" };
+        const pad = (n) => String(n).padStart(2, "0");
+        const hud = $("#hud"), ptime = $("#ptime"), hfill = $("#hfill"), hdot = $("#hdot"), rec = $("#rec"), chlab = $("#chlab");
+        const streak = $("#streak"), flash = $("#flash"), grain = $("#grain");
+        const s6stat = $("#s6-stat"), s6sub = $("#s6-sub"), caret2 = $("#s10-caret");
+        const talkBars = $$("#s1-talk .bars i");
+        const ball = $("#d1-ball");
+        const piston = $("#eng-piston"), rod = $("#eng-rod"), cpin = $("#eng-crankpin"), vi = $("#eng-valve-i"), ve = $("#eng-valve-e"), spark = $("#eng-spark"), gas = $("#eng-gas"), sel = $("#eng-sel"), deg = $("#eng-deg"), engSt = $$(".eng-st"), fi = $("#eng-flow-i"), fe = $("#eng-flow-e");
+        const el1 = $("#el1"), el2 = $("#el2"), el3 = $("#el3"), photon = $("#photon");
+        const waveBars = $$("#s7-wave i");
+
+        function frame(t) {
+          const fr = Math.round(t * FPS);
+          drawFrame(t);
+
+          // HUD
+          const hidden = hudHidden.some(([a, b]) => t >= a && t < b);
+          hud.style.opacity = hidden ? 0 : 1;
+          ptime.textContent = `TC 00:00:${pad(Math.floor(fr / FPS))}:${pad(fr % FPS)}`;
+          const f = clamp(t / END);
+          hfill.style.width = f * 600 + "px";
+          hdot.style.left = f * 600 + "px";
+          hud.classList.toggle("dark", darkRanges.some(([a, b]) => t >= a && t < b));
+          rec.style.opacity = (t / P) % 1 < 0.5 ? 1 : 0.25;
+          let c = CH[0];
+          for (const e of CH) if (t >= e[0] - 1e-4) c = e;
+          const since = t - c[0];
+          if (since < 0.18 && c[0] > 0) {
+            const n = Math.floor((since / 0.18) * c[1].length);
+            chlab.textContent = c[1].split("").map((ch, i) => (i < n || ch === " " || ch === "·" ? ch : GLY[Math.floor(hash(fr * 13 + i) * GLY.length)])).join("");
+          } else chlab.textContent = c[1];
+
+          // light streak on cuts, flash on the big hits, seeded grain
+          let sk = 0, sx = -800;
+          for (const b of CUTS) { const d = t - B(b); if (d > -0.16 && d < 0.16) { const k = (d + 0.16) / 0.32; sk = Math.sin(k * Math.PI); sx = lerp(-900, 2100, k); } }
+          streak.style.opacity = sk * 0.8;
+          streak.style.transform = `translateX(${sx}px) skewX(-12deg)`;
+          let fl = 0;
+          for (const b of FLASH) { const d = t - B(b); if (d >= 0 && d < 0.3) { fl = Math.max(fl, 1 - d / 0.3); flash.style.background = FLASH_COL[b]; } }
+          flash.style.opacity = fl * 0.85;
+          grain.style.transform = `translate(${Math.floor(hash(fr) * 100) - 50}px, ${Math.floor(hash(fr + 7) * 100) - 50}px)`;
+
+          // "Sir Jee is teaching" bars move only while the voice is speaking
+          if (t < B(38)) {
+            const on = speaking(t) ? 1 : 0;
+            talkBars.forEach((b, i) => { b.style.transform = `scaleY(${(0.25 + on * 0.75 * Math.abs(Math.sin(t * 11 + i * 1.3) * Math.sin(t * 4.3 + i))).toFixed(3)})`; });
+          }
+
+          // S6 status + stat readout
+          if (t >= B(76) && t < B(100)) {
+            const di = clamp(Math.floor((t - B(76)) / B(8)), 0, 2);
+            const local = t - B(76 + di * 8);
+            s6sub.textContent = SUBS[di];
+            const nStrokes = [12, 9, 9][di];
+            s6stat.textContent = local < 1.6 ? `SIR JEE IS DRAWING ${(fr % 10) < 5 ? "▍" : " "}\nSTROKES ${pad(Math.round(clamp(local / 1.6) * nStrokes))}/${nStrokes}` : `DRAWN IN 1.6S\nSTROKES ${nStrokes}/${nStrokes}`;
+          }
+
+          // D1 ball on the 45° path
+          if (t >= B(79.5) && t < B(84.2)) {
+            const s = ((t - B(79.5)) / 1.4) % 1;
+            ball.setAttribute("cx", 330 + 80 + 700 * s); ball.setAttribute("cy", 520 - 4 * 175 * s * (1 - s)); ball.style.opacity = 1;
+          } else ball.style.opacity = 0;
+
+          // D2 engine: 180° of crank per beat from B86, power stroke on B88
+          if (t >= B(84) && t < B(92.5)) {
+            const th = Math.max(0, (t - B(86)) / P) * Math.PI;
+            const r = 70, l = 230, cx = 400, cy = 540;
+            const px = cx + r * Math.sin(th), py = cy - r * Math.cos(th);
+            const pinY = cy - (r * Math.cos(th) + Math.sqrt(l * l - r * r * Math.sin(th) * Math.sin(th)));
+            const top = pinY - 50;
+            piston.setAttribute("transform", `translate(0 ${top})`);
+            rod.setAttribute("d", `M400 ${pinY} L${px} ${py}`);
+            cpin.setAttribute("cx", px); cpin.setAttribute("cy", py);
+            const run = t >= B(86);
+            const stroke = Math.floor(th / Math.PI) % 4;
+            const sp = (th / Math.PI) % 1;
+            const lift = (s) => (stroke === s && run ? Math.sin(sp * Math.PI) * 22 : 0);
+            vi.setAttribute("transform", `translate(0 ${lift(0)})`);
+            ve.setAttribute("transform", `translate(0 ${lift(3)})`);
+            fi.style.opacity = stroke === 0 && run ? 0.95 : 0; fi.style.strokeDashoffset = -t * 120;
+            fe.style.opacity = stroke === 3 && run ? 0.95 : 0; fe.style.strokeDashoffset = -t * 120;
+            spark.style.opacity = stroke === 2 && run ? Math.max(0, 1 - sp * 4) : 0;
+            gas.setAttribute("fill", ["#3f7fd6", "#5b8fd9", "#e17c34", "#a89c8a"][stroke]);
+            gas.setAttribute("height", Math.max(0, top - 172));
+            gas.style.opacity = run ? (stroke === 2 ? 0.35 + 0.35 * (1 - sp) : 0.22) : 0;
+            engSt.forEach((e, i) => { e.style.opacity = t >= B(85.2) ? (i === stroke && run ? 1 : 0.3) : 0; e.style.fill = i === stroke && run ? (i === 2 ? "#cc6a24" : "#1c1815") : "#2b211a"; });
+            sel.setAttribute("y", -50 + stroke * 80);
+            sel.style.opacity = run ? 1 : 0;
+            deg.textContent = Math.round((th * 180) / Math.PI) + "°";
+          }
+
+          // D3 atom: electrons orbit; 3→2 jump with a photon on B96
+          if (t >= B(92) && t < B(100.5)) {
+            const on = clamp((t - B(93)) / 0.3);
+            const o = (rad, w, ph) => [400 + rad * Math.cos(t * w + ph), 330 + rad * Math.sin(t * w + ph)];
+            const [x1, y1] = o(95, 3.2, 0), [x2, y2] = o(175, 2.1, 2);
+            el1.setAttribute("cx", x1); el1.setAttribute("cy", y1); el1.style.opacity = on;
+            el2.setAttribute("cx", x2); el2.setAttribute("cy", y2); el2.style.opacity = on;
+            const jump = clamp((t - B(96)) / 0.35);
+            const rad = lerp(255, 175, eout(jump));
+            const ang = t * 1.5 + 4;
+            el3.setAttribute("cx", 400 + rad * Math.cos(ang)); el3.setAttribute("cy", 330 + rad * Math.sin(ang)); el3.style.opacity = on;
+            const pk = clamp((t - B(96)) / 0.8);
+            if (pk > 0) {
+              const ax = 400 + 175 * Math.cos(B(96) * 1.5 + 4), ay = 330 + 175 * Math.sin(B(96) * 1.5 + 4);
+              const len = 480 * eout(pk), nl = Math.hypot(1, -0.55), ux = 1 / nl, uy = -0.55 / nl, vx = -uy, vy = ux;
+              let d = `M${ax.toFixed(1)} ${ay.toFixed(1)}`;
+              for (let s = 0; s <= len; s += 6) { const w = Math.sin(s / 13 - t * 18) * 16; d += ` L${(ax + ux * s + vx * w).toFixed(1)} ${(ay + uy * s + vy * w).toFixed(1)}`; }
+              photon.setAttribute("d", d); photon.style.opacity = 1;
+            } else photon.style.opacity = 0;
+          }
+
+          // S7 waveform follows the voice
+          if (t >= B(100) && t < B(113)) {
+            const on = speaking(t) ? 1 : 0.25;
+            waveBars.forEach((b, i) => { const v = 0.12 + on * 0.88 * Math.abs(Math.sin(t * 7 + i * 0.55) * Math.sin(t * 3.1 + i * 0.23)); b.style.transform = `scaleY(${v.toFixed(3)})`; });
+          }
+
+          // S9 flurry: one card per half beat
+          if (t >= B(118) && t < B(122)) {
+            let k = 0;
+            FL.forEach((b, i) => { if (t >= B(b)) k = i; });
+            fz.forEach((e, i) => { e.style.opacity = i === k ? 1 : 0; });
+          }
+
+          if (t >= B(122)) caret2.style.opacity = (t * 2.2) % 1 < 0.5 ? 1 : 0;
+        }
+
+        const drv = { t: 0 };
+        tl.fromTo(drv, { t: 0 }, { t: END, duration: END, ease: "none", onUpdate: () => frame(drv.t) }, 0);
+        frame(0);
+        window.__timelines["main"] = tl;
+      })();
+    </script>
+  </body>
+</html>

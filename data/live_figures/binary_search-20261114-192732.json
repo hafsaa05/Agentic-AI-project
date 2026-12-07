@@ -1,0 +1,240 @@
+{
+ "id": "binary_search-20261114-192732",
+ "topic": "binary search algorithm",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:27:32",
+ "caption": "Binary search for 45 in 3, 9, 14, 23, 31, 38, 45, 52",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 484.0,
+  "height": 292.0,
+  "caption": "Binary search for 45 in 3, 9, 14, 23, 31, 38, 45, 52",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_binary_search",
+   "cols": 8,
+   "rows": 4,
+   "items": [
+    {
+     "id": "v0",
+     "text": "3",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v1",
+     "text": "9",
+     "at": [
+      1.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v2",
+     "text": "14",
+     "at": [
+      2.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v3",
+     "text": "23",
+     "at": [
+      3.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v4",
+     "text": "31",
+     "at": [
+      4.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v5",
+     "text": "38",
+     "at": [
+      5.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v6",
+     "text": "45",
+     "at": [
+      6.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "v7",
+     "text": "52",
+     "at": [
+      7.0,
+      0.0
+     ],
+     "kind": "cell"
+    },
+    {
+     "id": "low",
+     "text": "low",
+     "at": [
+      0.0,
+      1.0
+     ],
+     "kind": "pointer"
+    },
+    {
+     "id": "high",
+     "text": "high",
+     "at": [
+      7.0,
+      2.0
+     ],
+     "kind": "pointer"
+    },
+    {
+     "id": "mid",
+     "text": "mid",
+     "at": [
+      0.0,
+      3.0
+     ],
+     "kind": "pointer",
+     "hidden": true
+    }
+   ],
+   "links": [],
+   "steps": [
+    {
+     "say": "The list is sorted. Look for 45 between low = 0 and high = 7."
+    },
+    {
+     "say": "mid = (0 + 7) // 2 = 3. Look at 23.",
+     "move": {
+      "mid": [
+       3.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "v3": "compare"
+     },
+     "show": [
+      "mid"
+     ]
+    },
+    {
+     "say": "23 < 45: it can only be to the right. low = 4.",
+     "move": {
+      "low": [
+       4.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v0": "dim",
+      "v1": "dim",
+      "v2": "dim",
+      "v3": "dim"
+     }
+    },
+    {
+     "say": "mid = (4 + 7) // 2 = 5. Look at 38.",
+     "move": {
+      "mid": [
+       5.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "v3": "dim",
+      "v5": "compare"
+     },
+     "show": [
+      "mid"
+     ]
+    },
+    {
+     "say": "38 < 45: it can only be to the right. low = 6.",
+     "move": {
+      "low": [
+       6.0,
+       1.0
+      ]
+     },
+     "mark": {
+      "v4": "dim",
+      "v5": "dim"
+     }
+    },
+    {
+     "say": "mid = (6 + 7) // 2 = 6. Look at 45.",
+     "move": {
+      "mid": [
+       6.0,
+       3.0
+      ]
+     },
+     "mark": {
+      "v5": "dim",
+      "v6": "compare"
+     },
+     "show": [
+      "mid"
+     ]
+    },
+    {
+     "say": "45 = 45: found at index 6.",
+     "mark": {
+      "v6": "done"
+     }
+    }
+   ],
+   "caption": "Binary search for 45 in 3, 9, 14, 23, 31, 38, 45, 52"
+  },
+  "glyph_wanted": "binary_search",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

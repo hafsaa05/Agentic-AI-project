@@ -1,0 +1,31 @@
+{
+  "name": "soil_profile",
+  "width": 300,
+  "height": 300,
+  "aliases": ["soil horizons", "soil layers", "soil cross section"],
+  "defaults": ["plant", "organic_layer", "topsoil", "root", "subsoil", "parent_rock", "stone", "bedrock"],
+  "anchors": {
+    "plant": [150, 26],
+    "organic_layer": [150, 72],
+    "topsoil": [90, 112],
+    "root": [120, 130],
+    "subsoil": [90, 170],
+    "parent_rock": [150, 224],
+    "stone": [80, 224],
+    "bedrock": [150, 270]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 60], "size": [240, 26], "rx": 4, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [30, 86], "size": [240, 54], "rx": 0, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [30, 140], "size": [240, 60], "rx": 0, "role": "muted", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [30, 200], "size": [240, 50], "rx": 0, "role": "structure", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [30, 250], "size": [240, 40], "rx": 0, "role": "ink", "fill": true, "w": 1.8},
+    {"op": "line", "from": [150, 62], "to": [150, 34], "role": "plant", "w": 3},
+    {"op": "lobe", "at": [150, 26], "r": [12, 22, 10, 22], "role": "plant", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[150, 86], [130, 120], [112, 150]], "width": 7, "role": "plant", "fill": true, "w": 1.6},
+    {"op": "tube", "points": [[150, 86], [176, 124], [192, 158]], "width": 7, "role": "plant", "fill": true, "w": 1.6},
+    {"op": "dot", "at": [80, 224], "r": 7, "role": "muted"},
+    {"op": "dot", "at": [200, 232], "r": 6, "role": "muted"},
+    {"op": "dot", "at": [140, 214], "r": 5, "role": "muted"}
+  ]
+}

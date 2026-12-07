@@ -1,0 +1,405 @@
+{
+ "id": "fde_deployment_cycle-20261114-154004",
+ "topic": "what is forward deployed engineer? explain in depth",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T15:40:04",
+ "caption": "FDE continuous deployment cycle and feedback loop",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 468.0,
+  "height": 193.0,
+  "caption": "FDE continuous deployment cycle and feedback loop",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Discover",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "discover_stage"
+   },
+   {
+    "text": "Prototype",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "prototype_stage"
+   },
+   {
+    "text": "Test",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "test_stage"
+   },
+   {
+    "text": "Handoff",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "handoff_stage"
+   },
+   {
+    "text": "Product Core",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "product_core"
+   },
+   {
+    "text": "Feedback Loop",
+    "x": 234.0,
+    "y": 96.5,
+    "part": "feedback_loop"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_fde_deployment_cycle",
+   "width": 468,
+   "height": 193,
+   "anchors": {
+    "discover_stage": [
+     59.0,
+     44.0
+    ],
+    "prototype_stage": [
+     179.0,
+     44.0
+    ],
+    "test_stage": [
+     299.0,
+     44.0
+    ],
+    "handoff_stage": [
+     409.0,
+     44.0
+    ],
+    "client_hardware": [
+     234.0,
+     99.0
+    ],
+    "product_core": [
+     234.0,
+     164.0
+    ],
+    "feedback_loop": [
+     334.0,
+     164.0
+    ],
+    "insight_packet": [
+     59.0,
+     44.0
+    ]
+   },
+   "defaults": [
+    "discover_stage",
+    "prototype_stage",
+    "test_stage",
+    "handoff_stage",
+    "product_core",
+    "feedback_loop"
+   ],
+   "shapes": [
+    {
+     "op": "curve",
+     "points": [
+      [
+       409.0,
+       74.0
+      ],
+      [
+       409.0,
+       164.0
+      ],
+      [
+       304.0,
+       164.0
+      ]
+     ],
+     "role": "process",
+     "w": 3
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       164.0,
+       164.0
+      ],
+      [
+       59.0,
+       164.0
+      ],
+      [
+       59.0,
+       74.0
+      ]
+     ],
+     "role": "process",
+     "w": 3
+    },
+    {
+     "op": "line",
+     "from": [
+      204.0,
+      74.0
+     ],
+     "to": [
+      204.0,
+      89.0
+     ],
+     "role": "muted",
+     "w": 2,
+     "dash": true
+    },
+    {
+     "op": "line",
+     "from": [
+      264.0,
+      74.0
+     ],
+     "to": [
+      264.0,
+      89.0
+     ],
+     "role": "muted",
+     "w": 2,
+     "dash": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      169.0,
+      89.0
+     ],
+     "size": [
+      130,
+      25
+     ],
+     "rx": 4,
+     "role": "structure",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "rect",
+     "at": [
+      164.0,
+      149.0
+     ],
+     "size": [
+      140,
+      30
+     ],
+     "rx": 6,
+     "role": "abstract",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "rect",
+     "at": [
+      14.0,
+      14.0
+     ],
+     "size": [
+      90,
+      60
+     ],
+     "rx": 8,
+     "role": "process",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "rect",
+     "at": [
+      134.0,
+      14.0
+     ],
+     "size": [
+      90,
+      60
+     ],
+     "rx": 8,
+     "role": "highlight",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "rect",
+     "at": [
+      254.0,
+      14.0
+     ],
+     "size": [
+      90,
+      60
+     ],
+     "rx": 8,
+     "role": "heat",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "rect",
+     "at": [
+      364.0,
+      14.0
+     ],
+     "size": [
+      90,
+      60
+     ],
+     "rx": 8,
+     "role": "plant",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "arrow",
+     "from": [
+      104.0,
+      44.0
+     ],
+     "to": [
+      134.0,
+      44.0
+     ],
+     "role": "ink",
+     "w": 2
+    },
+    {
+     "op": "arrow",
+     "from": [
+      224.0,
+      44.0
+     ],
+     "to": [
+      254.0,
+      44.0
+     ],
+     "role": "ink",
+     "w": 2
+    },
+    {
+     "op": "arrow",
+     "from": [
+      344.0,
+      44.0
+     ],
+     "to": [
+      364.0,
+      44.0
+     ],
+     "role": "ink",
+     "w": 2
+    },
+    {
+     "op": "arrow",
+     "from": [
+      164.0,
+      164.0
+     ],
+     "to": [
+      154.0,
+      164.0
+     ],
+     "role": "process",
+     "w": 2
+    },
+    {
+     "op": "arrow",
+     "from": [
+      314.0,
+      164.0
+     ],
+     "to": [
+      304.0,
+      164.0
+     ],
+     "role": "process",
+     "w": 2
+    },
+    {
+     "op": "dot",
+     "at": [
+      59.0,
+      44.0
+     ],
+     "r": 7,
+     "role": "energy",
+     "part": "insight_packet"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "insight_packet",
+      "type": "travel",
+      "path": [
+       [
+        59.0,
+        44.0
+       ],
+       [
+        179.0,
+        44.0
+       ],
+       [
+        299.0,
+        44.0
+       ],
+       [
+        409.0,
+        44.0
+       ],
+       [
+        409.0,
+        164.0
+       ],
+       [
+        234.0,
+        164.0
+       ],
+       [
+        59.0,
+        164.0
+       ],
+       [
+        59.0,
+        44.0
+       ]
+      ]
+     }
+    ],
+    "period": 5.0
+   }
+  },
+  "glyph_wanted": "fde_deployment_cycle",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

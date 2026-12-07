@@ -1,0 +1,28 @@
+{
+  "name": "cell_cycle",
+  "width": 340,
+  "height": 300,
+  "aliases": ["interphase", "phases of the cell cycle", "g1 s g2 m", "cell cycle checkpoints"],
+  "defaults": ["g2_m_checkpoint", "m_phase", "cytokinesis", "g1_phase", "interphase", "s_phase", "g2_phase", "g1_s_checkpoint"],
+  "anchors": {
+    "g2_m_checkpoint": [170, 40],
+    "m_phase": [205, 89],
+    "cytokinesis": [250, 84],
+    "g1_phase": [227, 190],
+    "interphase": [170, 150],
+    "s_phase": [113, 190],
+    "g2_phase": [125, 96],
+    "g1_s_checkpoint": [151, 258]
+  },
+  "shapes": [
+    {"op": "wedge", "at": [170, 150], "r": 110, "deg": [0, 60], "role": "heat", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [170, 150], "r": 110, "deg": [60, 190], "role": "plant", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [170, 150], "r": 110, "deg": [190, 280], "role": "water", "fill": true, "w": 2.2},
+    {"op": "wedge", "at": [170, 150], "r": 110, "deg": [280, 360], "role": "process", "fill": true, "w": 2.2},
+    {"op": "circle", "at": [170, 150], "r": 110, "role": "ink", "w": 2.4},
+    {"op": "dot", "at": [170, 40], "r": 7, "role": "highlight"},
+    {"op": "dot", "at": [151, 258], "r": 7, "role": "highlight"},
+    {"op": "arc", "at": [170, 150], "r": 128, "deg": [10, 54], "role": "muted", "w": 1.8},
+    {"op": "arrow", "from": [280, 88], "to": [290, 106], "role": "muted", "w": 2.2}
+  ]
+}

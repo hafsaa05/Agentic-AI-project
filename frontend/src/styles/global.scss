@@ -1,0 +1,103 @@
+/* ============================================================
+   Sir Jee — light "modern academic" marketing shell.
+   The dark lesson/board UI is styled inline and unaffected here.
+   ============================================================ */
+
+:root {
+  --paper-base: #f6eee2;
+  --paper-raised: #fffdfa;
+  --paper-sunk: #ece0cd;
+  --ink-strong: #1c1815;
+  --ink-body: #5b5348;
+  --ink-muted: #857a6b;
+  --rule-line: #e7dac6;
+  --chalk: #2b211a;
+  --warm: #e17c34;
+}
+
+/* Warm cream paper base with a soft highlight + faint orange glow. */
+.paper-bg {
+  position: relative;
+  background-color: var(--paper-base);
+  background-image:
+    radial-gradient(circle at 12% -6%, rgba(255, 250, 240, 0.9) 0%, transparent 46%),
+    radial-gradient(circle at 88% 2%, rgba(225, 124, 52, 0.07) 0%, transparent 44%);
+}
+
+/* Faint horizontal rules, like ruled notebook paper. */
+.ruled-bg {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 39px,
+    rgba(43, 33, 26, 0.05) 40px
+  );
+  background-size: 100% 40px;
+}
+
+/* Fine grid for hero / section backdrops. */
+.grid-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M 44 0 L 0 0 0 44' fill='none' stroke='%23e7dac6' stroke-width='0.7'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Recessed tinted band to separate sections. */
+.section-band {
+  background: var(--paper-sunk);
+}
+
+/* Warm tan gradient band for the mid-page avatar/showcase sections. */
+.band-warm {
+  background: linear-gradient(180deg, #efe3d0 0%, #e7d6bd 100%);
+}
+
+/* Subtle paper grain overlay — apply to a positioned container. */
+.grain-overlay {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.018;
+    pointer-events: none;
+    z-index: 1;
+  }
+}
+
+/* Raised surface card. */
+.paper-card {
+  background: var(--paper-raised);
+  border: 1px solid var(--rule-line);
+  box-shadow:
+    0 1px 2px rgba(28, 24, 21, 0.05),
+    0 18px 44px rgba(28, 24, 21, 0.09);
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-10px) rotate(0.6deg); }
+  66% { transform: translateY(-5px) rotate(-0.6deg); }
+}
+
+.animate-float {
+  animation: float-slow 9s ease-in-out infinite;
+}
+
+@keyframes draw-dash {
+  to { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

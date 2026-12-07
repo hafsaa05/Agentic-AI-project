@@ -1,0 +1,34 @@
+{
+  "name": "steam_turbine",
+  "width": 420,
+  "height": 240,
+  "aliases": ["power station turbine", "steam power plant", "turbine and generator"],
+  "defaults": ["boiler", "water", "heat_source", "steam", "turbine", "blade", "shaft", "generator"],
+  "anchors": {
+    "boiler": [75, 140],
+    "water": [75, 182],
+    "heat_source": [75, 224],
+    "steam": [150, 140],
+    "turbine": [230, 110],
+    "blade": [230, 72],
+    "shaft": [297, 110],
+    "generator": [353, 110],
+    "condenser": [270, 196]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 120], "size": [90, 90], "rx": 6, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "rect", "at": [36, 160], "size": [78, 44], "rx": 4, "role": "water", "fill": true, "w": 1.7},
+    {"op": "zigzag", "from": 44, "to": 106, "y": 224, "amp": 8, "teeth": 3, "role": "heat", "w": 2.2},
+    {"op": "tube", "points": [[120, 140], [180, 140], [180, 112]], "width": 14, "role": "muted", "fill": true, "w": 1.9},
+    {"op": "tube", "points": [[230, 150], [230, 196], [300, 196]], "width": 12, "role": "water", "fill": true, "w": 1.8},
+    {"op": "circle", "at": [230, 110], "r": 46, "role": "structure", "fill": true, "w": 2.2},
+    {"op": "line", "from": [230, 68], "to": [230, 152], "role": "process", "w": 2.6},
+    {"op": "line", "from": [188, 110], "to": [272, 110], "role": "process", "w": 2.6},
+    {"op": "line", "from": [200, 80], "to": [260, 140], "role": "process", "w": 2.6},
+    {"op": "line", "from": [260, 80], "to": [200, 140], "role": "process", "w": 2.6},
+    {"op": "circle", "at": [230, 110], "r": 18, "role": "muted", "fill": true, "w": 2},
+    {"op": "line", "from": [276, 110], "to": [320, 110], "role": "structure", "w": 6},
+    {"op": "rect", "at": [318, 80], "size": [70, 60], "rx": 6, "role": "process", "fill": true, "w": 2.1},
+    {"op": "arrow", "from": [392, 110], "to": [414, 110], "role": "energy", "w": 2}
+  ]
+}

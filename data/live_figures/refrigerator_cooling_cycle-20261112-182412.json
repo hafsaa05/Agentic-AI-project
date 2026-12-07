@@ -1,0 +1,527 @@
+{
+ "id": "refrigerator_cooling_cycle-20261112-182412",
+ "topic": "How a refrigerator works",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:24:12",
+ "caption": "Refrigerant absorbs heat inside and releases it outside",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 380.0,
+  "height": 300.0,
+  "caption": "Refrigerant absorbs heat inside and releases it outside",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Insulated Cabinet",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "refrigerator_cabinet"
+   },
+   {
+    "text": "Evaporator (Cold Coils)",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "evaporator_coils"
+   },
+   {
+    "text": "Expansion Valve",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "expansion_valve"
+   },
+   {
+    "text": "Condenser (Hot Coils)",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "condenser_coils"
+   },
+   {
+    "text": "Compressor",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "compressor"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_refrigerator_cooling_cycle",
+   "width": 380,
+   "height": 300,
+   "anchors": {
+    "refrigerator_cabinet": [
+     140.0,
+     45.0
+    ],
+    "evaporator_coils": [
+     155.0,
+     100.0
+    ],
+    "expansion_valve": [
+     280.0,
+     52.0
+    ],
+    "condenser_coils": [
+     325.0,
+     150.0
+    ],
+    "compressor": [
+     280.0,
+     240.0
+    ]
+   },
+   "defaults": [
+    "refrigerator_cabinet",
+    "evaporator_coils",
+    "expansion_valve",
+    "condenser_coils",
+    "compressor"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      40,
+      25
+     ],
+     "size": [
+      200,
+      255
+     ],
+     "rx": 8,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      55,
+      40
+     ],
+     "size": [
+      170,
+      225
+     ],
+     "rx": 4,
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "line",
+     "from": [
+      55,
+      125
+     ],
+     "to": [
+      225,
+      125
+     ],
+     "role": "structure",
+     "w": 3
+    },
+    {
+     "op": "line",
+     "from": [
+      55,
+      195
+     ],
+     "to": [
+      225,
+      195
+     ],
+     "role": "structure",
+     "w": 3
+    },
+    {
+     "op": "circle",
+     "at": [
+      280,
+      240
+     ],
+     "r": 26,
+     "role": "process",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      268,
+      228
+     ],
+     "size": [
+      24,
+      24
+     ],
+     "rx": 4,
+     "role": "highlight",
+     "fill": true,
+     "part": "compressor_pump"
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       280,
+       214
+      ],
+      [
+       325,
+       195
+      ],
+      [
+       325,
+       160
+      ],
+      [
+       285,
+       140
+      ],
+      [
+       325,
+       115
+      ],
+      [
+       280,
+       70
+      ]
+     ],
+     "role": "heat",
+     "w": 4,
+     "part": "condenser_loop"
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       274,
+       62
+      ],
+      [
+       286,
+       62
+      ],
+      [
+       280,
+       76
+      ]
+     ],
+     "role": "highlight",
+     "fill": true
+    },
+    {
+     "op": "curve",
+     "points": [
+      [
+       274,
+       70
+      ],
+      [
+       85,
+       70
+      ],
+      [
+       85,
+       100
+      ],
+      [
+       205,
+       100
+      ],
+      [
+       205,
+       160
+      ],
+      [
+       85,
+       160
+      ],
+      [
+       85,
+       240
+      ],
+      [
+       254,
+       240
+      ]
+     ],
+     "role": "water",
+     "w": 4,
+     "part": "evaporator_loop"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      145,
+      138
+     ],
+     "to": [
+      145,
+      108
+     ],
+     "role": "heat",
+     "w": 2,
+     "part": "heat_in_1"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      145,
+      188
+     ],
+     "to": [
+      145,
+      168
+     ],
+     "role": "heat",
+     "w": 2,
+     "part": "heat_in_2"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      330,
+      135
+     ],
+     "to": [
+      365,
+      135
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "heat_out_1"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      330,
+      175
+     ],
+     "to": [
+      365,
+      175
+     ],
+     "role": "energy",
+     "w": 2,
+     "part": "heat_out_2"
+    },
+    {
+     "op": "dot",
+     "at": [
+      280,
+      70
+     ],
+     "r": 5,
+     "role": "highlight",
+     "part": "refrigerant_1"
+    },
+    {
+     "op": "dot",
+     "at": [
+      280,
+      70
+     ],
+     "r": 5,
+     "role": "highlight",
+     "part": "refrigerant_2"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "condenser_loop",
+      "type": "flow",
+      "speed": 3.0
+     },
+     {
+      "part": "evaporator_loop",
+      "type": "flow",
+      "speed": 3.0
+     },
+     {
+      "part": "heat_in_1",
+      "type": "flow",
+      "speed": 2.0
+     },
+     {
+      "part": "heat_in_2",
+      "type": "flow",
+      "speed": 2.0
+     },
+     {
+      "part": "heat_out_1",
+      "type": "flow",
+      "speed": 2.0
+     },
+     {
+      "part": "heat_out_2",
+      "type": "flow",
+      "speed": 2.0
+     },
+     {
+      "part": "compressor_pump",
+      "type": "pulse",
+      "amp": 0.08,
+      "pivot": [
+       280.0,
+       240.0
+      ]
+     },
+     {
+      "part": "refrigerant_1",
+      "type": "travel",
+      "path": [
+       [
+        280.0,
+        70.0
+       ],
+       [
+        85.0,
+        70.0
+       ],
+       [
+        85.0,
+        100.0
+       ],
+       [
+        205.0,
+        100.0
+       ],
+       [
+        205.0,
+        160.0
+       ],
+       [
+        85.0,
+        160.0
+       ],
+       [
+        85.0,
+        240.0
+       ],
+       [
+        254.0,
+        240.0
+       ],
+       [
+        280.0,
+        214.0
+       ],
+       [
+        325.0,
+        195.0
+       ],
+       [
+        325.0,
+        160.0
+       ],
+       [
+        285.0,
+        140.0
+       ],
+       [
+        325.0,
+        115.0
+       ],
+       [
+        280.0,
+        70.0
+       ]
+      ]
+     },
+     {
+      "part": "refrigerant_2",
+      "type": "travel",
+      "offset": 0.5,
+      "path": [
+       [
+        280.0,
+        70.0
+       ],
+       [
+        85.0,
+        70.0
+       ],
+       [
+        85.0,
+        100.0
+       ],
+       [
+        205.0,
+        100.0
+       ],
+       [
+        205.0,
+        160.0
+       ],
+       [
+        85.0,
+        160.0
+       ],
+       [
+        85.0,
+        240.0
+       ],
+       [
+        254.0,
+        240.0
+       ],
+       [
+        280.0,
+        214.0
+       ],
+       [
+        325.0,
+        195.0
+       ],
+       [
+        325.0,
+        160.0
+       ],
+       [
+        285.0,
+        140.0
+       ],
+       [
+        325.0,
+        115.0
+       ],
+       [
+        280.0,
+        70.0
+       ]
+      ]
+     }
+    ],
+    "period": 4.0
+   }
+  },
+  "glyph_wanted": "refrigerator_cooling_cycle",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

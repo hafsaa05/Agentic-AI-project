@@ -1,0 +1,71 @@
+{
+  "period": 4,
+  "parts": {
+    "driver_gear": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "driven_gear": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "output_gear": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "input_arrow": [
+      15
+    ],
+    "meshing_arrow": [
+      16
+    ]
+  },
+  "motions": [
+    {
+      "part": "driver_gear",
+      "type": "rotate",
+      "pivot": [
+        96,
+        132
+      ],
+      "turns": 1
+    },
+    {
+      "part": "driven_gear",
+      "type": "rotate",
+      "pivot": [
+        192,
+        132
+      ],
+      "turns": -1
+    },
+    {
+      "part": "output_gear",
+      "type": "rotate",
+      "pivot": [
+        268,
+        72
+      ],
+      "turns": 1
+    },
+    {
+      "part": "input_arrow",
+      "type": "flow",
+      "speed": 4
+    },
+    {
+      "part": "meshing_arrow",
+      "type": "flow",
+      "speed": 4
+    }
+  ]
+}

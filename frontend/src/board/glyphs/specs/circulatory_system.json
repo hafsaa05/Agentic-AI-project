@@ -1,0 +1,35 @@
+{
+  "name": "circulatory_system",
+  "width": 360,
+  "height": 320,
+  "aliases": ["double circulation", "blood circulation", "systemic and pulmonary circulation", "circulation of blood"],
+  "defaults": ["lungs", "pulmonary_artery", "pulmonary_vein", "heart", "aorta", "vena_cava", "body_tissues", "systemic_capillary"],
+  "anchors": {
+    "lungs": [96, 56],
+    "pulmonary_capillary": [264, 56],
+    "pulmonary_artery": [150, 96],
+    "pulmonary_vein": [212, 96],
+    "heart": [180, 160],
+    "aorta": [208, 232],
+    "vena_cava": [152, 230],
+    "body_tissues": [180, 262],
+    "systemic_capillary": [180, 278]
+  },
+  "shapes": [
+    {"op": "lobe", "at": [96, 56], "r": [34, 26, 34, 26], "role": "water", "fill": true, "w": 2.3},
+    {"op": "lobe", "at": [264, 56], "r": [34, 26, 34, 26], "role": "water", "fill": true, "w": 2.3},
+    {"op": "zigzag", "from": 76, "to": 116, "y": 56, "amp": 6, "teeth": 4, "role": "heat", "w": 1.6},
+    {"op": "zigzag", "from": 244, "to": 284, "y": 56, "amp": 6, "teeth": 4, "role": "heat", "w": 1.6},
+    {"op": "tube", "points": [[166, 124], [150, 96], [122, 82]], "width": 12, "role": "water", "fill": true, "w": 2},
+    {"op": "tube", "points": [[238, 82], [212, 96], [194, 124]], "width": 12, "role": "heat", "fill": true, "w": 2},
+    {"op": "tube", "points": [[198, 200], [208, 232], [204, 254]], "width": 14, "role": "heat", "fill": true, "w": 2},
+    {"op": "tube", "points": [[156, 254], [152, 230], [162, 200]], "width": 14, "role": "water", "fill": true, "w": 2},
+    {"op": "lobe", "at": [180, 160], "r": [40, 44, 46, 44], "role": "heat", "fill": true, "w": 2.4},
+    {"op": "rect", "at": [120, 250], "size": [120, 56], "rx": 16, "role": "muted", "fill": true, "w": 2.3},
+    {"op": "zigzag", "from": 136, "to": 224, "y": 278, "amp": 7, "teeth": 6, "role": "abstract", "w": 1.6},
+    {"op": "arrow", "from": [156, 110], "to": [146, 96], "role": "water", "w": 2},
+    {"op": "arrow", "from": [216, 96], "to": [206, 110], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [204, 226], "to": [206, 244], "role": "heat", "w": 2},
+    {"op": "arrow", "from": [156, 244], "to": [154, 226], "role": "water", "w": 2}
+  ]
+}

@@ -1,0 +1,377 @@
+{
+ "id": "vagina_vs_vulva-20261112-203105",
+ "topic": "what is the difference between vagina and vulva and explain me each and every details of it",
+ "source": "studio",
+ "saved_at": "2026-11-12T20:31:05",
+ "caption": "Vagina is internal canal, vulva is external region",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 380.0,
+  "height": 300.0,
+  "caption": "Vagina is internal canal, vulva is external region",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Vagina (Internal Canal)",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "vagina"
+   },
+   {
+    "text": "Vulva (External Region)",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "vulva"
+   },
+   {
+    "text": "Cervix",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "cervix"
+   },
+   {
+    "text": "Vaginal Opening",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "vaginal_opening"
+   },
+   {
+    "text": "Labia Majora",
+    "x": 190.0,
+    "y": 150.0,
+    "part": "labia_majora"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_vagina_vs_vulva",
+   "width": 380,
+   "height": 300,
+   "anchors": {
+    "uterus": [
+     190.0,
+     65.0
+    ],
+    "cervix": [
+     190.0,
+     115.0
+    ],
+    "vagina": [
+     190.0,
+     170.0
+    ],
+    "vulva": [
+     225.0,
+     235.0
+    ],
+    "labia_majora": [
+     152.0,
+     238.0
+    ],
+    "labia_minora": [
+     174.0,
+     242.0
+    ],
+    "vaginal_opening": [
+     190.0,
+     232.0
+    ],
+    "clitoris": [
+     190.0,
+     208.0
+    ]
+   },
+   "defaults": [
+    "vagina",
+    "vulva",
+    "cervix",
+    "vaginal_opening",
+    "labia_majora"
+   ],
+   "shapes": [
+    {
+     "op": "blob",
+     "points": [
+      [
+       190,
+       30
+      ],
+      [
+       240,
+       50
+      ],
+      [
+       230,
+       95
+      ],
+      [
+       190,
+       105
+      ],
+      [
+       150,
+       95
+      ],
+      [
+       140,
+       50
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "poly",
+     "points": [
+      [
+       175,
+       55
+      ],
+      [
+       205,
+       55
+      ],
+      [
+       198,
+       90
+      ],
+      [
+       182,
+       90
+      ]
+     ],
+     "role": "muted",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       190,
+       100
+      ],
+      [
+       190,
+       225
+      ]
+     ],
+     "width": 50,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       190,
+       100
+      ],
+      [
+       190,
+       225
+      ]
+     ],
+     "width": 22,
+     "role": "muted",
+     "fill": true,
+     "part": "vagina_canal"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      190,
+      115
+     ],
+     "r": [
+      18,
+      10
+     ],
+     "role": "highlight",
+     "fill": true
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       140,
+       205
+      ],
+      [
+       172,
+       215
+      ],
+      [
+       165,
+       265
+      ],
+      [
+       135,
+       250
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       240,
+       205
+      ],
+      [
+       208,
+       215
+      ],
+      [
+       215,
+       265
+      ],
+      [
+       245,
+       250
+      ]
+     ],
+     "role": "biology",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "blob",
+     "points": [
+      [
+       165,
+       215
+      ],
+      [
+       190,
+       205
+      ],
+      [
+       215,
+       215
+      ],
+      [
+       205,
+       260
+      ],
+      [
+       190,
+       268
+      ],
+      [
+       175,
+       260
+      ]
+     ],
+     "role": "highlight",
+     "fill": true,
+     "w": 2
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      190,
+      232
+     ],
+     "r": [
+      10,
+      16
+     ],
+     "role": "ink",
+     "fill": true
+    },
+    {
+     "op": "dot",
+     "at": [
+      190,
+      208
+     ],
+     "r": 5,
+     "role": "energy"
+    },
+    {
+     "op": "dot",
+     "at": [
+      190,
+      65
+     ],
+     "r": 6,
+     "role": "heat",
+     "part": "tracer"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "tracer",
+      "type": "travel",
+      "path": [
+       [
+        190.0,
+        65.0
+       ],
+       [
+        190.0,
+        115.0
+       ],
+       [
+        190.0,
+        170.0
+       ],
+       [
+        190.0,
+        232.0
+       ],
+       [
+        190.0,
+        275.0
+       ]
+      ]
+     },
+     {
+      "part": "vagina_canal",
+      "type": "pulse",
+      "amp": 0.06,
+      "pivot": [
+       190.0,
+       170.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "vagina_and_vulva_structure",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

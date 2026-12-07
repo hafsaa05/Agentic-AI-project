@@ -1,0 +1,254 @@
+{
+  "period": 2.5,
+  "states": [
+    {
+      "name": "diastole",
+      "aliases": [
+        "filling"
+      ]
+    },
+    {
+      "name": "systole",
+      "aliases": [
+        "pumping"
+      ]
+    }
+  ],
+  "parts": {
+    "heart_outline": [
+      0,
+      1
+    ],
+    "right_atrium": [
+      14,
+      15
+    ],
+    "left_atrium": [
+      16,
+      17
+    ],
+    "right_ventricle": [
+      18,
+      19
+    ],
+    "left_ventricle": [
+      20,
+      21
+    ],
+    "superior_vena_cava": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "inferior_vena_cava": [
+      27,
+      28,
+      29
+    ],
+    "pulmonary_artery": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "aorta": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "pulmonary_veins": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "tricuspid_valve": [
+      38
+    ],
+    "mitral_valve": [
+      39
+    ],
+    "flow_svc": [
+      40
+    ],
+    "flow_tricuspid": [
+      41
+    ],
+    "flow_pulmonary_veins": [
+      42
+    ],
+    "flow_mitral": [
+      43
+    ]
+  },
+  "motions": [
+    {
+      "part": "heart_outline",
+      "type": "pulse",
+      "pivot": [
+        168,
+        292
+      ],
+      "amp": 0.03,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "right_atrium",
+      "type": "pulse",
+      "pivot": [
+        132,
+        130
+      ],
+      "amp": 0.05,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "left_atrium",
+      "type": "pulse",
+      "pivot": [
+        204,
+        132
+      ],
+      "amp": 0.05,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "right_ventricle",
+      "type": "pulse",
+      "pivot": [
+        140,
+        224
+      ],
+      "amp": 0.08,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "left_ventricle",
+      "type": "pulse",
+      "pivot": [
+        206,
+        222
+      ],
+      "amp": 0.08,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "flow_svc",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "flow_tricuspid",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "flow_pulmonary_veins",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "flow_mitral",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "superior_vena_cava",
+      "type": "flow",
+      "speed": 3,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "inferior_vena_cava",
+      "type": "flow",
+      "speed": 3,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "pulmonary_veins",
+      "type": "flow",
+      "speed": 3,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "pulmonary_artery",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "aorta",
+      "type": "flow",
+      "speed": 4,
+      "states": [
+        "systole"
+      ]
+    },
+    {
+      "part": "tricuspid_valve",
+      "type": "swing",
+      "pivot": [
+        140,
+        182
+      ],
+      "amp": 15,
+      "states": [
+        "diastole"
+      ]
+    },
+    {
+      "part": "mitral_valve",
+      "type": "swing",
+      "pivot": [
+        206,
+        180
+      ],
+      "amp": 15,
+      "states": [
+        "diastole"
+      ]
+    }
+  ],
+  "_note": "critic did not pass this motion; checked by the board only"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "wheel_and_axle",
+  "width": 340,
+  "height": 300,
+  "aliases": ["wheel and axle machine", "windlass", "steering wheel machine"],
+  "defaults": ["wheel", "rim", "spoke", "axle", "wheel_radius", "effort", "load"],
+  "anchors": {
+    "wheel": [170, 50],
+    "rim": [170, 254],
+    "spoke": [214, 124],
+    "axle": [170, 150],
+    "wheel_radius": [220, 150],
+    "axle_radius": [155, 150],
+    "effort": [278, 205],
+    "load": [140, 210]
+  },
+  "shapes": [
+    {"op": "circle", "at": [170, 150], "r": 108, "role": "structure", "fill": true, "w": 2.4},
+    {"op": "line", "from": [170, 150], "to": [170, 46], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [260, 98], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [260, 202], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [170, 254], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [80, 202], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [80, 98], "role": "muted", "w": 2.2},
+    {"op": "line", "from": [170, 150], "to": [278, 150], "role": "highlight", "w": 1.6, "dash": true},
+    {"op": "line", "from": [170, 150], "to": [140, 150], "role": "heat", "w": 1.6, "dash": true},
+    {"op": "circle", "at": [170, 150], "r": 30, "role": "muted", "fill": true, "w": 2.2},
+    {"op": "arrow", "from": [278, 160], "to": [278, 250], "role": "highlight", "w": 2.2},
+    {"op": "arrow", "from": [140, 160], "to": [140, 260], "role": "heat", "w": 2.2}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "ph_scale",
+  "width": 560,
+  "height": 200,
+  "aliases": ["ph", "acids and alkalis", "universal indicator", "acidity scale"],
+  "defaults": ["ph_scale", "acidic", "neutral", "alkaline", "hydrogen_ions", "hydroxide_ions", "indicator", "litmus_paper"],
+  "anchors": {
+    "acidic": [100, 105],
+    "neutral": [275, 60],
+    "alkaline": [450, 105],
+    "ph_scale": [275, 160],
+    "hydrogen_ions": [120, 182],
+    "hydroxide_ions": [430, 182],
+    "indicator": [103, 49],
+    "litmus_paper": [443, 49]
+  },
+  "shapes": [
+    {"op": "rect", "at": [30, 70], "size": [70, 70], "rx": 0, "role": "heat", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [100, 70], "size": [70, 70], "rx": 0, "role": "highlight", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [170, 70], "size": [70, 70], "rx": 0, "role": "energy", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [240, 70], "size": [70, 70], "rx": 0, "role": "plant", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [310, 70], "size": [70, 70], "rx": 0, "role": "process", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [380, 70], "size": [70, 70], "rx": 0, "role": "water", "fill": true, "w": 1.8},
+    {"op": "rect", "at": [450, 70], "size": [70, 70], "rx": 0, "role": "abstract", "fill": true, "w": 1.8},
+    {"op": "line", "from": [275, 56], "to": [275, 154], "role": "ink", "w": 3},
+    {"op": "arrow", "from": [30, 160], "to": [520, 160], "role": "ink", "w": 2},
+    {"op": "arrow", "from": [200, 182], "to": [40, 182], "role": "heat", "w": 1.8},
+    {"op": "arrow", "from": [350, 182], "to": [510, 182], "role": "water", "w": 1.8},
+    {"op": "rect", "at": [90, 36], "size": [26, 26], "rx": 3, "role": "heat", "fill": true, "w": 1.7},
+    {"op": "rect", "at": [430, 36], "size": [26, 26], "rx": 3, "role": "water", "fill": true, "w": 1.7}
+  ]
+}

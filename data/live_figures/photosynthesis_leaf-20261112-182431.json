@@ -1,0 +1,528 @@
+{
+ "id": "photosynthesis_leaf-20261112-182431",
+ "topic": "Photosynthesis",
+ "source": "studio",
+ "saved_at": "2026-11-12T18:24:31",
+ "caption": "Light, water, and carbon dioxide produce sugar",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 360.0,
+  "height": 260.0,
+  "caption": "Light, water, and carbon dioxide produce sugar",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [
+   {
+    "text": "Sunlight",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "sunlight"
+   },
+   {
+    "text": "Palisade Cell",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "palisade_cell"
+   },
+   {
+    "text": "Chloroplast",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "chloroplast"
+   },
+   {
+    "text": "Stoma",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "stoma"
+   },
+   {
+    "text": "Xylem (Water)",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "xylem"
+   },
+   {
+    "text": "Carbon Dioxide (CO₂)",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "co2_entry"
+   },
+   {
+    "text": "Oxygen (O₂)",
+    "x": 180.0,
+    "y": 130.0,
+    "part": "oxygen_exit"
+   }
+  ],
+  "glyph": null,
+  "glyph_spec": {
+   "name": "live_photosynthesis_leaf",
+   "width": 360,
+   "height": 260,
+   "anchors": {
+    "sunlight": [
+     90.0,
+     20.0
+    ],
+    "upper_epidermis": [
+     240.0,
+     74.0
+    ],
+    "palisade_cell": [
+     85.0,
+     120.0
+    ],
+    "chloroplast": [
+     155.0,
+     100.0
+    ],
+    "stoma": [
+     140.0,
+     211.0
+    ],
+    "xylem": [
+     290.0,
+     155.0
+    ],
+    "co2_entry": [
+     120.0,
+     240.0
+    ],
+    "oxygen_exit": [
+     210.0,
+     240.0
+    ]
+   },
+   "defaults": [
+    "sunlight",
+    "palisade_cell",
+    "chloroplast",
+    "stoma",
+    "xylem",
+    "co2_entry",
+    "oxygen_exit"
+   ],
+   "shapes": [
+    {
+     "op": "rect",
+     "at": [
+      20,
+      65
+     ],
+     "size": [
+      320,
+      155
+     ],
+     "rx": 4,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      35,
+      85
+     ],
+     "size": [
+      40,
+      70
+     ],
+     "rx": 6,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      85,
+      85
+     ],
+     "size": [
+      40,
+      70
+     ],
+     "rx": 6,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      135,
+      85
+     ],
+     "size": [
+      40,
+      70
+     ],
+     "rx": 6,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      185,
+      85
+     ],
+     "size": [
+      40,
+      70
+     ],
+     "rx": 6,
+     "role": "biology",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      55,
+      100
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      55,
+      130
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      105,
+      100
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      105,
+      130
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      155,
+      100
+     ],
+     "r": [
+      7,
+      5
+     ],
+     "role": "plant",
+     "fill": true,
+     "part": "chloroplast"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      155,
+      130
+     ],
+     "r": [
+      7,
+      5
+     ],
+     "role": "plant",
+     "fill": true,
+     "part": "chloroplast"
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      205,
+      100
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      205,
+      130
+     ],
+     "r": [
+      6,
+      4
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "tube",
+     "points": [
+      [
+       290,
+       220
+      ],
+      [
+       290,
+       65
+      ]
+     ],
+     "width": 24,
+     "role": "water",
+     "fill": true
+    },
+    {
+     "op": "arrow",
+     "from": [
+      290,
+      210
+     ],
+     "to": [
+      290,
+      75
+     ],
+     "role": "water",
+     "w": 3,
+     "part": "water_flow"
+    },
+    {
+     "op": "rect",
+     "at": [
+      20,
+      65
+     ],
+     "size": [
+      320,
+      18
+     ],
+     "rx": 2,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      20,
+      202
+     ],
+     "size": [
+      100,
+      18
+     ],
+     "rx": 2,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "rect",
+     "at": [
+      160,
+      202
+     ],
+     "size": [
+      180,
+      18
+     ],
+     "rx": 2,
+     "role": "structure",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      114,
+      211
+     ],
+     "r": [
+      8,
+      14
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "ellipse",
+     "at": [
+      166,
+      211
+     ],
+     "r": [
+      8,
+      14
+     ],
+     "role": "plant",
+     "fill": true
+    },
+    {
+     "op": "arrow",
+     "from": [
+      40,
+      15
+     ],
+     "to": [
+      60,
+      60
+     ],
+     "role": "energy",
+     "w": 3,
+     "part": "sun_ray_1"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      90,
+      15
+     ],
+     "to": [
+      110,
+      60
+     ],
+     "role": "energy",
+     "w": 3,
+     "part": "sun_ray_2"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      140,
+      15
+     ],
+     "to": [
+      160,
+      60
+     ],
+     "role": "energy",
+     "w": 3,
+     "part": "sun_ray_3"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      140,
+      248
+     ],
+     "to": [
+      140,
+      175
+     ],
+     "role": "process",
+     "w": 3,
+     "part": "co2_flow"
+    },
+    {
+     "op": "arrow",
+     "from": [
+      175,
+      175
+     ],
+     "to": [
+      195,
+      248
+     ],
+     "role": "heat",
+     "w": 3,
+     "part": "o2_flow"
+    }
+   ],
+   "motion": {
+    "motions": [
+     {
+      "part": "water_flow",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "sun_ray_1",
+      "type": "flow",
+      "speed": 4.0
+     },
+     {
+      "part": "sun_ray_2",
+      "type": "flow",
+      "speed": 4.0,
+      "offset": 0.33
+     },
+     {
+      "part": "sun_ray_3",
+      "type": "flow",
+      "speed": 4.0,
+      "offset": 0.66
+     },
+     {
+      "part": "co2_flow",
+      "type": "flow",
+      "speed": 3.0
+     },
+     {
+      "part": "o2_flow",
+      "type": "flow",
+      "speed": 3.0
+     },
+     {
+      "part": "chloroplast",
+      "type": "pulse",
+      "amp": 0.1,
+      "pivot": [
+       155.0,
+       115.0
+      ]
+     }
+    ],
+    "period": 3.0
+   }
+  },
+  "glyph_wanted": "photosynthesis_leaf_cross_section",
+  "motion": null,
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

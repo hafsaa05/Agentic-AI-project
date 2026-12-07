@@ -1,0 +1,535 @@
+{
+ "id": "concept-20261114-195248",
+ "topic": "how a bill becomes a law",
+ "source": "lesson_auto",
+ "saved_at": "2026-11-14T19:52:48",
+ "caption": "Bill becomes a law",
+ "block": {
+  "block": "diagram",
+  "placement": "full",
+  "width": 620.0,
+  "height": 582.0,
+  "caption": "Bill becomes a law",
+  "items": [],
+  "kind": "figure",
+  "stages": null,
+  "nodes": null,
+  "links": null,
+  "x": null,
+  "y": null,
+  "curves": null,
+  "marks": null,
+  "labels": [],
+  "glyph": null,
+  "glyph_spec": {
+   "kind": "trace",
+   "name": "live_concept",
+   "cols": 12,
+   "rows": 9,
+   "items": [
+    {
+     "id": "pinL",
+     "text": "·",
+     "at": [
+      0.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "pinR",
+     "text": "·",
+     "at": [
+      11.0,
+      0.0
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "head",
+     "text": "",
+     "at": [
+      5.5,
+      0.0
+     ],
+     "kind": "note"
+    },
+    {
+     "id": "c1",
+     "text": "Bill becomes a law",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c2",
+     "text": "Congress",
+     "at": [
+      2.7,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c3",
+     "text": "Committee",
+     "at": [
+      8.3,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c4",
+     "text": "Bill sponsor",
+     "at": [
+      8.3,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c5",
+     "text": "Other chamber",
+     "at": [
+      2.7,
+      6.9
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "n6",
+     "text": "propose bill",
+     "at": [
+      8.65,
+      6.15
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n7",
+     "text": "review bill",
+     "at": [
+      3.55,
+      2.3
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n8",
+     "text": "report bill",
+     "at": [
+      7.45,
+      1.7
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "n9",
+     "text": "send bill",
+     "at": [
+      1.95,
+      2.75
+     ],
+     "kind": "note",
+     "hidden": true
+    },
+    {
+     "id": "c10",
+     "text": "Idea",
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c11",
+     "text": "Draft",
+     "at": [
+      9.2,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c12",
+     "text": "Vote",
+     "at": [
+      5.5,
+      7.7
+     ],
+     "kind": "card",
+     "hidden": true
+    },
+    {
+     "id": "c13",
+     "text": "Signature",
+     "at": [
+      1.8,
+      4.85
+     ],
+     "kind": "card",
+     "hidden": true
+    }
+   ],
+   "links": [
+    {
+     "from": "c4",
+     "to": "c2",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c3",
+     "hidden": true
+    },
+    {
+     "from": "c2",
+     "to": "c5",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c10",
+     "to": "c11",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c11",
+     "to": "c12",
+     "arrow": true,
+     "hidden": true
+    },
+    {
+     "from": "c12",
+     "to": "c13",
+     "arrow": true,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "say": "A bill passes through several stages in Congress before it is signed and becomes binding law.",
+     "mark": {
+      "c1": "active"
+     },
+     "set": {
+      "head": "What it is"
+     },
+     "show": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Who is involved: Congress, Committee, Bill sponsor and Other chamber.",
+     "mark": {
+      "c2": "active"
+     },
+     "set": {
+      "head": "Who works with whom"
+     },
+     "show": [
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ],
+     "hide": [
+      "c1"
+     ]
+    },
+    {
+     "say": "A member introduces the bill in the House or Senate.",
+     "move": {
+      "n6": [
+       6.7,
+       4.45
+      ]
+     },
+     "mark": {
+      "c4": "done",
+      "c2": "active",
+      "n6": "active"
+     },
+     "show": [
+      "n6"
+     ],
+     "link": [
+      [
+       "c4",
+       "c2"
+      ]
+     ],
+     "tint": [
+      [
+       "c4",
+       "c2",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Committee holds hearings, amends, and votes to report it.",
+     "move": {
+      "n7": [
+       5.5,
+       2.3
+      ]
+     },
+     "mark": {
+      "c4": "plain",
+      "c2": "done",
+      "c3": "active",
+      "n7": "active",
+      "n6": "dim"
+     },
+     "show": [
+      "n7"
+     ],
+     "link": [
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Full chamber debates, amends, and votes on the bill.",
+     "move": {
+      "n8": [
+       5.5,
+       1.7
+      ]
+     },
+     "mark": {
+      "c2": "active",
+      "c3": "done",
+      "n8": "active",
+      "n7": "dim"
+     },
+     "show": [
+      "n8"
+     ],
+     "tint": [
+      [
+       "c2",
+       "c3",
+       "active"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "The other chamber repeats review, amendment, and vote.",
+     "move": {
+      "n9": [
+       1.95,
+       4.45
+      ]
+     },
+     "mark": {
+      "c3": "plain",
+      "c2": "done",
+      "c5": "active",
+      "n9": "active",
+      "n8": "dim"
+     },
+     "show": [
+      "n9"
+     ],
+     "link": [
+      [
+       "c2",
+       "c5"
+      ]
+     ],
+     "tint": [
+      [
+       "c2",
+       "c5",
+       "active"
+      ],
+      [
+       "c4",
+       "c2",
+       "done"
+      ],
+      [
+       "c2",
+       "c3",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "First, Idea: draft the bill and introduce it.",
+     "mark": {
+      "c10": "active"
+     },
+     "set": {
+      "head": "How the work runs"
+     },
+     "show": [
+      "c10"
+     ],
+     "hide": [
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "n6",
+      "n7",
+      "n8",
+      "n9"
+     ],
+     "unlink": [
+      [
+       "c4",
+       "c2"
+      ],
+      [
+       "c2",
+       "c3"
+      ],
+      [
+       "c2",
+       "c5"
+      ]
+     ]
+    },
+    {
+     "say": "Then Draft: committee review and markup.",
+     "mark": {
+      "c11": "active",
+      "c10": "done"
+     },
+     "show": [
+      "c11"
+     ],
+     "link": [
+      [
+       "c10",
+       "c11"
+      ]
+     ],
+     "tint": [
+      [
+       "c10",
+       "c11",
+       "active"
+      ]
+     ]
+    },
+    {
+     "say": "Then Vote: floor debate and passage in both chambers.",
+     "mark": {
+      "c12": "active",
+      "c11": "done"
+     },
+     "show": [
+      "c12"
+     ],
+     "link": [
+      [
+       "c11",
+       "c12"
+      ]
+     ],
+     "tint": [
+      [
+       "c11",
+       "c12",
+       "active"
+      ],
+      [
+       "c10",
+       "c11",
+       "done"
+      ]
+     ]
+    },
+    {
+     "say": "Then Signature: presidential approval or veto.",
+     "mark": {
+      "c13": "done",
+      "c12": "done"
+     },
+     "show": [
+      "c13"
+     ],
+     "link": [
+      [
+       "c12",
+       "c13"
+      ]
+     ],
+     "tint": [
+      [
+       "c12",
+       "c13",
+       "active"
+      ],
+      [
+       "c11",
+       "c12",
+       "done"
+      ]
+     ]
+    }
+   ],
+   "caption": "Bill becomes a law"
+  },
+  "glyph_wanted": "concept",
+  "columns": null,
+  "title": null,
+  "shape": null,
+  "layers": null,
+  "events": null,
+  "root": null,
+  "branches": null,
+  "quadrants": null,
+  "sets": null,
+  "overlap": null,
+  "bars": null,
+  "unit": null,
+  "expr": null,
+  "terms": null,
+  "groups": null,
+  "tiles": null,
+  "linked": null,
+  "icon_paths": null
+ }
+}

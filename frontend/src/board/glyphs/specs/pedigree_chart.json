@@ -1,0 +1,41 @@
+{
+  "name": "pedigree_chart",
+  "width": 340,
+  "height": 244,
+  "aliases": ["pedigree analysis", "family tree genetics", "pedigree diagram", "inheritance chart"],
+  "defaults": ["male", "female", "mating_line", "sibling_line", "affected_individual", "unaffected_individual", "carrier", "parents", "offspring"],
+  "anchors": {
+    "male": [77, 47],
+    "female": [167, 47],
+    "mating_line": [122, 47],
+    "sibling_line": [180, 92],
+    "affected_individual": [61, 127],
+    "unaffected_individual": [127, 127],
+    "carrier": [200, 127],
+    "parents": [250, 127],
+    "offspring": [257, 207]
+  },
+  "shapes": [
+    {"op": "rect", "at": [60, 30], "size": [34, 34], "rx": 2, "role": "ink", "w": 2.4},
+    {"op": "circle", "at": [167, 47], "r": 17, "role": "highlight", "fill": true, "w": 2.4},
+    {"op": "line", "from": [94, 47], "to": [150, 47], "role": "ink", "w": 2},
+    {"op": "line", "from": [122, 47], "to": [122, 92], "role": "ink", "w": 2},
+    {"op": "line", "from": [60, 92], "to": [300, 92], "role": "ink", "w": 2},
+    {"op": "line", "from": [61, 92], "to": [61, 110], "role": "ink", "w": 2},
+    {"op": "line", "from": [127, 92], "to": [127, 110], "role": "ink", "w": 2},
+    {"op": "line", "from": [200, 92], "to": [200, 110], "role": "ink", "w": 2},
+    {"op": "rect", "at": [44, 110], "size": [34, 34], "rx": 2, "role": "heat", "fill": true, "w": 2.4},
+    {"op": "circle", "at": [127, 127], "r": 17, "role": "ink", "w": 2.4},
+    {"op": "circle", "at": [200, 127], "r": 17, "role": "highlight", "fill": true, "w": 2.4},
+    {"op": "rect", "at": [283, 110], "size": [34, 34], "rx": 2, "role": "ink", "w": 2.4},
+    {"op": "line", "from": [217, 127], "to": [283, 127], "role": "ink", "w": 2},
+    {"op": "line", "from": [250, 127], "to": [250, 172], "role": "ink", "w": 2},
+    {"op": "line", "from": [200, 172], "to": [300, 172], "role": "ink", "w": 2},
+    {"op": "line", "from": [200, 172], "to": [200, 190], "role": "ink", "w": 2},
+    {"op": "line", "from": [257, 172], "to": [257, 190], "role": "ink", "w": 2},
+    {"op": "line", "from": [300, 172], "to": [300, 190], "role": "ink", "w": 2},
+    {"op": "rect", "at": [183, 190], "size": [34, 34], "rx": 2, "role": "heat", "fill": true, "w": 2.4},
+    {"op": "rect", "at": [240, 190], "size": [34, 34], "rx": 2, "role": "ink", "w": 2.4},
+    {"op": "circle", "at": [300, 207], "r": 17, "role": "ink", "w": 2.4}
+  ]
+}
